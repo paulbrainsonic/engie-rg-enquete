@@ -16,18 +16,18 @@ engie:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: engieofficiel
+      nom: ENGIE
+      certifie: true
+      abonnes: 33035
+    - handle: _engie__
+      nom: _engie__
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 780
+    - handle: .eng1e
+      nom: engie
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 704
     youtube:
     - handle: ENGIEGROUP
       nom: null
@@ -82,6 +82,13 @@ engie:
       - engie.fr
       - engie.be
       - engie.nl
+    linkedin:
+    - url: https://www.linkedin.com/company/engie-north-america-inc/
+      titre: ENGIE North America Inc. - LinkedIn
+    - url: https://www.linkedin.com/company/engie-impact/
+      titre: ENGIE Impact - LinkedIn
+    - url: https://www.linkedin.com/company/engie-new-ventures/
+      titre: ENGIE New Ventures | LinkedIn
 roland_garros:
   nom: Roland-Garros
   propositions:
@@ -91,18 +98,18 @@ roland_garros:
       certifie: true
       abonnes: 5153402
     tiktok:
-    - handle: null
-      nom: null
+    - handle: rolandgarros
+      nom: Roland-Garros
+      certifie: true
+      abonnes: 5094134
+    - handle: roland_garros2
+      nom: Collège rolang -Garros
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 38
+    - handle: roland.garros10
+      nom: Roland-Garros Off 👑🔥
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 98
     youtube:
     - handle: rolandgarros
       nom: null
@@ -145,6 +152,13 @@ roland_garros:
     google_ads:
       annonceurs: []
       domaines: []
+    linkedin:
+    - url: https://www.linkedin.com/company/grand-slam-tennis-tours/
+      titre: Grand Slam Tennis Tours | LinkedIn
+    - url: https://www.linkedin.com/company/the-gang-films/
+      titre: THE GANG FILMS | LinkedIn
+    - url: https://www.linkedin.com/company/wesportt/
+      titre: WeSportt - LinkedIn
 edf:
   nom: EDF
   propositions:
@@ -162,18 +176,18 @@ edf:
       certifie: true
       abonnes: 16935
     tiktok:
-    - handle: null
-      nom: null
+    - handle: edfofficiel
+      nom: EDF
+      certifie: true
+      abonnes: 102653
+    - handle: edf.08
+      nom: EDF
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 1429
+    - handle: fdffw8
+      nom: EDF
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 115562
     youtube:
     - handle: 1.1edf
       nom: null
@@ -228,6 +242,13 @@ edf:
       - edf.fr
       - edf.org
       - medfin.ai
+    linkedin:
+    - url: https://www.linkedin.com/company/edf-power-solutions-north-america/
+      titre: EDF power solutions North America | LinkedIn
+    - url: https://www.linkedin.com/company/doe-office-of-energy-dominance-financing/
+      titre: U.S. DOE Office of Energy Dominance Financing (EDF) | LinkedIn
+    - url: https://www.linkedin.com/company/environmental-defense/
+      titre: Environmental Defense Fund | LinkedIn
 totalenergies:
   nom: TotalEnergies
   propositions:
@@ -245,18 +266,18 @@ totalenergies:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: totalenergieske
+      nom: TotalEnergies Kenya
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 65096
+    - handle: teamtotalenergies
+      nom: Team TotalEnergies
+      certifie: true
+      abonnes: 60700
+    - handle: totalenergiesfr
+      nom: TotalEnergies France
+      certifie: true
+      abonnes: 35022
     youtube:
     - handle: TotalEnergies
       nom: null
@@ -311,6 +332,9 @@ totalenergies:
       - totalenergies.fr
       - totalenergies.nl
       - totalenergies.lu
+    linkedin:
+    - url: https://www.linkedin.com/company/totalenergies/
+      titre: TotalEnergies - LinkedIn
 bnp_paribas:
   nom: BNP Paribas
   propositions:
@@ -328,18 +352,18 @@ bnp_paribas:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: bnpparibasfortis
+      nom: BNP Paribas Fortis
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 14989
+    - handle: bnpparibasopen
+      nom: Tennis Paradise
+      certifie: true
+      abonnes: 87216
+    - handle: bnpparibass
+      nom: BNP Paribas
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 14
     youtube:
     - handle: InvestimentiBNPParibas
       nom: null
@@ -394,6 +418,13 @@ bnp_paribas:
       - bnpparibas.nl
       - bnpparibas.de
       - bnpparibas.pl
+    linkedin:
+    - url: https://www.linkedin.com/company/bnp-paribas/
+      titre: BNP Paribas - LinkedIn
+    - url: https://www.linkedin.com/company/bnpparibascorporateandinstitutionalbanking/
+      titre: BNP Paribas CIB - LinkedIn
+    - url: https://www.linkedin.com/company/bnp-paribas-asset-management/
+      titre: BNP Paribas Asset Management - LinkedIn
 emirates:
   nom: Emirates
   propositions:
@@ -411,18 +442,18 @@ emirates:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: emirates
+      nom: Emirates
+      certifie: true
+      abonnes: 3827428
+    - handle: emirates2627
+      nom: emirates
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 73252
+    - handle: emirates_news
+      nom: Emirates News
+      certifie: true
+      abonnes: 743771
     youtube:
     - handle: emirates
       nom: null
@@ -477,6 +508,11 @@ emirates:
       - emirates.com
       - emiratescx.com
       - emiratesnbd.com
+    linkedin:
+    - url: https://www.linkedin.com/company/emirates/
+      titre: Emirates - LinkedIn
+    - url: https://www.linkedin.com/company/emirates-flight-catering/
+      titre: 'Emirates Flight Catering: Jobs | LinkedIn'
 lacoste:
   nom: Lacoste
   propositions:
@@ -490,18 +526,18 @@ lacoste:
       certifie: false
       abonnes: 5793
     tiktok:
-    - handle: null
-      nom: null
+    - handle: lacoste
+      nom: Lacoste
+      certifie: true
+      abonnes: 1431729
+    - handle: lacosta0071
+      nom: La Coste
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 189109
+    - handle: lacostenasofymartinez
+      nom: La Costeña Sofy Martinez🌸🌴🥰
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 242022
     youtube:
     - handle: RaphaelLacoste
       nom: null
@@ -556,6 +592,13 @@ lacoste:
       - lacoste.ua
       - lacoste.in
       - lacoste.sa
+    linkedin:
+    - url: https://www.linkedin.com/company/lacoste/
+      titre: Lacoste | LinkedIn
+    - url: https://www.linkedin.com/company/lacoste-usa-inc/
+      titre: LACOSTE USA, INC - LinkedIn
+    - url: https://www.linkedin.com/company/lacoste-sports-&-leisure-apparel-limited/
+      titre: Lacoste Sports & Leisure Apparel Limited - LinkedIn
 renault:
   nom: Renault
   propositions:
@@ -573,18 +616,18 @@ renault:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: renault
+      nom: Renault
+      certifie: true
+      abonnes: 1741773
+    - handle: premiumlander
+      nom: 🇩🇿 RENAULT 🇩🇿
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 104151
+    - handle: renaulttrucksofficial
+      nom: Renault Trucks
+      certifie: true
+      abonnes: 71096
     youtube:
     - handle: Renault
       nom: null
@@ -639,6 +682,13 @@ renault:
       - renault.fr
       - renault.re
       - renault.es
+    linkedin:
+    - url: https://www.linkedin.com/company/renault/
+      titre: Renault | LinkedIn
+    - url: https://www.linkedin.com/company/renaultgroup/
+      titre: Renault Group | LinkedIn
+    - url: https://www.linkedin.com/company/renault-nissan-mitsubishi/
+      titre: Renault-Nissan-Mitsubishi | LinkedIn
 rolex:
   nom: Rolex
   propositions:
@@ -656,18 +706,18 @@ rolex:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: rolex
+      nom: ROLEX
+      certifie: true
+      abonnes: 231936
+    - handle: rolexparismasters
+      nom: Rolex Paris Masters
+      certifie: true
+      abonnes: 107571
+    - handle: love65044
+      nom: ROLEX
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 8964
     youtube:
     - handle: Rolex-x5j
       nom: null
@@ -722,6 +772,11 @@ rolex:
       - rolex.com
       - brolex.ro
       - rolex.org
+    linkedin:
+    - url: https://www.linkedin.com/company/rolex/
+      titre: ROLEX - LinkedIn
+    - url: https://www.linkedin.com/company/rolex-watches-designer-watches-fine-jewelry/
+      titre: Rolex Watches, Designer Watches, Fine Jewelry | LinkedIn
 all_accor:
   nom: ALL Accor
   propositions:
@@ -739,18 +794,18 @@ all_accor:
       certifie: true
       abonnes: 145584
     tiktok:
-    - handle: null
-      nom: null
+    - handle: all_accor
+      nom: ALL.Accor
+      certifie: true
+      abonnes: 1416786
+    - handle: all_meaapac
+      nom: ALL Accor
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 141641
+    - handle: accor
+      nom: Accor Group
+      certifie: true
+      abonnes: 252076
     youtube:
     - handle: ALLAccor
       nom: null
@@ -793,6 +848,11 @@ all_accor:
     google_ads:
       annonceurs: []
       domaines: []
+    linkedin:
+    - url: https://www.linkedin.com/company/accor/
+      titre: Accor - LinkedIn
+    - url: https://www.linkedin.com/company/all-accor-hotels-south-eastern-europe/
+      titre: ALL Accor Hotels South Eastern Europe - LinkedIn
 haier:
   nom: Haier
   propositions:
@@ -810,18 +870,18 @@ haier:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: haier_global
+      nom: Haier Global
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 3875552
+    - handle: haier_thailand
+      nom: Haier Thailand
+      certifie: true
+      abonnes: 524053
+    - handle: haiersmartappliances
+      nom: Haier Smart Appliances
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 37161
     youtube:
     - handle: HaierThailandOfficial
       nom: null
@@ -876,6 +936,13 @@ haier:
       - haier.com
       - haier-ac.pl
       - haier.co.uk
+    linkedin:
+    - url: https://www.linkedin.com/company/haier/
+      titre: 海尔 - 领英
+    - url: https://www.linkedin.com/company/haierhnr/
+      titre: Haier - LinkedIn
+    - url: https://www.linkedin.com/company/geappliancesco/
+      titre: GE Appliances, a Haier company - LinkedIn
 infosys:
   nom: Infosys
   propositions:
@@ -893,18 +960,18 @@ infosys:
       certifie: false
       abonnes: 55621
     tiktok:
-    - handle: null
-      nom: null
+    - handle: infosysofficial
+      nom: Infosys
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 128
+    - handle: computertheaters999
+      nom: infosys
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 2018
+    - handle: infosysbahrain
+      nom: Infosys
       certifie: false
-      abonnes: null
+      abonnes: 120
     youtube:
     - handle: Infosys
       nom: null
@@ -959,6 +1026,13 @@ infosys:
       - infosys.com
       - infosystem.ch
       - infosysbpm.com
+    linkedin:
+    - url: https://www.linkedin.com/company/infosys/
+      titre: Infosys - LinkedIn
+    - url: https://www.linkedin.com/company/infosysconsulting/
+      titre: Infosys Consulting - LinkedIn
+    - url: https://www.linkedin.com/company/infosys-bpm/
+      titre: Infosys BPM - LinkedIn
 mastercard:
   nom: Mastercard
   propositions:
@@ -976,18 +1050,18 @@ mastercard:
       certifie: false
       abonnes: 9713
     tiktok:
-    - handle: null
-      nom: null
+    - handle: mastercardau
+      nom: Mastercard Australia
+      certifie: true
+      abonnes: 1787
+    - handle: mastercard
+      nom: Mastercard
+      certifie: true
+      abonnes: 501095
+    - handle: master.card_0
+      nom: mastercard
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 52
     youtube:
     - handle: Mastercard
       nom: null
@@ -1042,6 +1116,13 @@ mastercard:
       - mastercard.it
       - mastercard.be
       - mastercard.ua
+    linkedin:
+    - url: https://www.linkedin.com/company/mastercard/
+      titre: Mastercard | LinkedIn
+    - url: https://www.linkedin.com/company/the-mastercard-foundation/
+      titre: Mastercard Foundation | LinkedIn
+    - url: https://www.linkedin.com/company/mastercard-for-government/
+      titre: Mastercard for Government | LinkedIn
 perrier:
   nom: Perrier
   propositions:
@@ -1059,18 +1140,18 @@ perrier:
       certifie: true
       abonnes: 9389
     tiktok:
-    - handle: null
-      nom: null
+    - handle: maisonperrierusa
+      nom: Maison Perrier USA
+      certifie: true
+      abonnes: 7815
+    - handle: perrier
+      nom: Perrier
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 32
+    - handle: luvperrier
+      nom: Perrier ⋆🫧✩
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 1732
     youtube:
     - handle: claireperrier
       nom: null
@@ -1125,6 +1206,13 @@ perrier:
       - perrierbois.fr
       - lesperrieres.ch
       - coursperrier.fr
+    linkedin:
+    - url: https://www.linkedin.com/company/perrier-bottling-machines/
+      titre: Perrier Bottling Machines - LinkedIn
+    - url: https://www.linkedin.com/company/perrier-inc/
+      titre: Perrier Inc - LinkedIn
+    - url: https://www.linkedin.com/company/laurent-perrier-us-inc-/
+      titre: Champagne Laurent-Perrier US - LinkedIn
 wilson:
   nom: Wilson
   propositions:
@@ -1138,18 +1226,18 @@ wilson:
       certifie: true
       abonnes: 447001
     tiktok:
-    - handle: null
-      nom: null
+    - handle: wilsontennis
+      nom: Wilson Tennis
+      certifie: true
+      abonnes: 37404
+    - handle: wilsontennis.vn
+      nom: Wilson Pro-shop
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 48
+    - handle: wilson.official.te
+      nom: Wilson Official Tennis
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 36
     youtube:
     - handle: WilsonRacquet
       nom: null
@@ -1193,6 +1281,13 @@ wilson:
       annonceurs: []
       domaines:
       - wilsontenniscamps.com
+    linkedin:
+    - url: https://www.linkedin.com/company/amersports/
+      titre: Amer Sports - LinkedIn
+    - url: https://www.linkedin.com/company/salomon/
+      titre: Salomon - LinkedIn
+    - url: https://www.linkedin.com/company/arcteryx-equipment/
+      titre: Arc'teryx Equipment - LinkedIn
 adecco:
   nom: Adecco
   propositions:
@@ -1210,18 +1305,18 @@ adecco:
       certifie: false
       abonnes: 385
     tiktok:
-    - handle: null
-      nom: null
+    - handle: adeccousa
+      nom: AdeccoUSA
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 2842
+    - handle: adeccoarg
+      nom: Adecco Argentina Oficial
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 4164
+    - handle: adeccoes
+      nom: Adecco España
+      certifie: true
+      abonnes: 27998
     youtube:
     - handle: AdeccoColombia
       nom: null
@@ -1276,6 +1371,13 @@ adecco:
       - adecco.fr
       - adecco.pt
       - adecco.it
+    linkedin:
+    - url: https://www.linkedin.com/company/adecco/
+      titre: Adecco - LinkedIn
+    - url: https://www.linkedin.com/company/theadeccogroup/
+      titre: The Adecco Group - LinkedIn
+    - url: https://www.linkedin.com/company/adecco-group-us-foundation/
+      titre: Adecco Group US Foundation - LinkedIn
 isdin:
   nom: ISDIN
   propositions:
@@ -1293,18 +1395,18 @@ isdin:
       certifie: true
       abonnes: 567693
     tiktok:
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+    - handle: isdin
+      nom: ISDIN
+      certifie: true
+      abonnes: 394007
+    - handle: isdinusa
+      nom: isdinusa
+      certifie: true
+      abonnes: 2035
+    - handle: isdin.brasil
+      nom: Isdin.Brasil
+      certifie: true
+      abonnes: 50465
     youtube:
     - handle: isdin
       nom: null
@@ -1359,6 +1461,13 @@ isdin:
       - isdin.com
       - beisdintzedek.org
       - parisdinterieur.fr
+    linkedin:
+    - url: https://www.linkedin.com/company/isdin/
+      titre: ISDIN - LinkedIn
+    - url: https://www.linkedin.com/company/isdin-per%C3%BA-s.a.c./
+      titre: Isdin Perú S.A.C. | LinkedIn
+    - url: https://www.linkedin.com/company/sesdermausa/
+      titre: Sesderma USA - LinkedIn
 jcdecaux:
   nom: JCDecaux
   propositions:
@@ -1376,18 +1485,18 @@ jcdecaux:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: jcdecauxna
+      nom: JCDecaux
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 1177
+    - handle: jcdecauxbrasil
+      nom: JCDecauxBrasil
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 27
+    - handle: jcdecauxsverige
+      nom: JCDecaux Sverige
       certifie: false
-      abonnes: null
+      abonnes: 11
     youtube:
     - handle: JCDecaux
       nom: null
@@ -1442,6 +1551,13 @@ jcdecaux:
       - jcdecaux.ie
       - jcdecaux.es
       - jcdecaux.pl
+    linkedin:
+    - url: https://www.linkedin.com/company/jcdecaux/
+      titre: JCDecaux | LinkedIn
+    - url: https://www.linkedin.com/company/jcdecaux-transport-hong-kong/
+      titre: JCDecaux Transport | LinkedIn
+    - url: https://www.linkedin.com/company/jcdecaux-australia/
+      titre: JCDecaux Australia - LinkedIn
 lavazza:
   nom: Lavazza
   propositions:
@@ -1459,18 +1575,18 @@ lavazza:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: lavazzacoffeespot
+      nom: Lavazza Coffee Spot
+      certifie: true
+      abonnes: 29582
+    - handle: lavazza_italia
+      nom: Lavazza Italia
+      certifie: true
+      abonnes: 41028
+    - handle: lavazza
+      nom: George
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 89
     youtube:
     - handle: lavazza
       nom: null
@@ -1525,6 +1641,13 @@ lavazza:
       - lavazza.fr
       - lavazza.it
       - lavazza.dk
+    linkedin:
+    - url: https://www.linkedin.com/company/lavazzaglobal/
+      titre: Lavazza - LinkedIn
+    - url: https://www.linkedin.com/company/lavazza-group/
+      titre: Lavazza Group - LinkedIn
+    - url: https://www.linkedin.com/company/fondazione-lavazza/
+      titre: Fondazione Lavazza | LinkedIn
 magnum:
   nom: Magnum
   propositions:
@@ -1542,18 +1665,18 @@ magnum:
       certifie: true
       abonnes: 98074
     tiktok:
-    - handle: null
-      nom: null
+    - handle: magnum
+      nom: 🐐💰
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 56302
+    - handle: magnum.ph
+      nom: Magnum Philippines
+      certifie: true
+      abonnes: 14387
+    - handle: magnum_icecream
+      nom: Magnum Ice Cream
+      certifie: true
+      abonnes: 590341
     youtube:
     - handle: ElMagnum
       nom: null
@@ -1608,6 +1731,13 @@ magnum:
       - magnum.gt
       - magnum.fr
       - magnumbc.lt
+    linkedin:
+    - url: https://www.linkedin.com/company/magnumtechnologies/
+      titre: Magnum Group | LinkedIn
+    - url: https://www.linkedin.com/company/magnum-technology-center/
+      titre: Magnum Technology Center FZE - LinkedIn
+    - url: https://www.linkedin.com/company/magnum-technical-services-inc/
+      titre: Magnum Technical Services, Inc. - LinkedIn
 moet_hennessy:
   nom: Moët & Chandon
   propositions:
@@ -1617,18 +1747,18 @@ moet_hennessy:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: moetchandon
+      nom: Moët & Chandon
+      certifie: true
+      abonnes: 20489
+    - handle: ezosmillos
+      nom: moet&chandon🧿🧿🐒
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 107
+    - handle: _moet_chandon_
+      nom: Moet&Chandon
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 175
     youtube:
     - handle: moet
       nom: null
@@ -1671,6 +1801,11 @@ moet_hennessy:
     google_ads:
       annonceurs: []
       domaines: []
+    linkedin:
+    - url: https://www.linkedin.com/company/moet-&-chandon/
+      titre: Moët & Chandon | LinkedIn
+    - url: https://www.linkedin.com/company/moethennessy/
+      titre: 'Moët Hennessy: Culture | LinkedIn'
 orange:
   nom: Orange
   propositions:
@@ -1688,18 +1823,18 @@ orange:
       certifie: false
       abonnes: 7571
     tiktok:
-    - handle: null
-      nom: null
+    - handle: orange_ca_02
+      nom: orange
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 15569
+    - handle: orange_id_02
+      nom: orange
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 50186
+    - handle: orange.cat899
+      nom: Orange cats
       certifie: false
-      abonnes: null
+      abonnes: 5324243
     youtube:
     - handle: Or-ang-E
       nom: null
@@ -1754,6 +1889,13 @@ orange:
       - orange.be
       - orange.fr
       - orange.ma
+    linkedin:
+    - url: https://www.linkedin.com/company/orange/
+      titre: Orange - LinkedIn
+    - url: https://www.linkedin.com/company/orange-business/
+      titre: Orange Business - LinkedIn
+    - url: https://www.linkedin.com/company/orangetech-innovation/
+      titre: Orange Technologies - LinkedIn
 schweppes:
   nom: Schweppes
   propositions:
@@ -1771,18 +1913,18 @@ schweppes:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: drinkschweppes
+      nom: Schweppes
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 194112
+    - handle: schweppes_eu
+      nom: Schweppes
+      certifie: true
+      abonnes: 1789
+    - handle: schweppesau
+      nom: Schweppes
+      certifie: true
+      abonnes: 6345
     youtube:
     - handle: schweppes1441
       nom: null
@@ -1834,6 +1976,13 @@ schweppes:
       - schweppes.it
       - schweppes.es
       - schweppes.se
+    linkedin:
+    - url: https://www.linkedin.com/company/cadbury-schweppes-bottling-group/
+      titre: Cadbury Schweppes Bottling Group - LinkedIn
+    - url: https://www.linkedin.com/company/schweppes-international-limited/
+      titre: Schweppes International Limited - LinkedIn
+    - url: https://www.linkedin.com/company/asahibeverages/
+      titre: Asahi Beverages - LinkedIn
 stella_artois:
   nom: Stella Artois
   propositions:
@@ -1851,18 +2000,18 @@ stella_artois:
       certifie: null
       abonnes: null
     tiktok:
-    - handle: null
-      nom: null
+    - handle: stellaartois
+      nom: Stella Artois
+      certifie: true
+      abonnes: 959
+    - handle: sstellaartois
+      nom: stellaartois
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
+      abonnes: 112
+    - handle: stellaartoisperu
+      nom: Stella Artois Perú
       certifie: false
-      abonnes: null
-    - handle: null
-      nom: null
-      certifie: false
-      abonnes: null
+      abonnes: 3968
     youtube:
     - handle: StellaArtoisKorea
       nom: null
@@ -1908,3 +2057,10 @@ stella_artois:
       - stellaartois.com
       - mystellaartois.bg
       - stellaartois.com.ar
+    linkedin:
+    - url: https://www.linkedin.com/company/ab-inbev/
+      titre: AB InBev - LinkedIn
+    - url: https://www.linkedin.com/company/stella-artois-argentina/
+      titre: Stella Artois Argentina - LinkedIn
+    - url: https://www.linkedin.com/company/budbrewinguki/
+      titre: Budweiser Brewing Group (AB InBev) - LinkedIn
