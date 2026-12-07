@@ -99,3 +99,23 @@ def test_listening_advocacy_ads_discover(wide_settings, store, pseudo, monkeypat
 
     paths = build(store, wide_settings)
     assert {"items", "ads", "ecoute"} <= set(paths)
+
+
+@responses.activate
+def test_discover_complement_linkedin(wide_settings, store, pseudo, monkeypatch, tmp_path):
+    monkeypatch.setattr("enquete.collectors.discover.CONFIG_DIR", tmp_path)
+    (tmp_path / "comptes_decouverts.yaml").write_text("engie:\n  nom: ENGIE\n  propositions:\n    instagram: [{handle: engie}]\n",
+                                                     encoding="utf-8")
+    responses.get(BASE_URL + "/v1/google/search", json={"results": [
+        {"url": "https://fr.linkedin.com/company/engie?trk=x", "title": "ENGIE | LinkedIn"},
+        {"url": "https://www.linkedin.com/company/engie/posts", "title": "doublon"},
+        {"url": "https://www.linkedin.com/company/engie-france", "title": "ENGIE France"}]})
+    responses.add(responses.GET, re.compile(re.escape(BASE_URL + "/v1/tiktok/search/users") + r"(\?.*)?$"),
+                  json=SAMPLES["/v1/tiktok/search/users"])
+    run = _run("discover", wide_settings, store, pseudo)
+    out = collect_discover(run, "cible", platforms=["tiktok", "linkedin"])
+    props = out["engie"]["propositions"]
+    assert props["instagram"] == [{"handle": "engie"}]          # conservé
+    assert [p["url"] for p in props["linkedin"]] == ["https://www.linkedin.com/company/engie/",
+                                                     "https://www.linkedin.com/company/engie-france/"]
+    assert props["tiktok"] and props["tiktok"][0]["handle"]

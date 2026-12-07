@@ -11,6 +11,7 @@ on:
         type: choice
         options:
           - discover
+          - discover-complement
           - owned-cible
           - owned-partenaire
           - owned-concurrent
@@ -50,6 +51,7 @@ jobs:
         run: |
           case "${{ inputs.commande }}" in
             discover)          python -m enquete discover --groupe tous ;;
+            discover-complement) python -m enquete discover --groupe tous --plateformes tiktok,linkedin ;;
             owned-cible)       python -m enquete collect owned --groupe cible ;;
             owned-partenaire)  python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 ;;
             owned-concurrent)  python -m enquete collect owned --groupe concurrent ;;

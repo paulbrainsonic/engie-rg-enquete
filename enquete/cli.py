@@ -36,6 +36,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     d = sub.add_parser("discover", help="Proposer les comptes officiels de chaque organisation (≈ 7 crédits/org)")
     d.add_argument("--groupe", default="tous", choices=GROUPES + ["engie", "edf", "totalenergies"])
+    d.add_argument("--plateformes", type=_csv, default=None,
+                   help="Limiter à certaines plateformes (instagram,tiktok,youtube,threads,facebook_page,"
+                        "google_ads,linkedin) et compléter le fichier existant")
 
     c = sub.add_parser("collect", help="Lancer une collecte")
     csub = c.add_subparsers(dest="what", required=True)
@@ -103,7 +106,7 @@ def _dispatch(args) -> int:
         from enquete.collectors.base import Run
         from enquete.collectors.discover import collect_discover
         run = Run("discover", settings, store)
-        collect_discover(run, args.groupe)
+        collect_discover(run, args.groupe, platforms=args.plateformes)
         run.finish()
     elif args.cmd == "collect":
         return _collect(args, settings, store)

@@ -79,3 +79,11 @@ def test_ad_meta(pseudo):
     ad = ad_meta({"ad_archive_id": "123", "page_name": "ENGIE", "start_date": 1780000000, "end_date": 1781000000,
                   "snapshot": {"body": {"text": "Énergie verte à Roland-Garros"}, "cta_text": "En savoir plus"}}, ctx)
     assert ad.kind == "ad" and ad.extra["cta"] == "En savoir plus" and ad.text.startswith("Énergie")
+
+
+def test_discover_tiktok_formes_complete_et_allegee():
+    from enquete.collectors.discover import _tiktok_user
+    full = {"user_info": {"unique_id": "engie", "nickname": "ENGIE", "follower_count": 1200, "custom_verify": "Verified"}}
+    trimmed = {"uniqueId": "engie", "nickname": "ENGIE", "verified": True, "followerCount": 1200}
+    assert _tiktok_user(full) == _tiktok_user(trimmed) == {"handle": "engie", "nom": "ENGIE", "certifie": True,
+                                                           "abonnes": 1200}
