@@ -1,0 +1,84 @@
+name: Collecte réseaux sociaux (ScrapeCreators)
+
+# Déclenchement manuel uniquement : chaque collecte consomme des crédits.
+# Onglet Actions → « Collecte réseaux sociaux » → Run workflow → choisir la commande.
+on:
+  workflow_dispatch:
+    inputs:
+      commande:
+        description: "Collecte à lancer"
+        required: true
+        type: choice
+        options:
+          - discover
+          - owned-cible
+          - owned-partenaire
+          - owned-concurrent
+          - ads-cible
+          - ads-partenaire
+          - ads-concurrent
+          - advocacy
+          - listening-2
+          - listening-3
+          - metrics
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collecte-donnees
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
+      PSEUDO_SALT: ${{ secrets.PSEUDO_SALT }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Collecte
+        run: |
+          case "${{ inputs.commande }}" in
+            discover)          python -m enquete discover --groupe tous ;;
+            owned-cible)       python -m enquete collect owned --groupe cible ;;
+            owned-partenaire)  python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 ;;
+            owned-concurrent)  python -m enquete collect owned --groupe concurrent ;;
+            ads-cible)         python -m enquete collect ads --groupe cible ;;
+            ads-partenaire)    python -m enquete collect ads --groupe partenaire --details-linkedin 10 ;;
+            ads-concurrent)    python -m enquete collect ads --groupe concurrent --details-linkedin 20 ;;
+            advocacy)          python -m enquete collect advocacy ;;
+            listening-2)       python -m enquete collect listening --cercle 2 ;;
+            listening-3)       python -m enquete collect listening --cercle 3 ;;
+            metrics)           true ;;
+          esac
+          python -m enquete metrics
+
+      - name: Conserver les réponses brutes 14 jours (artefact privé, non versionné)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brut-${{ inputs.commande }}-${{ github.run_id }}
+          path: data/raw/
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Enregistrer les données pseudonymisées
+        if: always()
+        run: |
+          git config user.name "collecte-bot"
+          git config user.email "collecte-bot@users.noreply.github.com"
+          git add data/processed data/analysis data/logs config/comptes_decouverts.yaml 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git commit -m "Collecte ${{ inputs.commande }} — $(date -u +%F)"
+          git pull --rebase
+          git push

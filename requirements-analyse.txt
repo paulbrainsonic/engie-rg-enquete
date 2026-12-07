@@ -1,0 +1,4 @@
+# Regroupement thématique (BERTopic) — lourd (PyTorch + modèle multilingue ~500 Mo)
+-r requirements.txt
+bertopic>=0.16               # github.com/MaartenGr/BERTopic
+sentence-transformers>=3.0

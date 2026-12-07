@@ -1,0 +1,68 @@
+# Grille de codage appliquée par l'agent codeur (volets I et II).
+# Chaque message reçoit un code par dimension. Les définitions servent de consigne :
+# un codeur qui hésite choisit le code le plus prudent (neutre / autre) et le signale.
+
+version: 1
+
+dimensions:
+  tonalite:
+    consigne: Tonalité envers ENGIE (pas envers le tennis ou un joueur).
+    codes:
+      positive: Approbation, fierté, remerciement, intérêt favorable pour ENGIE.
+      negative: Critique, colère, moquerie, méfiance envers ENGIE.
+      neutre: Information ou mention sans jugement.
+      mixte: Éléments positifs et négatifs à la fois.
+
+  couleur:
+    consigne: Le message révèle-t-il un point fort ou une tension pour la marque ?
+    codes:
+      vert: Point fort (crédibilité, utilité, engagement reconnu, preuve appréciée).
+      rouge: Tension (prix, service, défiance, soupçon de greenwashing, polémique).
+      neutre: Ni l'un ni l'autre.
+
+  theme:
+    consigne: Thème principal. Un seul code ; « autre » + note si aucun ne convient.
+    codes:
+      prix_factures: Prix, factures, tarifs, hausse, chèque énergie.
+      relation_client: Service client, démarchage, contrat, compteur, litige.
+      renouvelables_transition: Éolien, solaire, biométhane, stockage, transition.
+      mix_nucleaire_gaz: Nucléaire, gaz, mix énergétique, sécurité d'approvisionnement.
+      finance: Résultats, dividendes, bourse, actionnaires, État actionnaire.
+      emploi_social: Emploi, salariés, grèves, recrutement.
+      rse_greenwashing: Engagements climat, biodiversité, soupçon de greenwashing.
+      sponsoring_evenements: Roland-Garros, festivals, sport, partenariats.
+      innovation_services: Bornes de recharge, solutions pour entreprises et collectivités.
+      politique: Débat politique, régulation, présidentielle.
+      autre: Aucun des thèmes ci-dessus.
+
+  role_engagement:
+    consigne: Pour les commentaires sous les contenus du dispositif (volet I) uniquement.
+    codes:
+      participation_jeu: Participation à un jeu-concours (tag d'amis, « je tente », réponse à la question du jeu).
+      reaction_tennis: Réaction au tennis, à un joueur ou au tournoi, sans lien avec la marque.
+      reaction_marque: Réaction qui vise ENGIE (positive ou négative).
+      comprehension_lien: Mentionne le rôle énergétique d'ENGIE au tournoi (électricité verte, solaire, bornes, ruches, équipes vertes…).
+      question_offre: Question sur une offre, un service ou un contact ENGIE.
+      autre: Spam, émojis seuls, hors sujet.
+
+  locuteur:
+    consigne: Déduit du contenu du message, jamais de l'identité de l'auteur.
+    codes:
+      particulier: S'exprime comme client ou citoyen.
+      professionnel: S'exprime au nom d'une entreprise, d'une collectivité, d'un métier.
+      salarie: Se présente comme salarié ou ancien salarié d'ENGIE.
+      media: Média, journaliste, compte d'information.
+      politique: Élu, parti, militant identifié par son propos.
+      indetermine: Impossible à dire.
+
+# Mots-clés utilisés pour le pré-étiquetage automatique (avant codage par l'agent)
+pre_etiquetage:
+  jeu_concours: ["concours", "à gagner", "a gagner", "tente ta chance", "tentez votre chance", "pour participer", "tirage au sort", "#concours", "#jeuconcours", "gagnez", "remporte", "je participe", "je tente"]
+  lien_energie: ["énergie", "energie", "électricité", "electricite", "renouvelable", "verte", "vert", "solaire", "photovolta", "panneau", "borne", "recharge", "ruche", "abeille", "biodiversité", "équipes vertes", "equipes vertes", "décarbon", "decarbon", "100 %", "100%", "hydraul", "transition"]
+  btob: ["entreprise", "entreprises", "collectivité", "collectivités", "industriel", "b2b", "btob", "solution", "offre", "contactez", "en savoir plus", "étude de cas", "client", "décideur", "décarbonation de"]
+  appel_action: ["en savoir plus", "contactez", "découvrez", "inscrivez", "téléchargez", "demandez", "prenez rendez-vous", "lien en bio", "learn more", "contact us"]
+
+# Échantillon recodé à l'aveugle pour mesurer la cohérence du codage
+controle:
+  part_double_codage: 0.10
+  accord_minimum: 0.80

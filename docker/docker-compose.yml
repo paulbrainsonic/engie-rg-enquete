@@ -1,0 +1,23 @@
+# Surveillance continue des pages (newsrooms, pages partenaires, programmes des candidats).
+# Image officielle : github.com/dgtlmoon/changedetection.io (Apache-2.0)
+#
+# Lancer :  docker compose -f docker/docker-compose.yml up -d   → http://localhost:5000
+# Puis :    Settings → API → copier la clé dans .env (CHANGEDETECTION_API_KEY)
+#           python -m enquete watch-import
+# Pour les pages qui demandent du JavaScript, voir la section « Playwright » du
+# docker-compose.yml officiel du projet.
+services:
+  changedetection:
+    image: ghcr.io/dgtlmoon/changedetection.io
+    container_name: changedetection
+    hostname: changedetection
+    volumes:
+      - changedetection-data:/datastore
+    ports:
+      - 127.0.0.1:5000:5000
+    environment:
+      - TZ=Europe/Paris
+    restart: unless-stopped
+
+volumes:
+  changedetection-data:

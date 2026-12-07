@@ -1,0 +1,89 @@
+# Comptes à collecter, par organisation.
+#
+# IMPORTANT : les identifiants ci-dessous sont des points de départ. Lancer d'abord
+#   python -m enquete discover --groupe tous
+# qui interroge les moteurs de recherche des plateformes et écrit ses propositions dans
+# config/comptes_decouverts.yaml. Recopier ensuite ici les comptes validés et passer
+# `verifie: true`. Seules les organisations `verifie: true` sont collectées par défaut.
+#
+# Champs possibles par organisation :
+#   nom, groupe (cible | contexte | partenaire | concurrent), recherche (nom à chercher),
+#   domaine (site web, pour la bibliothèque Google Ads et les pages),
+#   instagram, tiktok, youtube, x, threads (identifiants sans @),
+#   linkedin (URL de la page entreprise), facebook (URL de la page),
+#   facebook_page_id (ID de page Meta, plus fiable pour la bibliothèque pub),
+#   tiktok_annonceur (nom d'annonceur TikTok), linkedin_annonceur (nom d'entreprise LinkedIn)
+
+organisations:
+  engie:
+    nom: ENGIE
+    groupe: cible
+    recherche: ENGIE
+    domaine: engie.fr
+    linkedin: https://www.linkedin.com/company/engie/
+    instagram: null
+    tiktok: null
+    youtube: null
+    x: null
+    threads: null
+    facebook: null
+    facebook_page_id: null
+    tiktok_annonceur: ENGIE
+    linkedin_annonceur: ENGIE
+    verifie: false
+
+  roland_garros:
+    nom: Roland-Garros
+    groupe: contexte
+    recherche: Roland-Garros
+    domaine: rolandgarros.com
+    instagram: rolandgarros
+    tiktok: null
+    youtube: null
+    x: rolandgarros
+    linkedin: null
+    facebook: null
+    verifie: false
+
+  edf:
+    nom: EDF
+    groupe: concurrent
+    recherche: EDF
+    domaine: edf.fr
+    linkedin: https://www.linkedin.com/company/edf/
+    tiktok_annonceur: EDF
+    linkedin_annonceur: EDF
+    verifie: false
+
+  totalenergies:
+    nom: TotalEnergies
+    groupe: concurrent
+    recherche: TotalEnergies
+    domaine: totalenergies.fr
+    linkedin: https://www.linkedin.com/company/totalenergies/
+    tiktok_annonceur: TotalEnergies
+    linkedin_annonceur: TotalEnergies
+    verifie: false
+
+  # Partenaires de Roland-Garros 2026 — liste issue d'une source secondaire
+  # (sports-khabri.com), à confirmer sur rolandgarros.com avant collecte.
+  bnp_paribas: {nom: BNP Paribas, groupe: partenaire, niveau: principal, recherche: BNP Paribas, domaine: bnpparibas.com, verifie: false}
+  emirates: {nom: Emirates, groupe: partenaire, niveau: premium, recherche: Emirates, domaine: emirates.com, verifie: false}
+  lacoste: {nom: Lacoste, groupe: partenaire, niveau: premium, recherche: Lacoste, domaine: lacoste.com, verifie: false}
+  renault: {nom: Renault, groupe: partenaire, niveau: premium, recherche: Renault, domaine: renault.fr, verifie: false}
+  rolex: {nom: Rolex, groupe: partenaire, niveau: premium, recherche: Rolex, domaine: rolex.com, verifie: false}
+  all_accor: {nom: ALL Accor, groupe: partenaire, niveau: officiel, recherche: ALL Accor, domaine: all.accor.com, verifie: false}
+  haier: {nom: Haier, groupe: partenaire, niveau: officiel, recherche: Haier, verifie: false}
+  infosys: {nom: Infosys, groupe: partenaire, niveau: officiel, recherche: Infosys, domaine: infosys.com, verifie: false}
+  mastercard: {nom: Mastercard, groupe: partenaire, niveau: officiel, recherche: Mastercard, verifie: false}
+  perrier: {nom: Perrier, groupe: partenaire, niveau: officiel, recherche: Perrier, verifie: false}
+  wilson: {nom: Wilson, groupe: partenaire, niveau: officiel, recherche: Wilson Tennis, verifie: false}
+  adecco: {nom: Adecco, groupe: partenaire, niveau: fournisseur, recherche: Adecco, verifie: false}
+  isdin: {nom: ISDIN, groupe: partenaire, niveau: fournisseur, recherche: ISDIN, verifie: false}
+  jcdecaux: {nom: JCDecaux, groupe: partenaire, niveau: fournisseur, recherche: JCDecaux, verifie: false}
+  lavazza: {nom: Lavazza, groupe: partenaire, niveau: fournisseur, recherche: Lavazza, verifie: false}
+  magnum: {nom: Magnum, groupe: partenaire, niveau: fournisseur, recherche: Magnum, verifie: false}
+  moet_hennessy: {nom: Moët & Chandon, groupe: partenaire, niveau: fournisseur, recherche: Moët & Chandon, verifie: false}
+  orange: {nom: Orange, groupe: partenaire, niveau: fournisseur, recherche: Orange, verifie: false}
+  schweppes: {nom: Schweppes, groupe: partenaire, niveau: fournisseur, recherche: Schweppes, verifie: false}
+  stella_artois: {nom: Stella Artois, groupe: partenaire, niveau: fournisseur, recherche: Stella Artois, verifie: false}

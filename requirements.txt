@@ -1,0 +1,11 @@
+# Socle (collectes + tables d'analyse) — installé dans GitHub Actions
+requests>=2.32
+pyyaml>=6.0
+python-dotenv>=1.0
+feedparser>=6.0          # Google News RSS
+trafilatura>=2.0         # extraction du texte des articles et des pages (github.com/adbar/trafilatura)
+pandas>=2.2
+
+# Tests
+pytest>=8.0
+responses>=0.25

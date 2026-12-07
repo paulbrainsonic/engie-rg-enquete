@@ -1,0 +1,11 @@
+# Options, à installer sur ton ordinateur selon les besoins
+-r requirements.txt
+
+mediacloud>=4.0              # Media Cloud (clé gratuite : search.mediacloud.org)
+googlenewsdecoder>=0.1       # décodage des liens Google News pour récupérer le texte intégral
+
+# Collectes de secours sans ScrapeCreators (comptes dédiés conseillés)
+instaloader>=4.14            # github.com/instaloader/instaloader
+yt-dlp>=2025.1.1             # github.com/yt-dlp/yt-dlp
+youtube-comment-downloader>=0.1.76
+crawl4ai>=0.7                # pages dynamiques (github.com/unclecode/crawl4ai) ; puis : crawl4ai-setup

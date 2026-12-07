@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Données brutes : contiennent des données personnelles non pseudonymisées
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Node (CLI ScrapeCreators)
+node_modules/
+
+# Docker
+docker/changedetection-data/
+outils/4cat/
+
+# Divers
+.DS_Store

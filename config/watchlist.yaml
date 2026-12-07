@@ -1,0 +1,25 @@
+# Pages surveillées en continu (changedetection.io) et pages converties en texte pour le volet III.
+# `python -m enquete watch-import` envoie cette liste à changedetection.io.
+# `python -m enquete collect pages` récupère le texte des pages `extraire: true`.
+# Les URL ci-dessous sont à vérifier au premier lancement : une URL morte est signalée
+# dans data/logs/runs.jsonl et l'agent volet III la remplace.
+
+pages:
+  # Newsrooms
+  - {url: "https://www.engie.com/journalistes/communiques-de-presse", tag: newsroom-engie, extraire: true}
+  - {url: "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse", tag: newsroom-edf, extraire: true}
+  - {url: "https://totalenergies.com/fr/actualites/communiques-de-presse", tag: newsroom-totalenergies, extraire: true}
+  - {url: "https://www.fft.fr/actualites", tag: newsroom-fft, extraire: false}
+  # Partenaires Roland-Garros (page officielle à confirmer)
+  - {url: "https://www.rolandgarros.com/fr-fr/page/partenaires", tag: rg-partenaires, extraire: true}
+
+# Pages programme des candidats à la présidentielle 2027 : à compléter par l'agent volet IV
+# au moment de la collecte, à partir des déclarations officielles de candidature.
+# Format : - {url: "...", tag: "candidat-<nom>", extraire: true}
+candidats: []
+
+# Pages de campagne potentiellement retirées : interrogées via la Wayback Machine (CDX)
+wayback:
+  - {url: "engie.fr/*roland*", de: 2026-03-01, a: 2026-07-31}
+  - {url: "engie.com/*roland*", de: 2026-03-01, a: 2026-07-31}
+  - {url: "rolandgarros.com/fr-fr/page/partenaires*", de: 2026-04-01, a: 2026-07-31}

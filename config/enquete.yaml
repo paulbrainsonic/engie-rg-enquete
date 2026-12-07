@@ -1,0 +1,42 @@
+# Paramètres généraux de l'enquête ENGIE × Roland-Garros
+# Les dates sont au format AAAA-MM-JJ (inclusives).
+
+enquete:
+  nom: "ENGIE × Roland-Garros"
+  pays: FR          # code pays pour les bibliothèques publicitaires et la presse
+  langue: fr
+
+periodes:
+  # Volet I : dispositif social media 2026 (avant, pendant et après le tournoi)
+  dispositif: {debut: 2026-04-01, fin: 2026-06-30}
+  # Tournoi 2026 (qualifications comprises)
+  tournoi: {debut: 2026-05-18, fin: 2026-06-07}
+  # Volet II, cercle 2 : conversations autour d'ENGIE pendant RG
+  ecoute_rg: {debut: 2026-05-11, fin: 2026-06-14}
+  # Volet II cercle 3 et volet IV : l'année écoulée
+  annee: {debut: 2025-12-01, fin: 2026-11-30}
+  # Volet III : partenariats EDF / TotalEnergies
+  concurrents: {debut: 2025-12-01, fin: 2026-11-30}
+
+# Garde-fous de consommation ScrapeCreators (1 crédit ≈ 1 requête pour la plupart des endpoints)
+budget:
+  credits_max_par_run: 3000
+  pages_max_posts: 8          # pages de posts par compte et par plateforme
+  pages_max_commentaires: 3   # pages de commentaires par post
+  pages_max_recherche: 3      # pages par requête de recherche
+  posts_max_avec_commentaires: 80   # nombre max de posts dont on récupère les commentaires, par organisation
+  cache_max_age: "7d"         # réutiliser les réponses en cache (0 crédit) quand l'endpoint le permet
+
+# Mots qui signalent un contenu lié au tournoi (insensible à la casse et aux accents)
+mots_roland_garros:
+  - roland-garros
+  - roland garros
+  - rolandgarros
+  - "#rg2026"
+  - "#rg26"
+  - porte d'auteuil
+  - terre battue
+  - philippe-chatrier
+  - court central
+
+plateformes_actives: [instagram, tiktok, linkedin, facebook, youtube, x, threads, reddit]

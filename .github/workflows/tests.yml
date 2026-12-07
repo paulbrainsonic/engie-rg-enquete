@@ -1,0 +1,20 @@
+name: Tests
+
+on:
+  push:
+    paths: ["enquete/**", "tests/**", "requirements.txt", "config/**"]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - name: Vérifier que les fichiers YAML de config se lisent
+        run: python -c "from enquete.config import Settings; s = Settings.load(); print(len(s.comptes['organisations']), 'organisations')"

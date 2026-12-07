@@ -1,0 +1,78 @@
+# Requêtes de recherche par volet. Modifiables librement.
+
+# Volet II — écoute
+ecoute:
+  cercle_2_pendant_rg:      # période : periodes.ecoute_rg
+    requetes:
+      - ENGIE Roland-Garros
+      - ENGIE Roland Garros
+      - "#ENGIE #RolandGarros"
+      - ENGIE tennis
+      - ENGIE énergie verte Roland-Garros
+    hashtags: [rolandgarros, rg2026]
+  cercle_3_annee:           # période : periodes.annee
+    requetes:
+      - ENGIE
+      - ENGIE facture
+      - ENGIE prix électricité
+      - ENGIE gaz
+      - ENGIE service client
+      - ENGIE renouvelables
+      - ENGIE éolien
+      - ENGIE solaire
+      - ENGIE nucléaire
+      - ENGIE résultats
+      - ENGIE greenwashing
+      - ENGIE sponsoring
+    plateformes: [tiktok, x, threads, reddit, linkedin, youtube, instagram]
+
+# Volet I — advocacy (prises de parole de salariés sur LinkedIn)
+advocacy:
+  requetes:
+    - ENGIE Roland-Garros
+    - "#ENGIE Roland-Garros"
+    - fier ENGIE Roland-Garros
+    - ENGIE partenaire Roland-Garros énergie
+    - ENGIE Impact Together
+  recherche_google:
+    - 'site:linkedin.com/posts "ENGIE" "Roland-Garros"'
+    - 'site:linkedin.com/posts "ENGIE" "Roland Garros"'
+
+# Volet I et III — influence (contenus d'autres comptes citant la marque et le tournoi)
+influence:
+  requetes:
+    - ENGIE Roland-Garros
+    - "@engie roland garros"
+  hashtags: [engie, engiexrolandgarros]
+
+# Volet IV — presse
+presse:
+  transition:
+    - transition énergétique
+    - décarbonation industrie
+    - programmation pluriannuelle de l'énergie
+    - sobriété énergétique
+  renouvelables:
+    - éolien en mer
+    - énergie solaire photovoltaïque
+    - biométhane
+    - stockage batteries électricité
+  tennis:
+    - Roland-Garros 2026
+    - Fédération française de tennis
+    - sponsoring tennis
+  engie:
+    - ENGIE
+    - ENGIE Roland-Garros
+    - ENGIE résultats
+  presidentielle:
+    - présidentielle 2027 énergie
+    - programme énergie candidat présidentielle
+    - présidentielle 2027 nucléaire
+    - présidentielle 2027 prix de l'électricité
+    - présidentielle 2027 éolien
+  concurrents:
+    - EDF partenariat
+    - TotalEnergies partenariat
+    - EDF sponsoring
+    - TotalEnergies sponsoring

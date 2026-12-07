@@ -1,0 +1,8 @@
+{
+  "name": "engie-rg-enquete-outils",
+  "private": true,
+  "description": "CLI ScrapeCreators pour les vérifications ponctuelles des agents (npx scrapecreators ...)",
+  "devDependencies": {
+    "@scrapecreators/cli": "latest"
+  }
+}
