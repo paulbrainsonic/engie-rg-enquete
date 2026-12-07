@@ -1,0 +1,1910 @@
+# Propositions automatiques : à vérifier une par une avant de les recopier dans comptes.yaml
+engie:
+  nom: ENGIE
+  propositions:
+    instagram:
+    - handle: engienortham
+      nom: ENGIE North America
+      certifie: false
+      abonnes: 6413
+    - handle: engieimpact
+      nom: ENGIE Impact
+      certifie: null
+      abonnes: null
+    - handle: engie
+      nom: ENGIE
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: ENGIEGROUP
+      nom: null
+      abonnes: 29.3K
+    - handle: Engieroblox
+      nom: null
+      abonnes: 123K
+    - handle: ENGIEBrasil
+      nom: null
+      abonnes: 10.4K
+    threads:
+    - handle: mind.engineer_
+      nom: 베비투스
+      certifie: false
+    - handle: engine_2005
+      nom: ''
+      certifie: false
+    - handle: makweengineering
+      nom: KONTRAKTOR ELEKTRIKAL WIRING
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '539784956185869'
+      nom: ENGIE
+      certifie: BLUE_VERIFIED
+      likes: 743419
+      instagram: engie
+      abonnes_instagram: 63541
+    - facebook_page_id: '123875660969932'
+      nom: ENGIE
+      certifie: BLUE_VERIFIED
+      likes: 743419
+      instagram: engie_particuliers
+      abonnes_instagram: 37905
+    - facebook_page_id: '287058614715780'
+      nom: ENGIE
+      certifie: BLUE_VERIFIED
+      likes: 743419
+      instagram: engieitalia
+      abonnes_instagram: 13064
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR05450523677143597057
+        nom: ENGIE
+        nb_ads_estime: 500
+      - advertiser_id: AR02228725754722516993
+        nom: ENGIE
+        nb_ads_estime: 200
+      - advertiser_id: AR09974305785334726657
+        nom: ENGIE
+        nb_ads_estime: 58
+      domaines:
+      - engie.fr
+      - engie.be
+      - engie.nl
+roland_garros:
+  nom: Roland-Garros
+  propositions:
+    instagram:
+    - handle: rolandgarros
+      nom: Roland-Garros
+      certifie: true
+      abonnes: 5153402
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: rolandgarros
+      nom: null
+      abonnes: 930K
+    - handle: khsdgis
+      nom: null
+      abonnes: '681'
+    - handle: ROADTOROLANDGARROS
+      nom: null
+      abonnes: 8.73K
+    threads:
+    - handle: rolandgarros
+      nom: Roland-Garros
+      certifie: true
+    - handle: janjandaduya
+      nom: Roland Garros
+      certifie: false
+    - handle: garros_zg
+      nom: Caffe Bar Roland Garros
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '196363369919'
+      nom: ROLAND-GARROS
+      certifie: BLUE_VERIFIED
+      likes: 5008658
+      instagram: rolandgarros
+      abonnes_instagram: 5153401
+    - facebook_page_id: '279983042106132'
+      nom: Aéroport de La Réunion Roland Garros
+      certifie: BLUE_VERIFIED
+      likes: 58316
+      instagram: aeroportlareunionrolandgarros
+      abonnes_instagram: 10203
+    - facebook_page_id: '1228152037038802'
+      nom: 𝗥𝗼𝗹𝗮𝗻𝗱 𝗚𝗮𝗿𝗿𝗼𝘀 𝗙𝗮𝗻 𝗦𝗵𝗼𝗽
+      certifie: NOT_VERIFIED
+      likes: 23
+      instagram: null
+      abonnes_instagram: null
+    google_ads:
+      annonceurs: []
+      domaines: []
+edf:
+  nom: EDF
+  propositions:
+    instagram:
+    - handle: environmental_defense_fund
+      nom: Environmental Defense Fund
+      certifie: true
+      abonnes: 89941
+    - handle: edfpower_na
+      nom: EDF power solutions North America
+      certifie: false
+      abonnes: 8044
+    - handle: edfenergy
+      nom: EDF 🇬🇧
+      certifie: true
+      abonnes: 16935
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: 1.1edf
+      nom: null
+      abonnes: 171K
+    - handle: imEDF
+      nom: null
+      abonnes: 1.44K
+    - handle: channel/UC3mEK0jwf7e0eY8xOHolmYw
+      nom: null
+      abonnes: ''
+    threads:
+    - handle: edgefest
+      nom: Lori-Jo
+      certifie: false
+    - handle: dr.edgarc
+      nom: Dr Edgar Arturo Contreras Quiroz
+      certifie: false
+    - handle: edg78275
+      nom: edg
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '139331629464336'
+      nom: EDF
+      certifie: BLUE_VERIFIED
+      likes: 197995
+      instagram: edfofficiel
+      abonnes_instagram: 63167
+    - facebook_page_id: '108510759173291'
+      nom: EDF
+      certifie: BLUE_VERIFIED
+      likes: 43741
+      instagram: edfenergy
+      abonnes_instagram: 16935
+    - facebook_page_id: '473191156175163'
+      nom: EDF Action
+      certifie: NOT_VERIFIED
+      likes: 16653
+      instagram: edfactionclimate
+      abonnes_instagram: 6566
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR03098978298890289153
+        nom: EDF
+        nb_ads_estime: 600
+      - advertiser_id: AR03619067004138291201
+        nom: edf
+        nb_ads_estime: 1
+      - advertiser_id: AR05441912542593024001
+        nom: Edflex
+        nb_ads_estime: 37
+      domaines:
+      - edf.fr
+      - edf.org
+      - medfin.ai
+totalenergies:
+  nom: TotalEnergies
+  propositions:
+    instagram:
+    - handle: totalenergies
+      nom: TotalEnergies
+      certifie: true
+      abonnes: 169993
+    - handle: totalenergies_us
+      nom: TotalEnergies USA
+      certifie: true
+      abonnes: 12251
+    - handle: totalenergies_ng
+      nom: TotalEnergies Nigeria
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: TotalEnergies
+      nom: null
+      abonnes: 92.5K
+    - handle: TotalEnergiesSpain
+      nom: null
+      abonnes: 2.7K
+    - handle: TotalEnergies_procycling
+      nom: null
+      abonnes: 43.4K
+    threads:
+    - handle: totalenergies
+      nom: TotalEnergies
+      certifie: true
+    - handle: totalenergies_tg
+      nom: TotalEnergies Togo
+      certifie: true
+    - handle: totalenergies_id
+      nom: TotalEnergies Indonesia
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '348421431917453'
+      nom: TotalEnergies Africa Cup of Nations
+      certifie: BLUE_VERIFIED
+      likes: 11002515
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '81753537108'
+      nom: TotalEnergies
+      certifie: BLUE_VERIFIED
+      likes: 10572609
+      instagram: totalenergies_fr
+      abonnes_instagram: 40557
+    - facebook_page_id: '127117650719611'
+      nom: TotalEnergies
+      certifie: BLUE_VERIFIED
+      likes: 10572609
+      instagram: totalenergies_be
+      abonnes_instagram: 5821
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR18043011117751468033
+        nom: TotalEnergies
+        nb_ads_estime: 76
+      - advertiser_id: AR14610665978560774145
+        nom: TotalEnergies
+        nb_ads_estime: 3
+      - advertiser_id: AR09970063869474766849
+        nom: TotalEnergies
+        nb_ads_estime: 1
+      domaines:
+      - totalenergies.fr
+      - totalenergies.nl
+      - totalenergies.lu
+bnp_paribas:
+  nom: BNP Paribas
+  propositions:
+    instagram:
+    - handle: bnpparibas
+      nom: BNP Paribas
+      certifie: null
+      abonnes: null
+    - handle: bnpparibasopen
+      nom: BNP Paribas Open
+      certifie: true
+      abonnes: 483415
+    - handle: bnppam
+      nom: BNP Paribas Asset Management
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: InvestimentiBNPParibas
+      nom: null
+      abonnes: 27.7K
+    - handle: bnpparibasopen
+      nom: null
+      abonnes: 77.6K
+    - handle: BNPParibasProduitsdeBourse
+      nom: null
+      abonnes: 46.3K
+    threads:
+    - handle: bnpparibas
+      nom: BNP Paribas
+      certifie: true
+    - handle: barodabnpparibasmf
+      nom: Baroda BNP Paribas Mutual Fund
+      certifie: false
+    - handle: mabanquebnpparibas
+      nom: Ma Banque BNP Paribas
+      certifie: true
+    facebook_page:
+    - facebook_page_id: '299501810516'
+      nom: Ma Banque BNP Paribas
+      certifie: BLUE_VERIFIED
+      likes: 316976
+      instagram: mabanquebnpparibas
+      abonnes_instagram: 27701
+    - facebook_page_id: '107590839282206'
+      nom: BNP Paribas Bank Polska
+      certifie: BLUE_VERIFIED
+      likes: 225392
+      instagram: bnpparibaspl
+      abonnes_instagram: 7634
+    - facebook_page_id: '195153047210884'
+      nom: BNP Paribas Fortis België
+      certifie: BLUE_VERIFIED
+      likes: 82890
+      instagram: bnpparibasfortisprivatebanking
+      abonnes_instagram: 2440
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR06108606400257064961
+        nom: BNP Paribas
+        nb_ads_estime: 67
+      - advertiser_id: AR03239520074175873025
+        nom: BNP PARIBAS
+        nb_ads_estime: 43
+      - advertiser_id: AR14216742049301921793
+        nom: BNP PARIBAS
+        nb_ads_estime: 1
+      domaines:
+      - bnpparibas.nl
+      - bnpparibas.de
+      - bnpparibas.pl
+emirates:
+  nom: Emirates
+  propositions:
+    instagram:
+    - handle: emirates
+      nom: Emirates
+      certifie: true
+      abonnes: 9160263
+    - handle: emirates_news
+      nom: Emirates News
+      certifie: true
+      abonnes: 749987
+    - handle: emiratescabincrewss
+      nom: ️❤️EMIRATES CABIN CREW✈️❤️
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: emirates
+      nom: null
+      abonnes: 2.13M
+    - handle: UAETeamEmirates
+      nom: null
+      abonnes: 96.4K
+    - handle: uaevideos
+      nom: null
+      abonnes: 500K
+    threads:
+    - handle: emirates
+      nom: Emirates
+      certifie: false
+    - handle: 7.emirate
+      nom: 7emirate
+      certifie: false
+    - handle: emirates_247
+      nom: Emirates24/7
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '158307244279033'
+      nom: Emirates
+      certifie: BLUE_VERIFIED
+      likes: 12593862
+      instagram: emirates
+      abonnes_instagram: 9160264
+    - facebook_page_id: '138819296501'
+      nom: The Emirates FA Cup
+      certifie: BLUE_VERIFIED
+      likes: 10285645
+      instagram: emiratesfacup
+      abonnes_instagram: 3947151
+    - facebook_page_id: '145946908593125'
+      nom: Temu United Arab Emirates
+      certifie: BLUE_VERIFIED
+      likes: 227921
+      instagram: temu_uae
+      abonnes_instagram: 215731
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR11339158139015528449
+        nom: Emirates
+        nb_ads_estime: 2000
+      - advertiser_id: AR01904230272451215361
+        nom: OKM Emirates FZE
+        nb_ads_estime: 16
+      - advertiser_id: AR00020030284359532545
+        nom: EMF EMIRATES LLC
+        nb_ads_estime: 1
+      domaines:
+      - emirates.com
+      - emiratescx.com
+      - emiratesnbd.com
+lacoste:
+  nom: Lacoste
+  propositions:
+    instagram:
+    - handle: lacoste
+      nom: Lacoste
+      certifie: true
+      abonnes: 8902865
+    - handle: lacoste_heritage
+      nom: Lacoste Heritage
+      certifie: false
+      abonnes: 5793
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: RaphaelLacoste
+      nom: null
+      abonnes: 16K
+    - handle: Lacoste
+      nom: null
+      abonnes: 112K
+    - handle: upnorthjake
+      nom: null
+      abonnes: 6.82K
+    threads:
+    - handle: lacoste
+      nom: Lacoste
+      certifie: true
+    - handle: lacoste.putehh._
+      nom: Cari Aku Ke ?
+      certifie: false
+    - handle: lacostewang
+      nom: 王緒昇🇹🇼｜房仲｜台派｜兩岸互不隸屬
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '25440047420'
+      nom: Lacoste
+      certifie: BLUE_VERIFIED
+      likes: 16664475
+      instagram: lacoste
+      abonnes_instagram: 8902865
+    - facebook_page_id: '641821555874815'
+      nom: Lacoste
+      certifie: BLUE_VERIFIED
+      likes: 16664475
+      instagram: lacostebrasil
+      abonnes_instagram: 1555650
+    - facebook_page_id: '178176155587224'
+      nom: Lacoste
+      certifie: BLUE_VERIFIED
+      likes: 16664475
+      instagram: lacoste_tokyo
+      abonnes_instagram: 112313
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR09249723765749710849
+        nom: LACOSTE
+        nb_ads_estime: 18
+      - advertiser_id: AR01682795846162186241
+        nom: Lacoste SA
+        nb_ads_estime: 20
+      - advertiser_id: AR17149860221733044225
+        nom: Anais Lacoste
+        nb_ads_estime: 4
+      domaines:
+      - lacoste.ua
+      - lacoste.in
+      - lacoste.sa
+renault:
+  nom: Renault
+  propositions:
+    instagram:
+    - handle: renaultgroup
+      nom: Renault Group
+      certifie: true
+      abonnes: 185030
+    - handle: renaultindia
+      nom: Renault India
+      certifie: null
+      abonnes: null
+    - handle: renaultuk
+      nom: Renault UK
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: Renault
+      nom: null
+      abonnes: 3.81K
+    - handle: MarcRenault
+      nom: null
+      abonnes: 2.47K
+    - handle: RenaultBrasil
+      nom: null
+      abonnes: 951K
+    threads:
+    - handle: renault_france
+      nom: Renault France
+      certifie: true
+    - handle: renaultgroup
+      nom: Renault Group
+      certifie: true
+    - handle: jn_renault
+      nom: Jani Renault ⭐シ︎
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '107996345919864'
+      nom: Renault
+      certifie: BLUE_VERIFIED
+      likes: 18321590
+      instagram: renaultbrasil
+      abonnes_instagram: 700820
+    - facebook_page_id: '223968877680152'
+      nom: Renault
+      certifie: BLUE_VERIFIED
+      likes: 18321590
+      instagram: renault_france
+      abonnes_instagram: 285979
+    - facebook_page_id: '85969866019'
+      nom: Renault
+      certifie: BLUE_VERIFIED
+      likes: 18321590
+      instagram: renaultuk
+      abonnes_instagram: 66786
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR08317561716141457409
+        nom: PL-Renault
+        nb_ads_estime: 28
+      - advertiser_id: AR00582601232686776321
+        nom: RENAULT SAS
+        nb_ads_estime: 8000
+      - advertiser_id: AR14393210083557244929
+        nom: Renault SAS
+        nb_ads_estime: 5000
+      domaines:
+      - renault.fr
+      - renault.re
+      - renault.es
+rolex:
+  nom: Rolex
+  propositions:
+    instagram:
+    - handle: rolex
+      nom: ROLEX
+      certifie: null
+      abonnes: null
+    - handle: bobswatches
+      nom: Bobs Watches Buy & Sell Rolex
+      certifie: true
+      abonnes: 319271
+    - handle: rolexboutiqueluxuryswiss
+      nom: Rolex Boutique Luxury Swiss
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: Rolex-x5j
+      nom: null
+      abonnes: 202K
+    - handle: ROLEX
+      nom: null
+      abonnes: 2.84M
+    - handle: Rollexexe
+      nom: null
+      abonnes: 668K
+    threads:
+    - handle: rolex
+      nom: ROLEX
+      certifie: true
+    - handle: rolex168622
+      nom: '114270'
+      certifie: false
+    - handle: rolextaigor
+      nom: SURENDRA TAIGOR
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '288607211258386'
+      nom: ROLEX
+      certifie: BLUE_VERIFIED
+      likes: 8167836
+      instagram: rolex
+      abonnes_instagram: 17894572
+    - facebook_page_id: '355333218492757'
+      nom: Prophet Rolex
+      certifie: NOT_VERIFIED
+      likes: 4180922
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '144914546874'
+      nom: Rolex Paris Masters
+      certifie: BLUE_VERIFIED
+      likes: 214957
+      instagram: rolexparismasters
+      abonnes_instagram: 263544
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR12796435010630451201
+        nom: Rolex
+        nb_ads_estime: 2
+      - advertiser_id: AR01749561044059029505
+        nom: ROLEX SA
+        nb_ads_estime: 400
+      - advertiser_id: AR08895665619853115393
+        nom: Rolex France
+        nb_ads_estime: 30000
+      domaines:
+      - rolex.com
+      - brolex.ro
+      - rolex.org
+all_accor:
+  nom: ALL Accor
+  propositions:
+    instagram:
+    - handle: all.accor
+      nom: ALL Accor
+      certifie: true
+      abonnes: 694963
+    - handle: all.accor_northamerica
+      nom: ALL Accor
+      certifie: true
+      abonnes: 17039
+    - handle: accor
+      nom: Accor Group
+      certifie: true
+      abonnes: 145584
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: ALLAccor
+      nom: null
+      abonnes: 38.7K
+    - handle: accor
+      nom: null
+      abonnes: 10K
+    - handle: channel/UCCZPzMuE2YPJddPRRD5zrxQ
+      nom: null
+      abonnes: ''
+    threads:
+    - handle: accor
+      nom: Accor Group
+      certifie: false
+    - handle: all.according
+      nom: ALL ACCORDING | Marketing Agency
+      certifie: false
+    - handle: all_accor_hacker
+      nom: ''
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '495365177167253'
+      nom: ALL Accor
+      certifie: BLUE_VERIFIED
+      likes: 2520780
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '133548153355256'
+      nom: ALL Accor
+      certifie: BLUE_VERIFIED
+      likes: 2520780
+      instagram: all.accor
+      abonnes_instagram: 694963
+    - facebook_page_id: '578324855512434'
+      nom: ALL Accor
+      certifie: BLUE_VERIFIED
+      likes: 2520780
+      instagram: all.accor_eu
+      abonnes_instagram: 52673
+    google_ads:
+      annonceurs: []
+      domaines: []
+haier:
+  nom: Haier
+  propositions:
+    instagram:
+    - handle: haieramerica
+      nom: Haier Appliances
+      certifie: true
+      abonnes: 11140
+    - handle: haierglobal
+      nom: Haier Global
+      certifie: false
+      abonnes: 85084
+    - handle: haiersmarthome
+      nom: Haier Smart Home
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: HaierThailandOfficial
+      nom: null
+      abonnes: 509K
+    - handle: HaierIndia
+      nom: null
+      abonnes: 725K
+    - handle: HaierEnergyGlobal
+      nom: null
+      abonnes: 64.2K
+    threads:
+    - handle: haiersog
+      nom: shedaatam
+      certifie: false
+    - handle: haier.indonesia
+      nom: Haier Indonesia
+      certifie: false
+    - handle: haier_2112
+      nom: haier_2112
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '252209751532'
+      nom: Haier
+      certifie: BLUE_VERIFIED
+      likes: 18445908
+      instagram: haierpakistanofficial
+      abonnes_instagram: 190180
+    - facebook_page_id: '220581674623460'
+      nom: Haier
+      certifie: BLUE_VERIFIED
+      likes: 18445908
+      instagram: haieruk
+      abonnes_instagram: 25916
+    - facebook_page_id: '337386459612279'
+      nom: Haier
+      certifie: BLUE_VERIFIED
+      likes: 18445908
+      instagram: haierindia
+      abonnes_instagram: 268318
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR03114774054733611009
+        nom: Haier France
+        nb_ads_estime: 800
+      - advertiser_id: AR13394412355085926401
+        nom: Haier France
+        nb_ads_estime: 32
+      - advertiser_id: AR05217865272949473281
+        nom: Haier France
+        nb_ads_estime: 19
+      domaines:
+      - haier.com
+      - haier-ac.pl
+      - haier.co.uk
+infosys:
+  nom: Infosys
+  propositions:
+    instagram:
+    - handle: infosys
+      nom: Infosys
+      certifie: true
+      abonnes: 359799
+    - handle: infosys_foundation_usa
+      nom: Infosys Foundation USA
+      certifie: false
+      abonnes: 2102
+    - handle: infosysamericas
+      nom: Infosys Americas
+      certifie: false
+      abonnes: 55621
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: Infosys
+      nom: null
+      abonnes: 90K
+    - handle: InfosysPrize
+      nom: null
+      abonnes: 10.7K
+    - handle: InfosysConsulting
+      nom: null
+      abonnes: '680'
+    threads:
+    - handle: infosys
+      nom: Infosys
+      certifie: true
+    - handle: info.ssdcollege
+      nom: anju chauhan
+      certifie: false
+    - handle: infosys.infosys
+      nom: Infosys Infosys
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '436826960480'
+      nom: Infosys
+      certifie: BLUE_VERIFIED
+      likes: 867695
+      instagram: infosys
+      abonnes_instagram: 359799
+    - facebook_page_id: '206770396537521'
+      nom: Infosys BPM
+      certifie: NOT_VERIFIED
+      likes: 5175
+      instagram: infosysbpm
+      abonnes_instagram: 15993
+    - facebook_page_id: '295587070626928'
+      nom: Adroit Infosystems
+      certifie: NOT_VERIFIED
+      likes: 12228
+      instagram: adroitinfosys
+      abonnes_instagram: 359
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR08733406333845372929
+        nom: INFOSYSTEM
+        nb_ads_estime: 1
+      - advertiser_id: AR14793302298817724417
+        nom: HQ INFOSYSTEM
+        nb_ads_estime: 13
+      - advertiser_id: AR09528087871878070273
+        nom: Infosystem AG
+        nb_ads_estime: 5
+      domaines:
+      - infosys.com
+      - infosystem.ch
+      - infosysbpm.com
+mastercard:
+  nom: Mastercard
+  propositions:
+    instagram:
+    - handle: mastercard
+      nom: Mastercard
+      certifie: true
+      abonnes: 324988
+    - handle: wearemastercard
+      nom: Mastercard Careers
+      certifie: true
+      abonnes: 23236
+    - handle: cntr4growth
+      nom: Mastercard Center for Inclusive Growth
+      certifie: false
+      abonnes: 9713
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: Mastercard
+      nom: null
+      abonnes: 114K
+    - handle: Mastercardnews
+      nom: null
+      abonnes: 22K
+    - handle: mastercardfdn_scholars_ubc
+      nom: null
+      abonnes: '768'
+    threads:
+    - handle: mastercard
+      nom: Mastercard
+      certifie: true
+    - handle: master.cardies
+      nom: nya
+      certifie: false
+    - handle: master_cardhub
+      nom: Master CardHub
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '118506734852309'
+      nom: Mastercard
+      certifie: BLUE_VERIFIED
+      likes: 15805095
+      instagram: mastercard
+      abonnes_instagram: 324988
+    - facebook_page_id: '453150811428411'
+      nom: Mastercard
+      certifie: BLUE_VERIFIED
+      likes: 15805095
+      instagram: mastercardde
+      abonnes_instagram: 17819
+    - facebook_page_id: '133165990086295'
+      nom: Mastercard
+      certifie: BLUE_VERIFIED
+      likes: 15805095
+      instagram: mastercardpoland
+      abonnes_instagram: 12580
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR10927381628435038209
+        nom: Mastercard
+        nb_ads_estime: 1
+      - advertiser_id: AR10709889260569231361
+        nom: Mastercard
+        nb_ads_estime: 1
+      - advertiser_id: AR01677614998911713281
+        nom: MASTERCARD FRANCE
+        nb_ads_estime: 6
+      domaines:
+      - mastercard.it
+      - mastercard.be
+      - mastercard.ua
+perrier:
+  nom: Perrier
+  propositions:
+    instagram:
+    - handle: perrier
+      nom: Perrier
+      certifie: null
+      abonnes: null
+    - handle: maisonperrierusa
+      nom: Maison Perrier USA
+      certifie: true
+      abonnes: 44891
+    - handle: maisonperrierglobal
+      nom: Maison Perrier
+      certifie: true
+      abonnes: 9389
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: claireperrier
+      nom: null
+      abonnes: 54.6K
+    - handle: perrier
+      nom: null
+      abonnes: 16.9K
+    - handle: MaisonPerrier
+      nom: null
+      abonnes: '988'
+    threads:
+    - handle: perrierbb_
+      nom: Perrierbb
+      certifie: false
+    - handle: perriermi
+      nom: 矮, 미스아이
+      certifie: true
+    - handle: cynperrier
+      nom: Cynthia Perrier
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '177822619674'
+      nom: Champagne Perrier-Jouët
+      certifie: BLUE_VERIFIED
+      likes: 245512
+      instagram: perrierjouet
+      abonnes_instagram: 200373
+    - facebook_page_id: '150246828346511'
+      nom: RPO - Rémi Perrier Organisation
+      certifie: NOT_VERIFIED
+      likes: 8149
+      instagram: rpospectacles
+      abonnes_instagram: 8432
+    - facebook_page_id: '1459241767640795'
+      nom: Perrier
+      certifie: BLUE_VERIFIED
+      likes: 1402521
+      instagram: perrierbe
+      abonnes_instagram: 3224
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR02583466156174082049
+        nom: PERRIER
+        nb_ads_estime: 24
+      - advertiser_id: AR02980751610306625537
+        nom: PERRIER 73
+        nb_ads_estime: 4
+      - advertiser_id: AR07174238381109411841
+        nom: PERRIER 73
+        nb_ads_estime: 3
+      domaines:
+      - perrierbois.fr
+      - lesperrieres.ch
+      - coursperrier.fr
+wilson:
+  nom: Wilson
+  propositions:
+    instagram:
+    - handle: wilsontennis
+      nom: Wilson Tennis
+      certifie: true
+      abonnes: 804703
+    - handle: wilson
+      nom: Wilson Sporting Goods
+      certifie: true
+      abonnes: 447001
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: WilsonRacquet
+      nom: null
+      abonnes: 28.9K
+    - handle: uktennisguy
+      nom: null
+      abonnes: '36'
+    - handle: wilsontennis7119
+      nom: null
+      abonnes: '9'
+    threads:
+    - handle: wilsontennis
+      nom: Wilson Tennis
+      certifie: true
+    - handle: wilson_bruce_love_tennis
+      nom: 呂小鴨
+      certifie: false
+    - handle: wilsontennisjp
+      nom: WilsonTennisJapan
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '26577873656'
+      nom: Wilson Tennis
+      certifie: BLUE_VERIFIED
+      likes: 661369
+      instagram: wilsontennis
+      abonnes_instagram: 804703
+    - facebook_page_id: '1541629739482650'
+      nom: Wilson Tennis
+      certifie: BLUE_VERIFIED
+      likes: 661369
+      instagram: wilsontennismy
+      abonnes_instagram: 10539
+    - facebook_page_id: '944608482296830'
+      nom: Wilson Tennis
+      certifie: BLUE_VERIFIED
+      likes: 661369
+      instagram: wilson.spain
+      abonnes_instagram: 34885
+    google_ads:
+      annonceurs: []
+      domaines:
+      - wilsontenniscamps.com
+adecco:
+  nom: Adecco
+  propositions:
+    instagram:
+    - handle: adeccousa
+      nom: Adecco USA
+      certifie: null
+      abonnes: null
+    - handle: adeccogroup
+      nom: The Adecco Group
+      certifie: null
+      abonnes: null
+    - handle: adeccogroupusfoundation_
+      nom: Adecco Group US Foundation
+      certifie: false
+      abonnes: 385
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: AdeccoColombia
+      nom: null
+      abonnes: 2.37K
+    - handle: adeccoaustralia3568
+      nom: null
+      abonnes: '77'
+    - handle: AdeccoLuxembourg-jobs
+      nom: null
+      abonnes: '797'
+    threads:
+    - handle: adeccotaiwan
+      nom: Adecco Taiwan
+      certifie: false
+    - handle: adeccoaustralia1
+      nom: Adecco Australia
+      certifie: false
+    - handle: adecofcards
+      nom: Declan
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '332432346780016'
+      nom: Adecco Portugal
+      certifie: BLUE_VERIFIED
+      likes: 56997
+      instagram: adeccoportugal
+      abonnes_instagram: 30404
+    - facebook_page_id: '164570806924155'
+      nom: Adecco Nederland
+      certifie: BLUE_VERIFIED
+      likes: 46592
+      instagram: adecconl
+      abonnes_instagram: 6353
+    - facebook_page_id: '174269299275395'
+      nom: Adecco Magyarország
+      certifie: NOT_VERIFIED
+      likes: 34215
+      instagram: adecco.magyarorszag
+      abonnes_instagram: 728
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR00589411848227389441
+        nom: Adecco Srbija
+        nb_ads_estime: 1
+      - advertiser_id: AR07303745663857065985
+        nom: Adecco Bulgaria
+        nb_ads_estime: 2
+      - advertiser_id: AR12459033340613230593
+        nom: Adecco Sweden AB
+        nb_ads_estime: 4
+      domaines:
+      - adecco.fr
+      - adecco.pt
+      - adecco.it
+isdin:
+  nom: ISDIN
+  propositions:
+    instagram:
+    - handle: isdin
+      nom: ISDIN
+      certifie: null
+      abonnes: null
+    - handle: isdinusa
+      nom: ISDIN USA
+      certifie: true
+      abonnes: 112116
+    - handle: isdinmexico
+      nom: ISDIN México
+      certifie: true
+      abonnes: 567693
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: isdin
+      nom: null
+      abonnes: 16.3K
+    - handle: ISDINCOL
+      nom: null
+      abonnes: '3'
+    - handle: isdinitalia7127
+      nom: null
+      abonnes: '615'
+    threads:
+    - handle: isdinusa
+      nom: ISDIN USA
+      certifie: true
+    - handle: it.isdin
+      nom: Диана ☠️
+      certifie: false
+    - handle: isdincerr
+      nom: İsmail Dinçer
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '191164670898139'
+      nom: ISDIN
+      certifie: NOT_VERIFIED
+      likes: 787778
+      instagram: isdin
+      abonnes_instagram: 694293
+    - facebook_page_id: '474318792774080'
+      nom: ISDIN
+      certifie: NOT_VERIFIED
+      likes: 787778
+      instagram: isdinportugal
+      abonnes_instagram: 100557
+    - facebook_page_id: '187165405462742'
+      nom: ISDIN
+      certifie: NOT_VERIFIED
+      likes: 787778
+      instagram: isdindeutschland
+      abonnes_instagram: 14519
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR14281547943247872001
+        nom: ISDIN S.A
+        nb_ads_estime: 8
+      - advertiser_id: AR13002479246247985153
+        nom: ISDIN CORP
+        nb_ads_estime: 8
+      - advertiser_id: AR00896739349784166401
+        nom: ISDIN Sarl
+        nb_ads_estime: 6
+      domaines:
+      - isdin.com
+      - beisdintzedek.org
+      - parisdinterieur.fr
+jcdecaux:
+  nom: JCDecaux
+  propositions:
+    instagram:
+    - handle: jcdecauxna
+      nom: JCDecaux North America
+      certifie: false
+      abonnes: 5713
+    - handle: jcdecauxglobal
+      nom: JCDecaux Global
+      certifie: false
+      abonnes: 14794
+    - handle: jcdecauxau
+      nom: JCDecaux Australia
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: JCDecaux
+      nom: null
+      abonnes: 23.4K
+    - handle: JCDecauxInside
+      nom: null
+      abonnes: 3.96K
+    - handle: jcdecauxnorthamerica8829
+      nom: null
+      abonnes: '7'
+    threads:
+    - handle: jcdecauxtransport
+      nom: JCDecaux Transport
+      certifie: false
+    - handle: jcdecauxglobal
+      nom: JCDecaux Global
+      certifie: false
+    - handle: _jcdecaux_
+      nom: ''
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '102424586115771'
+      nom: Story Urbaine
+      certifie: NOT_VERIFIED
+      likes: 59
+      instagram: jcdecaux_france
+      abonnes_instagram: 6274
+    - facebook_page_id: '107125404932581'
+      nom: JC Decaux
+      certifie: NOT_VERIFIED
+      likes: null
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '101887495394748'
+      nom: JCDecaux Portugal
+      certifie: NOT_VERIFIED
+      likes: 1136
+      instagram: jcdecaux_pt
+      abonnes_instagram: 3368
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR07896945501440835585
+        nom: JCDECAUX FRANCE
+        nb_ads_estime: 6
+      - advertiser_id: AR12295530051687940097
+        nom: JCDecaux Ireland
+        nb_ads_estime: 2
+      - advertiser_id: AR15615818609362731009
+        nom: JCDecaux España SLU
+        nb_ads_estime: 2
+      domaines:
+      - jcdecaux.ie
+      - jcdecaux.es
+      - jcdecaux.pl
+lavazza:
+  nom: Lavazza
+  propositions:
+    instagram:
+    - handle: lavazzaofficial
+      nom: Lavazza
+      certifie: true
+      abonnes: 172906
+    - handle: lavazzausa
+      nom: Lavazza USA
+      certifie: null
+      abonnes: null
+    - handle: 1895bylavazza
+      nom: 1895 Coffee Designers
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: lavazza
+      nom: null
+      abonnes: 45.8K
+    - handle: BasementCaf%C3%A9
+      nom: null
+      abonnes: 108K
+    - handle: lavazzagroup
+      nom: null
+      abonnes: '945'
+    threads:
+    - handle: lavazza25
+      nom: Anastasia Ana
+      certifie: false
+    - handle: lavazza_
+      nom: Yana | Gym | Strength training 💪
+      certifie: false
+    - handle: lavazza1004
+      nom: 꿈꾸는 소녀
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '524433234402962'
+      nom: Lavazza
+      certifie: BLUE_VERIFIED
+      likes: 1051991
+      instagram: lavazzadanmark
+      abonnes_instagram: 11588
+    - facebook_page_id: '734995519865563'
+      nom: Lavazza
+      certifie: BLUE_VERIFIED
+      likes: 1051991
+      instagram: lavazzait
+      abonnes_instagram: 90827
+    - facebook_page_id: '1461757587378485'
+      nom: Lavazza
+      certifie: BLUE_VERIFIED
+      likes: 1051991
+      instagram: lavazzauk
+      abonnes_instagram: 75352
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR14242744769154383873
+        nom: Luigi Lavazza S.p.A.
+        nb_ads_estime: 400
+      - advertiser_id: AR07307597966053736449
+        nom: Lavazza North America, Inc
+        nb_ads_estime: 1
+      - advertiser_id: AR09986568964936826881
+        nom: Lavazza Professional UK Ltd
+        nb_ads_estime: 14
+      domaines:
+      - lavazza.fr
+      - lavazza.it
+      - lavazza.dk
+magnum:
+  nom: Magnum
+  propositions:
+    instagram:
+    - handle: magnum
+      nom: Magnum Ice Cream
+      certifie: null
+      abonnes: null
+    - handle: magnumphotos
+      nom: Magnum Photos
+      certifie: true
+      abonnes: 4240571
+    - handle: magnumicecream
+      nom: Magnum Ice Cream US
+      certifie: true
+      abonnes: 98074
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: ElMagnum
+      nom: null
+      abonnes: 2.35M
+    - handle: Magnum_L7
+      nom: null
+      abonnes: 199K
+    - handle: channel/UCMppGEfY5Idu4p4W0FO3P1Q
+      nom: null
+      abonnes: ''
+    threads:
+    - handle: magnumopusmnasir
+      nom: Magnum Opus M Nasir
+      certifie: false
+    - handle: magnum
+      nom: Magnum Ice Cream
+      certifie: true
+    - handle: magnum.kz
+      nom: Magnum Cash&Carry
+      certifie: true
+    facebook_page:
+    - facebook_page_id: '160304414008258'
+      nom: Magnum
+      certifie: BLUE_VERIFIED
+      likes: 11666896
+      instagram: magnum
+      abonnes_instagram: 802056
+    - facebook_page_id: '107723767376002'
+      nom: Magnum Quest
+      certifie: NOT_VERIFIED
+      likes: 108195
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '15974534830'
+      nom: Magnum Photos
+      certifie: BLUE_VERIFIED
+      likes: 1294257
+      instagram: magnumphotos
+      abonnes_instagram: 4240571
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR05814798373416337409
+        nom: Magnum RF
+        nb_ads_estime: 12
+      - advertiser_id: AR17775660209713184769
+        nom: Magnum SRL
+        nb_ads_estime: 1
+      - advertiser_id: AR08083433909146091521
+        nom: Magnum de vin
+        nb_ads_estime: 61
+      domaines:
+      - magnum.gt
+      - magnum.fr
+      - magnumbc.lt
+moet_hennessy:
+  nom: Moët & Chandon
+  propositions:
+    instagram:
+    - handle: moetchandon
+      nom: Moët & Chandon Official
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: moet
+      nom: null
+      abonnes: 10.8K
+    - handle: moetchandonupragency
+      nom: null
+      abonnes: ''
+    - handle: MoetandChandonUSA
+      nom: null
+      abonnes: '53'
+    threads:
+    - handle: moet_chandon1020
+      nom: Moët
+      certifie: false
+    - handle: moet_chandon_2025
+      nom: Moët
+      certifie: false
+    - handle: moetchandon007
+      nom: Moët Chandon
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '38995979792'
+      nom: Moët & Chandon
+      certifie: BLUE_VERIFIED
+      likes: 1516996
+      instagram: moetchandon
+      abonnes_instagram: 1026275
+    - facebook_page_id: '294615374037461'
+      nom: Moet Chandon
+      certifie: NOT_VERIFIED
+      likes: 550
+      instagram: null
+      abonnes_instagram: null
+    - facebook_page_id: '454877138432581'
+      nom: Moet Chandon
+      certifie: NOT_VERIFIED
+      likes: null
+      instagram: null
+      abonnes_instagram: null
+    google_ads:
+      annonceurs: []
+      domaines: []
+orange:
+  nom: Orange
+  propositions:
+    instagram:
+    - handle: orange_band
+      nom: ☆ORANGE☆
+      certifie: true
+      abonnes: 5848
+    - handle: orange
+      nom: Orange
+      certifie: null
+      abonnes: null
+    - handle: theorangecircleca
+      nom: The Orange Circle
+      certifie: false
+      abonnes: 7571
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: Or-ang-E
+      nom: null
+      abonnes: 221K
+    - handle: orangesVA
+      nom: null
+      abonnes: 85.5K
+    - handle: AnnoyingOrange
+      nom: null
+      abonnes: 14M
+    threads:
+    - handle: orange.97_
+      nom: ORANGE 🍊🇻🇳
+      certifie: true
+    - handle: orange___1015
+      nom: 🍊
+      certifie: false
+    - handle: orange_030
+      nom: 玉珍🌼 鉤針編織
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '131619693520002'
+      nom: Orange
+      certifie: BLUE_VERIFIED
+      likes: 31889169
+      instagram: orange_egypt
+      abonnes_instagram: 1039642
+    - facebook_page_id: '170852259598827'
+      nom: Orange
+      certifie: BLUE_VERIFIED
+      likes: 31889169
+      instagram: orange_france
+      abonnes_instagram: 107854
+    - facebook_page_id: '140789625940610'
+      nom: Orange
+      certifie: BLUE_VERIFIED
+      likes: 31889169
+      instagram: orange_polska
+      abonnes_instagram: 23562
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR01353355920230318081
+        nom: Orange
+        nb_ads_estime: 16
+      - advertiser_id: AR17706188649843916801
+        nom: ORANGE
+        nb_ads_estime: 5
+      - advertiser_id: AR10437522122786996225
+        nom: ORANGE
+        nb_ads_estime: 3
+      domaines:
+      - orange.be
+      - orange.fr
+      - orange.ma
+schweppes:
+  nom: Schweppes
+  propositions:
+    instagram:
+    - handle: schweppes
+      nom: Schweppes
+      certifie: null
+      abonnes: null
+    - handle: schweppesus
+      nom: Schweppes
+      certifie: null
+      abonnes: null
+    - handle: schweppeseurope
+      nom: House of Schweppes Europe
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: schweppes1441
+      nom: null
+      abonnes: 5.4K
+    - handle: schweppesfortheexperienced355
+      nom: null
+      abonnes: 44.7K
+    - handle: SchweppesDeutschland
+      nom: null
+      abonnes: 3.5K
+    threads:
+    - handle: schweppe
+      nom: Andrea Olmstead-Schweppe
+      certifie: false
+    - handle: schweppes.23
+      nom: NiK
+      certifie: false
+    - handle: schweppes1391
+      nom: Михаил Дорощук
+      certifie: false
+    facebook_page:
+    - facebook_page_id: '505997059274715'
+      nom: Schweppes Europe
+      certifie: NOT_VERIFIED
+      likes: 1875
+      instagram: schweppeseurope
+      abonnes_instagram: 59358
+    - facebook_page_id: '130946176975426'
+      nom: Schweppes
+      certifie: BLUE_VERIFIED
+      likes: 449305
+      instagram: schweppes_de
+      abonnes_instagram: 28870
+    - facebook_page_id: '569635200102425'
+      nom: Schweppes
+      certifie: BLUE_VERIFIED
+      likes: 449305
+      instagram: schweppes_at
+      abonnes_instagram: 4063
+    google_ads:
+      annonceurs:
+      - advertiser_id: AR12424218266992377857
+        nom: SCHWEPPES SA
+        nb_ads_estime: 5
+      - advertiser_id: AR06634822357389148161
+        nom: Orangina Schweppes France
+        nb_ads_estime: 1000
+      domaines:
+      - schweppes.it
+      - schweppes.es
+      - schweppes.se
+stella_artois:
+  nom: Stella Artois
+  propositions:
+    instagram:
+    - handle: stellaartoisusa
+      nom: Stella Artois USA
+      certifie: null
+      abonnes: null
+    - handle: stellaartoisbrasil
+      nom: Stella Artois
+      certifie: null
+      abonnes: null
+    - handle: stellaartoisafrica
+      nom: Stella Artois Africa
+      certifie: null
+      abonnes: null
+    tiktok:
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    - handle: null
+      nom: null
+      certifie: false
+      abonnes: null
+    youtube:
+    - handle: StellaArtoisKorea
+      nom: null
+      abonnes: 5.23K
+    - handle: StellaArtois
+      nom: null
+      abonnes: 63K
+    - handle: StellaArtoisUK
+      nom: null
+      abonnes: 4.66K
+    threads:
+    - handle: stellaartois
+      nom: Stella Artois
+      certifie: true
+    - handle: _stella_artois___
+      nom: Stella Artois 🌸
+      certifie: false
+    - handle: stellaartoisbrasil
+      nom: Stella Artois
+      certifie: true
+    facebook_page:
+    - facebook_page_id: '88276686377'
+      nom: Stella Artois
+      certifie: BLUE_VERIFIED
+      likes: 8006546
+      instagram: stellaartois
+      abonnes_instagram: 308476
+    - facebook_page_id: '286861344662855'
+      nom: Stella Artois
+      certifie: BLUE_VERIFIED
+      likes: 8006546
+      instagram: stellaartoisbrasil
+      abonnes_instagram: 402896
+    - facebook_page_id: '203468776336103'
+      nom: Stella Artois
+      certifie: BLUE_VERIFIED
+      likes: 8006546
+      instagram: stellaartoisusa
+      abonnes_instagram: 42134
+    google_ads:
+      annonceurs: []
+      domaines:
+      - stellaartois.com
+      - mystellaartois.bg
+      - stellaartois.com.ar
