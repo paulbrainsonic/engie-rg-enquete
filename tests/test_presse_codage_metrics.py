@@ -1,3 +1,4 @@
+import pytest
 import json
 from datetime import date
 
@@ -100,6 +101,7 @@ def test_ecriture_tolere_les_caracteres_isoles(store):
 def test_gdelt_attend_et_reessaie_sur_429(settings, store, pseudo, monkeypatch):
     from enquete.collectors import press
     monkeypatch.setattr(press.time, "sleep", lambda s: None)
+    monkeypatch.setattr(press, "_gdelt_failures", [0])
     responses.get(press.GDELT_URL, status=429, body="Please limit requests")
     responses.get(press.GDELT_URL, json={"articles": [{"url": "https://lemedia.fr/a", "title": "A",
                                                        "seendate": "20261201T080000Z", "domain": "lemedia.fr"}]})
@@ -116,3 +118,17 @@ def test_wayback_sans_capture(settings, store, pseudo):
     run = Run("pages", settings, store, pseudo=pseudo, needs_scrapecreators=False)
     collect_wayback(run)
     assert run.errors == []
+
+
+@responses.activate
+def test_gdelt_coupe_apres_refus_repetes(monkeypatch):
+    from enquete.collectors import press
+    monkeypatch.setattr(press.time, "sleep", lambda s: None)
+    monkeypatch.setattr(press, "_gdelt_failures", [0])
+    responses.get(press.GDELT_URL, status=429, body="Please limit requests")
+    for _ in range(press.GDELT_MAX_FAILURES):
+        assert press.gdelt_get({"query": "x"}).status_code == 429
+    calls = len(responses.calls)
+    with pytest.raises(RuntimeError):
+        press.gdelt_get({"query": "x"})
+    assert len(responses.calls) == calls  # plus aucun appel

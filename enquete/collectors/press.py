@@ -29,18 +29,29 @@ GDELT_PAUSE = 6  # GDELT limite à une requête toutes les 5 secondes
 _last_gdelt = [0.0]
 
 
+_gdelt_failures = [0]
+GDELT_MAX_FAILURES = 3
+
+
 def gdelt_get(params: dict) -> requests.Response:
-    """Appel GDELT espacé, avec jusqu'à 3 nouveaux essais en cas de 429."""
-    for attempt in range(4):
+    """Appel GDELT espacé. Après 3 requêtes refusées d'affilée (429), GDELT est considéré
+    indisponible pour le reste de la collecte, au lieu de faire attendre des heures."""
+    if _gdelt_failures[0] >= GDELT_MAX_FAILURES:
+        raise RuntimeError("GDELT indisponible depuis cette machine (trop de refus 429) : étape ignorée")
+    for attempt in range(2):
         wait = _last_gdelt[0] + GDELT_PAUSE - time.monotonic()
         if wait > 0:
             time.sleep(wait)
         resp = requests.get(GDELT_URL, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
         _last_gdelt[0] = time.monotonic()
         if resp.status_code != 429:
+            _gdelt_failures[0] = 0
             return resp
-        time.sleep(15 * (attempt + 1))
+        time.sleep(20)
+    _gdelt_failures[0] += 1
     return resp
+
+
 USER_AGENT = "Mozilla/5.0 (enquete-engie-rg; veille presse)"
 
 
