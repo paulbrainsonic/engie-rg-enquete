@@ -86,6 +86,8 @@ def collect_wayback(run: Run, max_snapshots: int = 40) -> None:
         if resp is None or resp.status_code != 200 or not resp.text.strip():
             continue
         rows = resp.json()
+        if len(rows) < 2:  # aucune capture pour ce motif
+            continue
         header, snapshots = rows[0], rows[1:]
         for snap in snapshots:
             rec = dict(zip(header, snap))

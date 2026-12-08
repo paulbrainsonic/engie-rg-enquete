@@ -88,3 +88,31 @@ def test_cli_parse():
     args = build_parser().parse_args(["collect", "owned", "--groupe", "partenaire", "--plateformes",
                                       "instagram,tiktok", "--top-commentaires", "5"])
     assert args.plateformes == ["instagram", "tiktok"] and args.top_commentaires == 5
+
+
+def test_ecriture_tolere_les_caracteres_isoles(store):
+    store.write_items("listening", [Item(item_id="x:post:1", platform="x", kind="post", collector="listening",
+                                         text="éolien \ud83c coupé")])
+    assert store.read_items(["listening"])[0]["text"].startswith("éolien ")
+
+
+@responses.activate
+def test_gdelt_attend_et_reessaie_sur_429(settings, store, pseudo, monkeypatch):
+    from enquete.collectors import press
+    monkeypatch.setattr(press.time, "sleep", lambda s: None)
+    responses.get(press.GDELT_URL, status=429, body="Please limit requests")
+    responses.get(press.GDELT_URL, json={"articles": [{"url": "https://lemedia.fr/a", "title": "A",
+                                                       "seendate": "20261201T080000Z", "domain": "lemedia.fr"}]})
+    run = Run("press", settings, store, pseudo=pseudo, needs_scrapecreators=False)
+    press.gdelt_articles(run, "engie", "ENGIE", Period(date(2026, 11, 1), date(2026, 11, 30)))
+    assert store.read_items(["press"])[0]["url"] == "https://lemedia.fr/a"
+
+
+@responses.activate
+def test_wayback_sans_capture(settings, store, pseudo):
+    from enquete.collectors.pages import collect_wayback
+    settings.watchlist = {"wayback": [{"url": "engie.fr/*roland*", "de": "2026-03-01", "a": "2026-07-31"}]}
+    responses.get("https://web.archive.org/cdx/search/cdx", json=[])
+    run = Run("pages", settings, store, pseudo=pseudo, needs_scrapecreators=False)
+    collect_wayback(run)
+    assert run.errors == []

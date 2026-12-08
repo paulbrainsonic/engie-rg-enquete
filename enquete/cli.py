@@ -48,10 +48,12 @@ def build_parser() -> argparse.ArgumentParser:
     o.add_argument("--sans-commentaires", action="store_true")
     o.add_argument("--top-commentaires", type=int, default=None,
                    help="Nombre de posts RG (les plus engageants) dont on récupère les commentaires")
+    o.add_argument("--pages-max", type=int, default=None, help="Pages de posts par compte (remplace la config)")
     a = csub.add_parser("ads", help="Bibliothèques publicitaires")
     a.add_argument("--groupe", default="cible", choices=GROUPES)
     a.add_argument("--bibliotheques", type=_csv, default=ALL_LIBRARIES)
     a.add_argument("--details-linkedin", type=int, default=40)
+    a.add_argument("--pages-max", type=int, default=None, help="Pages par bibliothèque (remplace la config)")
     v = csub.add_parser("advocacy", help="Posts LinkedIn de personnes citant ENGIE et le tournoi")
     v.add_argument("--max-details", type=int, default=120)
     l = csub.add_parser("listening", help="Écoute par mots-clés")
@@ -141,6 +143,8 @@ def _collect(args, settings: Settings, store: Store) -> int:
     from enquete.collectors.base import Run
     from enquete.scrapecreators import BudgetExceeded
 
+    if getattr(args, "pages_max", None):
+        settings.enquete.setdefault("budget", {})["pages_max_posts"] = args.pages_max
     needs_sc = args.what not in ("press", "articles", "pages", "wayback")
     name = {"owned": "owned", "ads": "ads", "advocacy": "advocacy", "listening": "listening", "press": "press",
             "articles": "articles", "pages": "pages", "wayback": "pages"}[args.what]

@@ -25,6 +25,8 @@ on:
           - listening-2
           - listening-3
           - presse-complet
+          - presse-complement
+          - complement-payant
           - metrics
       plancher_credits:
         description: "Arrêter si le solde de crédits passe sous ce seuil"
@@ -104,7 +106,7 @@ jobs:
               etape owned-partenaire python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 &&
               etape listening-2      python -m enquete collect listening --cercle 2 &&
               etape listening-3      python -m enquete collect listening --cercle 3 &&
-              etape presse           bash -c "python -m enquete collect press && python -m enquete collect pages && python -m enquete collect wayback && python -m enquete collect articles --max 500"
+              etape presse           bash -c "python -m enquete collect press; python -m enquete collect pages; python -m enquete collect wayback; python -m enquete collect articles --max 500"
               ;;
             discover)            etape discover python -m enquete discover --groupe tous ;;
             discover-complement) etape discover-complement python -m enquete discover --groupe tous --plateformes tiktok,linkedin ;;
@@ -117,7 +119,15 @@ jobs:
             owned-partenaire)    etape owned-partenaire python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 ;;
             listening-2)         etape listening-2 python -m enquete collect listening --cercle 2 ;;
             listening-3)         etape listening-3 python -m enquete collect listening --cercle 3 ;;
-            presse-complet)      etape presse bash -c "python -m enquete collect press && python -m enquete collect pages && python -m enquete collect wayback && python -m enquete collect articles --max 500" ;;
+            presse-complet)      etape presse bash -c "python -m enquete collect press; python -m enquete collect pages; python -m enquete collect wayback; python -m enquete collect articles --max 500" ;;
+            presse-complement)   etape presse-complement bash -c "python -m enquete collect press --sources gdelt; python -m enquete collect wayback; python -m enquete collect articles --max 1500" ;;
+            complement-payant)
+              etape advocacy         python -m enquete collect advocacy &&
+              etape owned-cible      python -m enquete collect owned --groupe cible --plateformes linkedin,tiktok,facebook &&
+              etape linkedin-concurrent python -m enquete collect owned --groupe concurrent --plateformes linkedin &&
+              etape linkedin-partenaire python -m enquete collect owned --groupe partenaire --plateformes linkedin --top-commentaires 10 &&
+              etape ads-cible-complet python -m enquete collect ads --groupe cible --bibliotheques meta,linkedin,google --pages-max 30 --details-linkedin 80
+              ;;
             metrics)             enregistrer metrics ;;
           esac
 

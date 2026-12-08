@@ -81,7 +81,8 @@ class Store:
         count = 0
         with path.open("a", encoding="utf-8") as fh:
             for item in items:
-                fh.write(json.dumps(item.to_dict(), ensure_ascii=False) + "\n")
+                line = json.dumps(item.to_dict(), ensure_ascii=False)
+                fh.write(line.encode("utf-8", "replace").decode("utf-8") + "\n")
                 count += 1
         return count
 

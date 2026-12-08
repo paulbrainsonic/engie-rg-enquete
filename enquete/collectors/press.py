@@ -12,6 +12,7 @@ Aucune de ces sources ne consomme de crédits ScrapeCreators.
 from __future__ import annotations
 
 import csv
+import time
 from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote_plus, urlparse
 
@@ -24,6 +25,22 @@ from enquete.normalize import to_iso
 from enquete.storage import Item
 
 GDELT_URL = "https://api.gdeltproject.org/api/v2/doc/doc"
+GDELT_PAUSE = 6  # GDELT limite à une requête toutes les 5 secondes
+_last_gdelt = [0.0]
+
+
+def gdelt_get(params: dict) -> requests.Response:
+    """Appel GDELT espacé, avec jusqu'à 3 nouveaux essais en cas de 429."""
+    for attempt in range(4):
+        wait = _last_gdelt[0] + GDELT_PAUSE - time.monotonic()
+        if wait > 0:
+            time.sleep(wait)
+        resp = requests.get(GDELT_URL, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
+        _last_gdelt[0] = time.monotonic()
+        if resp.status_code != 429:
+            return resp
+        time.sleep(15 * (attempt + 1))
+    return resp
 USER_AGENT = "Mozilla/5.0 (enquete-engie-rg; veille presse)"
 
 
@@ -94,7 +111,7 @@ def gdelt_articles(run: Run, theme: str, query: str, period: Period) -> None:
     params = {"query": f'"{query}" sourcelang:french' if " " in query else f"{query} sourcelang:french",
               "mode": "artlist", "format": "json", "maxrecords": 250, "sort": "datedesc",
               "startdatetime": _gdelt_dt(start), "enddatetime": _gdelt_dt(min(period.end, today), end=True)}
-    resp = requests.get(GDELT_URL, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
+    resp = gdelt_get(params)
     resp.raise_for_status()
     try:
         data = resp.json()
@@ -123,7 +140,7 @@ def gdelt_timelines(run: Run, conf: dict, period: Period) -> None:
                     params = {"query": f'"{query}" sourcelang:french' if " " in query else f"{query} sourcelang:french",
                               "mode": mode, "format": "json", "startdatetime": _gdelt_dt(period.start),
                               "enddatetime": _gdelt_dt(min(period.end, date.today()), end=True)}
-                    resp = requests.get(GDELT_URL, params=params, headers={"User-Agent": USER_AGENT}, timeout=60)
+                    resp = gdelt_get(params)
                     if resp.status_code != 200:
                         continue
                     try:
