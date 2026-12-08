@@ -168,17 +168,13 @@ mois,platform,query,messages
 2026-04,reddit,ENGIE service client,3
 2026-04,reddit,ENGIE solaire,7
 2026-04,reddit,ENGIE sponsoring,7
-2026-04,tiktok,ENGIE,1
 2026-04,tiktok,ENGIE facture,2
 2026-04,tiktok,ENGIE gaz,1
 2026-04,tiktok,ENGIE greenwashing,1
 2026-04,tiktok,ENGIE nucléaire,5
 2026-04,tiktok,ENGIE prix électricité,1
-2026-04,tiktok,ENGIE renouvelables,1
 2026-04,tiktok,ENGIE résultats,2
 2026-04,tiktok,ENGIE service client,1
-2026-04,tiktok,ENGIE solaire,1
-2026-04,tiktok,ENGIE sponsoring,1
 2026-04,x,ENGIE facture,1
 2026-04,x,ENGIE nucléaire,2
 2026-04,x,ENGIE renouvelables,2
@@ -230,15 +226,13 @@ mois,platform,query,messages
 2026-05,reddit,ENGIE tennis,10
 2026-05,reddit,ENGIE énergie verte Roland-Garros,5
 2026-05,tiktok,#rg2026,23
-2026-05,tiktok,ENGIE,1
 2026-05,tiktok,ENGIE Roland Garros,2
-2026-05,tiktok,ENGIE Roland-Garros,9
+2026-05,tiktok,ENGIE Roland-Garros,5
 2026-05,tiktok,ENGIE facture,1
 2026-05,tiktok,ENGIE gaz,1
 2026-05,tiktok,ENGIE nucléaire,2
 2026-05,tiktok,ENGIE prix électricité,1
 2026-05,tiktok,ENGIE résultats,1
-2026-05,tiktok,ENGIE sponsoring,2
 2026-05,tiktok,ENGIE tennis,1
 2026-05,youtube,ENGIE gaz,1
 2026-05,youtube,ENGIE nucléaire,21
@@ -288,15 +282,11 @@ mois,platform,query,messages
 2026-06,reddit,ENGIE tennis,4
 2026-06,reddit,ENGIE énergie verte Roland-Garros,3
 2026-06,tiktok,#rg2026,14
-2026-06,tiktok,ENGIE,1
 2026-06,tiktok,ENGIE Roland Garros,1
-2026-06,tiktok,ENGIE Roland-Garros,9
+2026-06,tiktok,ENGIE Roland-Garros,6
 2026-06,tiktok,ENGIE facture,1
 2026-06,tiktok,ENGIE greenwashing,1
-2026-06,tiktok,ENGIE renouvelables,1
-2026-06,tiktok,ENGIE solaire,1
-2026-06,tiktok,ENGIE sponsoring,3
-2026-06,tiktok,ENGIE éolien,2
+2026-06,tiktok,ENGIE éolien,1
 2026-06,x,ENGIE,1
 2026-06,x,ENGIE nucléaire,1
 2026-06,x,ENGIE renouvelables,1
