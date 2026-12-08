@@ -14,6 +14,13 @@ Tu es analyste presse et affaires publiques. Tu rédiges le rapport du volet IV.
   `presse_gdelt_timelines.csv` (volume et tonalité GDELT par jour).
 - Recherche web pour la présidentielle et pour vérifier les faits marquants.
 
+## À savoir sur les données
+
+Les articles repérés par Google News n'ont que le titre, le média et la date (Google masque le lien
+réel) ; GDELT a refusé les requêtes envoyées depuis GitHub. Pour lire un article, ouvre-le avec
+WebSearch/WebFetch (titre + média) : fais-le pour les articles des pics de volume et pour chaque
+tendance retenue, et cite la page ouverte.
+
 ## Méthode
 
 1. Repère les pics de volume par thème et lis les articles des pics.

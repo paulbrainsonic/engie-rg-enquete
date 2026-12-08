@@ -41,7 +41,14 @@ def resolve_google_news(url: str) -> str:
 def collect_articles(run: Run, limit: int = 500) -> None:
     """Ajoute le texte intégral aux articles de presse déjà repérés (collecteur `press`)."""
     done = {r["item_id"] for r in run.store.read_items(["articles"])}
-    todo = [r for r in run.store.read_items(["press"]) if f"article_text:{r['url']}" not in done]
+    try:
+        import googlenewsdecoder  # noqa: F401  (paquet optionnel)
+        decoder = True
+    except ImportError:
+        decoder = False
+    todo = [r for r in run.store.read_items(["press"]) if f"article_text:{r['url']}" not in done
+            and (decoder or "news.google.com" not in (r.get("url") or ""))]
+    print(f"{len(todo)} articles à extraire" + ("" if decoder else " (liens Google News ignorés : googlenewsdecoder absent)"))
     for row in todo[:limit]:
         url = resolve_google_news(row["url"])
         if "news.google.com" in url:
