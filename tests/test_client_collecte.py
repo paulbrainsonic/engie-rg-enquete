@@ -134,3 +134,14 @@ def test_cli_journalise_meme_en_cas_d_exception(monkeypatch, tmp_path):
     assert cli.main(["collect", "advocacy"]) == 1
     log = (tmp_path / "data" / "logs" / "runs.jsonl").read_text(encoding="utf-8")
     assert "panne simulée" in log and '"arret": "erreur"' in log
+
+
+@responses.activate
+def test_facebook_passe_par_l_url_de_la_page(settings, store, pseudo):
+    settings.comptes["organisations"]["engie"].update({"instagram": None, "facebook_page_id": "123"})
+    responses.get(BASE_URL + "/v1/facebook/profile/posts", json={"posts": [
+        {"id": "p1", "text": "Roland-Garros", "publishTime": 1780000000, "reactionCount": 5}], "cursor": None})
+    run = Run("owned", settings, store, client=ScrapeCreatorsClient("cle", CreditBudget(100), pause=0), pseudo=pseudo)
+    collect_owned(run, "cible", ["facebook"], with_comments=False)
+    assert "url=https%3A%2F%2Fwww.facebook.com%2F123" in responses.calls[0].request.url
+    assert store.read_items(["owned"])[0]["item_id"] == "facebook:post:p1"

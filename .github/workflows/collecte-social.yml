@@ -27,6 +27,7 @@ on:
           - presse-complet
           - presse-complement
           - complement-payant
+          - rattrapage
           - metrics
       plancher_credits:
         description: "Arrêter si le solde de crédits passe sous ce seuil"
@@ -127,6 +128,10 @@ jobs:
               etape linkedin-concurrent python -m enquete collect owned --groupe concurrent --plateformes linkedin &&
               etape linkedin-partenaire python -m enquete collect owned --groupe partenaire --plateformes linkedin --top-commentaires 10 &&
               etape ads-cible-complet python -m enquete collect ads --groupe cible --bibliotheques meta,linkedin,google --pages-max 30 --details-linkedin 80
+              ;;
+            rattrapage)
+              etape engie-tiktok-facebook python -m enquete collect owned --groupe cible --plateformes tiktok,facebook --pages-max 30 ;
+              etape presse-complement bash -c "python -m enquete collect press --sources gdelt; python -m enquete collect wayback; python -m enquete collect articles --max 1500"
               ;;
             metrics)             enregistrer metrics ;;
           esac

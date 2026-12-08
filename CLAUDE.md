@@ -76,6 +76,11 @@ Tables d'analyse clés : `posts_comptes.csv` (posts des comptes suivis avec `rg`
 `commentaires_preetiquetes.csv`, `ads_resume.csv`, `ads_detail.csv`, `ecoute_volumes.csv`,
 `presse_volumes.csv`, `presse_gdelt_timelines.csv`, `codes.csv`, `accord_codage.csv`, `topics_*.csv`.
 
+**Dates LinkedIn approximatives** : pour les posts de pages entreprise (`collector == "owned"`,
+`platform == "linkedin"`), LinkedIn ne donne qu'une date relative (« il y a 6 mois ») ; la date
+enregistrée est donc précise au mois près seulement. Ne pas en tirer de chronologie fine ; les posts
+retrouvés un par un (détail du post) ont, eux, une date exacte.
+
 Les étiquettes `rg`, `jeu_concours`, `lien_energie`… sont un **pré-étiquetage par mots-clés** :
 elles servent à trier. Le rapport s'appuie sur les codes de l'agent codeur (`codes.csv`) quand ils
 existent, et signale l'écart avec le pré-étiquetage s'il dépasse 10 points.

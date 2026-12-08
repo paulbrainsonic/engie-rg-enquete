@@ -193,7 +193,8 @@ def fb_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
         return []
     ctx = run.ctx(org=key, org_handle=key)
     kept: list[Item] = []
-    params = {"url": url} if url else {"pageId": page_id}
+    # Le paramètre pageId ne renvoie rien pour les pages de marque : on passe par l'URL de la page
+    params = {"url": url or f"https://www.facebook.com/{page_id}"}
     for page in run.client.paginate("/v1/facebook/profile/posts", params, "cursor", cursor_from("cursor"),
                                     _max_pages(run)):
         items = [fb_post(p, ctx) for p in page.get("posts") or []]
