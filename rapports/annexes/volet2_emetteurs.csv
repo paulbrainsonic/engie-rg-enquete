@@ -1,0 +1,46 @@
+emetteur,plateforme,auteur,regle,n
+invite,linkedin,non public,lecture du message par l'analyste,3
+invite,instagram,non public,lecture du message par l'analyste,1
+invite,tiktok,non public,lecture du message par l'analyste,1
+marque,tiktok,public,compte officiel ENGIE,28
+marque,instagram,public,compte officiel ENGIE,25
+marque,instagram,public,"compte officiel ENGIE ; codé vert, compté neutre (règle v2.1)",1
+marque_ecosysteme,linkedin,non public,lecture du message par l'analyste,120
+marque_ecosysteme,instagram,non public,lecture du message par l'analyste,27
+marque_ecosysteme,tiktok,non public,lecture du message par l'analyste,3
+marque_ecosysteme,youtube,non public,lecture du message par l'analyste,1
+media,linkedin,non public,locuteur codé media,21
+media,instagram,non public,locuteur codé media,17
+media,tiktok,non public,locuteur codé media,17
+media,instagram,public,locuteur codé media,15
+media,reddit,non public,locuteur codé media,8
+media,tiktok,public,locuteur codé media,5
+media,x,non public,locuteur codé media,5
+media,instagram,non public,"locuteur codé media ; relais média d'une nomination chez ENGIE ; codé vert, compté neutre (règle v2.1)",1
+media,linkedin,non public,"locuteur codé media ; relais média des résultats financiers ; codé vert, compté neutre (règle v2.1)",1
+partenaire,tiktok,public,compte officiel Roland-Garros,1
+politique,tiktok,non public,locuteur codé politique,1
+politique,x,non public,locuteur codé politique,1
+salarie,linkedin,non public,locuteur codé salarie,31
+salarie,reddit,non public,locuteur codé salarie,5
+sponsorise,reddit,non public,code ou lien de parrainage dans le texte,26
+sponsorise,tiktok,non public,code ou lien de parrainage dans le texte,12
+sponsorise,x,non public,hashtag de campagne #JAgisAvecENGIE,6
+sponsorise,tiktok,non public,marqué partenariat rémunéré (is_paid_partnership),4
+sponsorise,instagram,non public,mention « collaboration commerciale » dans le texte,3
+sponsorise,instagram,non public,code ou lien de parrainage dans le texte,2
+sponsorise,tiktok,non public,mention « collaboration commerciale » dans le texte,2
+sponsorise,instagram,non public,"parrainage ou collaboration commerciale signalé par le codeur ; codé vert, compté neutre (règle v2.1)",1
+sponsorise,instagram,public,code ou lien de parrainage dans le texte,1
+sponsorise,instagram,non public,parrainage ou collaboration commerciale signalé par le codeur,1
+sponsorise,linkedin,non public,hashtag de campagne #JAgisAvecENGIE,1
+sponsorise,reddit,non public,"Reddit, parrainage harmonisé v2.1 par le codeur",1
+sponsorise,tiktok,non public,"marqué partenariat rémunéré (is_paid_partnership) ; codé vert, compté neutre (règle v2.1)",1
+tiers,reddit,non public,"Reddit, locuteur particulier",234
+tiers,tiktok,non public,lecture du message par l'analyste,25
+tiers,reddit,non public,"Reddit, locuteur indetermine",11
+tiers,linkedin,non public,lecture du message par l'analyste,10
+tiers,reddit,non public,"Reddit, locuteur professionnel",7
+tiers,x,non public,lecture du message par l'analyste,3
+tiers,instagram,non public,lecture du message par l'analyste,2
+tiers,youtube,non public,lecture du message par l'analyste,2

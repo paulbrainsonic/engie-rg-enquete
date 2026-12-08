@@ -16,7 +16,63 @@ pages:
 # Pages programme des candidats à la présidentielle 2027 : à compléter par l'agent volet IV
 # au moment de la collecte, à partir des déclarations officielles de candidature.
 # Format : - {url: "...", tag: "candidat-<nom>", extraire: true}
-candidats: []
+# Mise à jour volet IV du 2026-12-08 (rapports/volet4_presse.md). 37 candidats déclarés (présents dans au
+# moins 2 des 3 suivis : Toute l'Europe 03/12, presidentielle-france.fr 08/12, poligraph.fr 07/12).
+# RÈGLE (identique pour tous les candidats) : est active toute page de campagne 2027 du candidat ou de son
+# parti trouvée par le protocole du volet IV (citée comme source par votons-2027 ou ouverte directement).
+# Une page rattachée à une campagne antérieure (présidentielle 2022, européennes 2024) reste en commentaire,
+# comme dans le tableau des positions du rapport. Aucune page n'est retenue ou écartée pour son contenu.
+# Les URL non ouvertes directement le 2026-12-08 sont à vérifier au premier lancement.
+# Résultat : 20 pages actives pour 19 candidats ; 18 candidats en commentaire.
+candidats:
+  # Suivis transversaux (listes de candidats et positions énergie, mis à jour par des tiers)
+  - {url: "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-qui-sont-les-candidats-deja-declares/", tag: "candidats-liste-touteleurope", extraire: true}
+  - {url: "https://presidentielle-france.fr/candidats/", tag: "candidats-liste-presidentielle-france", extraire: true}
+  - {url: "https://poligraph.fr/elections/presidentielle-2027/candidats", tag: "candidats-liste-poligraph", extraire: true}
+  - {url: "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-partis-et-sources", tag: "candidats-liste-datagouv", extraire: false}
+  - {url: "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr", tag: "presidentielle-calendrier", extraire: false}
+  - {url: "https://votons-2027.fr/themes/climat", tag: "candidats-energie-votons", extraire: true}
+  - {url: "https://selectra.info/energie/actualites/marche/presidentielle-2027-facture-electricite-candidats", tag: "candidats-energie-selectra", extraire: true}
+  # Pages de campagne 2027 des candidats (ordre alphabétique) : 20 pages, 19 candidats
+  - {url: "https://attalpresident.fr/programme", tag: "candidat-attal", extraire: true}
+  - {url: "https://delphinebatho.fr/priorites/", tag: "candidat-batho", extraire: true}
+  - {url: "https://www.nousfrance.fr/vision/", tag: "candidat-bertrand", extraire: true}
+  - {url: "https://ruches.org/le-projet", tag: "candidat-branco", extraire: true}
+  - {url: "https://bc2027.fr/", tag: "candidat-cazeneuve", extraire: true}
+  - {url: "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/", tag: "candidat-de-villepin", extraire: true}
+  - {url: "https://www.debout-la-france.fr/notre-projet/", tag: "candidat-dupont-aignan", extraire: true}
+  - {url: "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i", tag: "candidat-glucksmann", extraire: true}
+  - {url: "https://anasse2027.fr/programme", tag: "candidat-kazib", extraire: true}
+  - {url: "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026", tag: "candidat-labib", extraire: true}
+  - {url: "https://www.unenouvelleenergie.fr/notre-programme/", tag: "candidat-lisnard", extraire: true}
+  - {url: "https://melenchon2027.fr/programme/laec/", tag: "candidat-melenchon", extraire: true}
+  - {url: "https://melenchon2027.fr/programme/livre/", tag: "candidat-melenchon", extraire: true}
+  - {url: "https://parti-equinoxe.fr/programme-2027/", tag: "candidat-mikolajczak", extraire: true}
+  - {url: "https://www.edouardphilippe.fr/", tag: "candidat-philippe", extraire: true}
+  - {url: "https://les-patriotes.fr/projetpourlafrance/", tag: "candidat-philippot", extraire: true}
+  - {url: "https://natachapolony2027.fr/natacha-polony/ma-vision", tag: "candidat-polony", extraire: true}
+  - {url: "https://www.avecretailleau.fr/projet", tag: "candidat-retailleau", extraire: true}
+  - {url: "https://assets.nationbuilder.com/pcf/pages/44148/attachments/original/1789976303/lettre_aux_energeticiens.pdf", tag: "candidat-roussel", extraire: true}
+  - {url: "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027", tag: "candidat-tondelier", extraire: true}
+  # Candidats sans page de campagne 2027 trouvée au 2026-12-08 (ordre alphabétique) — à compléter
+  # - {url: "", tag: "candidat-arthaud", extraire: true}        # Lutte ouvrière (tract du 03/11/2026, URL non trouvée)
+  # - {url: "https://upr.fr/notre-programme", tag: "candidat-asselineau", extraire: true}  # UPR : page attribuée par votons-2027 au programme 2022
+  # - {url: "", tag: "candidat-becht", extraire: true}
+  # - {url: "", tag: "candidat-billetdoux", extraire: true}
+  # - {url: "", tag: "candidat-cheve", extraire: true}          # La France adulte
+  # - {url: "", tag: "candidat-collovati", extraire: true}
+  # - {url: "", tag: "candidat-durif", extraire: true}
+  # - {url: "", tag: "candidat-egger", extraire: true}          # Solution démocratique
+  # - {url: "", tag: "candidat-lalanne", extraire: true}
+  # - {url: "https://rassemblementnational.fr/22-mesures", tag: "candidat-le-pen", extraire: true}  # RN : programme 2022, seul document trouvé
+  # - {url: "", tag: "candidat-legendre", extraire: true}       # À nous maintenant
+  # - {url: "", tag: "candidat-markovic", extraire: true}       # Parti animaliste
+  # - {url: "", tag: "candidat-mathieu", extraire: true}
+  # - {url: "", tag: "candidat-mlekuz", extraire: true}         # Trajectoire
+  # - {url: "", tag: "candidat-platret", extraire: true}
+  # - {url: "", tag: "candidat-riner", extraire: true}
+  # - {url: "", tag: "candidat-rohou", extraire: true}          # Mouvement écologiste indépendant
+  # - {url: "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf", tag: "candidat-zemmour", extraire: true}  # Reconquête : programme des européennes 2024, seul document trouvé
 
 # Pages de campagne potentiellement retirées : interrogées via la Wayback Machine (CDX)
 wayback:

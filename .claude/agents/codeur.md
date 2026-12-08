@@ -14,11 +14,14 @@ Tu es codeur pour une analyse de contenu. On te donne le chemin d'UN fichier de 
    `contexte` (texte du post parent, pour un commentaire), `organisation`.
 3. Pour chaque ligne, écris une ligne JSON dans le fichier de sortie (même nom, extension
    `.codes.jsonl` à la place de `.jsonl`) :
-   `{"id": "...", "tonalite": "...", "couleur": "...", "theme": "...", "role_engagement": "...", "locuteur": "...", "note": "..."}`
+   `{"id": "...", "pertinence": "...", "tonalite": "...", "couleur": "...", "theme": "...", "role_engagement": "...", "locuteur": "...", "note": "..."}`
    - `role_engagement` seulement si `cible == "commentaires_dispositif"`, sinon `"na"`.
+   - `pertinence` seulement si `cible == "ecoute"`, sinon `"na"` : un commentaire sous un post de
+     la marque se code toujours normalement, même s'il ne la cite pas.
    - Un seul code par dimension, pris dans la grille. En cas de doute : le code prudent
      (`neutre`, `autre`, `indetermine`) et une `note` courte.
-   - La tonalité vise ENGIE, pas le tennis ni un joueur.
+   - La tonalité et la couleur visent la marque du champ `organisation` (ENGIE pour l'écoute),
+     pas le tennis ni un joueur. Un message `hors_sujet` est neutre partout.
    - Un commentaire composé seulement de mentions (@u_xxx) ou de « je tente » sous un post de
      jeu-concours = `participation_jeu`.
 4. **Lot de contrôle** (`*_controle.jsonl`) : ne lis jamais le fichier `.codes.jsonl` du lot

@@ -19,7 +19,7 @@ from pathlib import Path
 from enquete.config import Settings
 from enquete.storage import Store
 
-DIMENSIONS = ["tonalite", "couleur", "theme", "role_engagement", "locuteur"]
+DIMENSIONS = ["pertinence", "tonalite", "couleur", "theme", "role_engagement", "locuteur"]
 
 
 def _sample(item_id: str, share: float) -> bool:
@@ -35,7 +35,12 @@ def export_batches(store: Store, settings: Settings, cible: str, size: int = 200
     if cible == "commentaires_dispositif":
         selected = [r for r in rows if r["kind"] == "comment" and r["collector"] in ("owned", "advocacy")]
     elif cible == "ecoute":
-        selected = [r for r in rows if r["collector"] in ("listening",) and (r.get("text") or r.get("title"))]
+        # On ne code que les messages qui parlent d'ENGIE, ou qui commentent un post qui en parle :
+        # les recherches remontent aussi des contenus sans rapport (homonymes, vidéos génériques).
+        def mentions(r: dict) -> bool:
+            return "engie" in ((r.get("title") or "") + " " + (r.get("text") or "")).lower()
+        selected = [r for r in rows if r["collector"] == "listening" and (r.get("text") or r.get("title"))
+                    and (mentions(r) or mentions(by_id.get(r.get("parent_id") or "", {})))]
     else:
         raise ValueError("cible inconnue : commentaires_dispositif | ecoute")
     if collectors:
@@ -56,7 +61,7 @@ def export_batches(store: Store, settings: Settings, cible: str, size: int = 200
                 parent = by_id.get(r.get("parent_id") or "")
                 line = {"id": r["item_id"], "cible": cible, "plateforme": r["platform"], "type": r["kind"],
                         "date": r.get("published_at"), "texte": (r.get("title") or "") + "\n" + (r.get("text") or ""),
-                        "contexte": (parent or {}).get("text", "")[:400] if parent else None,
+                        "contexte": ((parent or {}).get("text") or "")[:400] if parent else None,
                         "organisation": r.get("org")}
                 fh.write(json.dumps(line, ensure_ascii=False) + "\n")
                 if _sample(r["item_id"], share):

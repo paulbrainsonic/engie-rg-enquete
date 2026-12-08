@@ -2,11 +2,28 @@
 # Chaque message reçoit un code par dimension. Les définitions servent de consigne :
 # un codeur qui hésite choisit le code le plus prudent (neutre / autre) et le signale.
 
-version: 1
+version: 2
+# v2 (8 décembre 2026) : codes relatifs à la marque du message (ENGIE ou partenaire),
+# ajout de la dimension « pertinence ».
+# v2.1 (8 décembre 2026) : la couleur verte est réservée aux tiers indépendants (écoute).
 
 dimensions:
+  pertinence:
+    consigne: >-
+      Cible « ecoute » uniquement : le message parle-t-il vraiment d'ENGIE ? Un homonyme, une
+      mention accidentelle ou un sujet sans rapport = hors_sujet, et il reçoit alors « neutre » /
+      « autre » / « indetermine » partout ailleurs. Cible « commentaires_dispositif » : toujours
+      « na » — un commentaire sous un post de la marque est une réaction au dispositif, même s'il
+      ne cite pas la marque (émoji, tag d'ami, réaction au joueur) ; on le code normalement.
+    codes:
+      pertinent: Le message porte sur ENGIE, ses offres, ses actions ou sa communication.
+      hors_sujet: Le message ne porte pas sur ENGIE.
+
   tonalite:
-    consigne: Tonalité envers ENGIE (pas envers le tennis ou un joueur).
+    consigne: >-
+      Tonalité envers la marque concernée (champ « organisation » ; ENGIE pour l'écoute),
+      pas envers le tennis ou un joueur. Sans jugement sur la marque (émoji, tag d'ami,
+      réaction au match) : neutre.
     codes:
       positive: Approbation, fierté, remerciement, intérêt favorable pour ENGIE.
       negative: Critique, colère, moquerie, méfiance envers ENGIE.
@@ -14,14 +31,20 @@ dimensions:
       mixte: Éléments positifs et négatifs à la fois.
 
   couleur:
-    consigne: Le message révèle-t-il un point fort ou une tension pour la marque ?
+    consigne: >-
+      Le message révèle-t-il un point fort ou une tension pour la marque ? Cible « ecoute » : un
+      message publié par ENGIE, un partenaire, un fournisseur ou un salarié qui relaie la
+      communication de la marque, ou un contenu sponsorisé / parrainage, reste « neutre » en
+      couleur (sa tonalité peut être positive) : le vert est réservé aux tiers indépendants.
     codes:
       vert: Point fort (crédibilité, utilité, engagement reconnu, preuve appréciée).
       rouge: Tension (prix, service, défiance, soupçon de greenwashing, polémique).
       neutre: Ni l'un ni l'autre.
 
   theme:
-    consigne: Thème principal. Un seul code ; « autre » + note si aucun ne convient.
+    consigne: >-
+      Thème principal. Un seul code ; « autre » si aucun ne convient. Pour un commentaire sous un
+      post lié au tournoi qui réagit à l'événement ou au partenariat : sponsoring_evenements.
     codes:
       prix_factures: Prix, factures, tarifs, hausse, chèque énergie.
       relation_client: Service client, démarchage, contrat, compteur, litige.
@@ -36,13 +59,18 @@ dimensions:
       autre: Aucun des thèmes ci-dessus.
 
   role_engagement:
-    consigne: Pour les commentaires sous les contenus du dispositif (volet I) uniquement.
+    consigne: >-
+      Pour les commentaires sous les posts des comptes suivis (cible « commentaires_dispositif »)
+      uniquement : ENGIE, partenaires RG, EDF, TotalEnergies. « La marque » = le champ organisation.
     codes:
       participation_jeu: Participation à un jeu-concours (tag d'amis, « je tente », réponse à la question du jeu).
       reaction_tennis: Réaction au tennis, à un joueur ou au tournoi, sans lien avec la marque.
-      reaction_marque: Réaction qui vise ENGIE (positive ou négative).
-      comprehension_lien: Mentionne le rôle énergétique d'ENGIE au tournoi (électricité verte, solaire, bornes, ruches, équipes vertes…).
-      question_offre: Question sur une offre, un service ou un contact ENGIE.
+      reaction_marque: Réaction qui vise la marque (positive ou négative), sans mentionner son rôle au tournoi.
+      comprehension_lien: >-
+        Mentionne ce que la marque apporte concrètement au tournoi ou fait le lien entre son métier
+        et le tournoi (pour ENGIE : électricité verte, solaire, bornes, ruches, équipes vertes… ;
+        pour un partenaire : son produit ou service au tournoi).
+      question_offre: Question sur une offre, un service ou un contact de la marque.
       autre: Spam, émojis seuls, hors sujet.
 
   locuteur:
