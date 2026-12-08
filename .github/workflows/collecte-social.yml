@@ -65,12 +65,24 @@ jobs:
           git config user.name "collecte-bot"
           git config user.email "collecte-bot@users.noreply.github.com"
 
+          git config merge.ours.driver true
+
+          # Données (ajout seul, fusion « union ») puis tables d'analyse recalculées après mise à jour
           enregistrer() {
-            python -m enquete metrics || true
-            git add data/processed data/analysis data/logs config/comptes_decouverts.yaml 2>/dev/null || true
-            if git diff --cached --quiet; then echo "Rien de nouveau après $1"; return 0; fi
-            git commit -q -m "Collecte $1 — $(date -u +%F)"
-            git pull -q --rebase && git push -q
+            git add data/processed data/logs config/comptes_decouverts.yaml 2>/dev/null || true
+            git diff --cached --quiet || git commit -q -m "Collecte $1 — $(date -u +%F)"
+            for essai in 1 2 3; do
+              if ! git pull -q --rebase; then
+                git rebase --abort || true
+                echo "::error::Mise à jour impossible après $1"; return 1
+              fi
+              python -m enquete metrics > /dev/null || true
+              git add data/analysis 2>/dev/null || true
+              git diff --cached --quiet || git commit -q -m "Tables d'analyse après $1"
+              if git push -q; then return 0; fi
+              sleep 5
+            done
+            echo "::error::Envoi impossible après $1"; return 1
           }
 
           solde() {
@@ -85,6 +97,7 @@ jobs:
 
           etape() {
             local nom="$1"; shift
+            git pull -q --rebase || true   # partir des données les plus récentes
             local reste; reste=$(solde)
             if [ "$reste" -lt "$PLANCHER" ]; then
               echo "::warning::Arrêt avant $nom : solde $reste < plancher $PLANCHER"

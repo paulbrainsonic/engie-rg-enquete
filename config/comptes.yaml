@@ -32,7 +32,7 @@ organisations:
     nom: ENGIE France (particuliers)
     groupe: cible
     recherche: ENGIE
-    domaine: engie.fr
+    # pas de domaine : les pubs Google d'engie.fr sont déjà collectées sous « engie »
     instagram: engie_particuliers     # ? lié à la page Facebook ENGIE France
     facebook_page_id: "123875660969932"   # page ENGIE certifiée, liée à @engie_particuliers
     verifie: true

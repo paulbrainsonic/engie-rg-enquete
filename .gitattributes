@@ -1,0 +1,6 @@
+# Fichiers en ajout seul : deux collectes qui écrivent en même temps sont fusionnées ligne à ligne
+data/logs/runs.jsonl merge=union
+data/processed/*.jsonl merge=union
+# Fichiers régénérés : en cas de conflit, on garde une version puis on les recalcule
+data/analysis/* merge=ours
+config/comptes_decouverts.yaml merge=ours
