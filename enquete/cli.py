@@ -179,6 +179,10 @@ def _collect(args, settings: Settings, store: Store) -> int:
         print(f"ARRÊT : {exc}")
         run.finish(**details, arret="budget")
         return 2
+    except Exception as exc:  # noqa: BLE001 — on garde la trace de ce qui a été collecté
+        run.error(f"{args.what} (arrêt)", exc)
+        run.finish(**details, arret="erreur")
+        return 1
     run.finish(**details)
     return 0
 

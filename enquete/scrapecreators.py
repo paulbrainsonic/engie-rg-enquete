@@ -117,7 +117,12 @@ class ScrapeCreatorsClient:
             call_params = dict(params)
             if value is not None:
                 call_params[page_param] = value
-            data = self.get(path, **call_params)
+            try:
+                data = self.get(path, **call_params)
+            except ScrapeCreatorsError as exc:
+                if exc.status == 404:  # « not_found » : aucun résultat (et aucun crédit facturé)
+                    return
+                raise
             yield data
             value = next_value(data, index)
             if value in (None, "", 0, False):

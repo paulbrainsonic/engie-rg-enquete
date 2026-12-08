@@ -24,6 +24,7 @@ class Run:
         self.pseudo = pseudo or Pseudonymizer(env("PSEUDO_SALT", required=True), self.settings.public_handles())
         self.raw_file = self.store.raw_path(name, name)
         self.errors: list[dict] = []
+        self.stats: dict[str, dict] = {}
         self.saved = 0
         self._seen: set[str] = set()
         self.started = datetime.now(timezone.utc)
@@ -82,6 +83,7 @@ class Run:
             "credits_remaining_reported": getattr(budget, "remaining_reported", None),
             "credits_by_endpoint": getattr(budget, "by_path", {}),
             "errors": self.errors,
+            "bilan": self.stats,
             **details,
         }
         self.store.log_run(record)

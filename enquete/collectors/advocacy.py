@@ -21,18 +21,24 @@ def collect_advocacy(run: Run, org_key: str = "engie", max_details: int = 120) -
     urls: dict[str, str] = {}
     pages = int(run.settings.budget("pages_max_recherche", 3))
 
-    for query in conf.get("requetes", []):
+    def _linkedin(query: str) -> None:
         for page in run.client.paginate("/v1/linkedin/search/posts", {"query": query, "date_posted": "last-year"},
                                         "cursor", google_cursor(), pages):
             for p in page.get("posts") or []:
                 if p.get("url"):
                     urls.setdefault(p["url"], query)
-    for query in conf.get("recherche_google", []):
+
+    def _google(query: str) -> None:
         for page in run.client.paginate("/v1/google/search", {"query": query, "date_posted": "last-year"},
                                         "page", page_number(11), pages):
             for r in page.get("results") or []:
                 if re.search(r"linkedin\.com/posts/", r.get("url") or ""):
                     urls.setdefault(r["url"], query)
+
+    for query in conf.get("requetes", []):
+        run.guarded(f"linkedin/search/{query}", _linkedin, query)
+    for query in conf.get("recherche_google", []):
+        run.guarded(f"google/{query}", _google, query)
 
     print(f"{len(urls)} posts LinkedIn candidats")
     for url, query in list(urls.items())[:max_details]:

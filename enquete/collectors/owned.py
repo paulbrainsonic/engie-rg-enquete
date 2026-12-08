@@ -45,6 +45,19 @@ def select_for_comments(run: Run, posts: list[Item], top_n: int | None) -> list[
     return rg_posts[:limit]
 
 
+def _track(run: Run, label: str, items: list[Item], period: Period) -> None:
+    """Bilan par compte : pages lues, posts vus et gardés, dates couvertes (journalisé en fin de collecte)."""
+    s = run.stats.setdefault(label, {"pages": 0, "vus": 0, "dans_periode": 0, "plus_ancien": None,
+                                     "plus_recent": None})
+    s["pages"] += 1
+    s["vus"] += len(items)
+    s["dans_periode"] += sum(1 for i in items if in_period(i, period))
+    dates = sorted(i.published_at for i in items if i.published_at)
+    if dates:
+        s["plus_ancien"] = min(filter(None, [s["plus_ancien"], dates[0]]))
+        s["plus_recent"] = max(filter(None, [s["plus_recent"], dates[-1]]))
+
+
 def _max_pages(run: Run, key: str = "pages_max_posts", default: int = 8) -> int:
     return int(run.settings.budget(key, default))
 
@@ -64,6 +77,7 @@ def ig_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
                                     cursor_from("next_max_id", more_flag="more_available"), _max_pages(run)):
         items = [ig_post(p, ctx) for p in page.get("items") or []]
         kept += run.save(i for i in items if in_period(i, period))
+        _track(run, f"{key}/instagram", items, period)
         if page_is_older_than(items, period):
             break
     return kept
@@ -93,6 +107,7 @@ def tt_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
         ctx = run.ctx(org=key, org_handle=handle, followers=followers)
         items = [tt_video(a, ctx) for a in awemes]
         kept += run.save(i for i in items if in_period(i, period))
+        _track(run, f"{key}/tiktok", items, period)
         if page_is_older_than(items, period):
             break
     return kept
@@ -128,11 +143,13 @@ def li_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
     for page in run.client.paginate("/v1/linkedin/company/posts", {"url": url}, "page", page_number(7), 7):
         items = [li_company_post(p, ctx) for p in page.get("posts") or []]
         found += [i for i in items if in_period(i, period)]
+        _track(run, f"{key}/linkedin", items, period)
         if page_is_older_than(items, period):
             break
     # 2) Posts plus anciens liés au tournoi, retrouvés par la recherche Google
     urls = {i.url for i in found if i.url}
-    for query in (f'site:linkedin.com/posts/{slug} "Roland-Garros"', f'site:linkedin.com/posts/{slug} "Roland Garros"'):
+
+    def _google(query: str) -> None:
         for page in run.client.paginate("/v1/google/search", {"query": query, "date_posted": "last-year"},
                                         "page", page_number(3), 3):
             for r in page.get("results") or []:
@@ -141,6 +158,9 @@ def li_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
                     urls.add(u)
                     found.append(Item(item_id=f"linkedin:post:pending:{u}", platform="linkedin", kind="post",
                                       collector=run.name, org=key, url=u))
+
+    for query in (f'site:linkedin.com/posts/{slug} "Roland-Garros"', f'site:linkedin.com/posts/{slug} "Roland Garros"'):
+        run.guarded(f"{key}/linkedin/google", _google, query)
     # 3) Détail de chaque post lié au tournoi (likes, commentaires visibles)
     keywords = run.settings.rg_keywords()
     final: list[Item] = []
@@ -178,6 +198,7 @@ def fb_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
                                     _max_pages(run)):
         items = [fb_post(p, ctx) for p in page.get("posts") or []]
         kept += run.save(i for i in items if in_period(i, period))
+        _track(run, f"{key}/facebook", items, period)
         if page_is_older_than(items, period):
             break
     return kept
@@ -203,6 +224,7 @@ def yt_posts(run: Run, key: str, org: dict, period: Period) -> list[Item]:
                                     "continuationToken", cursor_from("continuationToken"), _max_pages(run)):
         items = [yt_video(v, ctx) for v in page.get("videos") or []]
         listed += [i for i in items if in_period(i, period)]
+        _track(run, f"{key}/youtube", items, period)
         if page_is_older_than(items, period):
             break
     keywords = run.settings.rg_keywords()

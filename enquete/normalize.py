@@ -304,7 +304,8 @@ def yt_video(v: dict, ctx: Ctx) -> Item:
     return Item(
         item_id=f"youtube:post:{v.get('id')}",
         platform="youtube", kind="post", collector=ctx.collector, org=ctx.org, query=ctx.query,
-        url=v.get("url"), author=author, author_is_public=public,
+        url=first(v.get("url"), f"https://www.youtube.com/watch?v={v.get('id')}" if v.get("id") else None),
+        author=author, author_is_public=public,
         published_at=to_iso(first(v.get("publishDate"), v.get("publishedTime"))),
         title=v.get("title"),
         text=_text(ctx, "youtube", v.get("description") if isinstance(v.get("description"), str) else None),
