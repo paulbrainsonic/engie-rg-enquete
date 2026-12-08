@@ -33,6 +33,10 @@ plateforme. Recopier les bons dans `config/comptes.yaml` et passer `verifie: tru
 
 ### 4. Lancer les collectes, dans cet ordre
 
+La commande `tout` du workflow enchaîne les étapes ci-dessous, puis la presse, et enregistre
+les données après chaque étape. Elle s'arrête si le solde ScrapeCreators passe sous
+`plancher_credits` (5 000 par défaut). On peut aussi lancer chaque étape séparément :
+
 | Ordre | Commande (workflow) | Crédits estimés |
 |---|---|---|
 | 1 | `owned-cible` (ENGIE) | 100 à 300 |

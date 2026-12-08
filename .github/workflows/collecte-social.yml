@@ -2,6 +2,8 @@ name: Collecte réseaux sociaux (ScrapeCreators)
 
 # Déclenchement manuel uniquement : chaque collecte consomme des crédits.
 # Onglet Actions → « Collecte réseaux sociaux » → Run workflow → choisir la commande.
+# « tout » enchaîne toutes les collectes dans l'ordre de priorité et enregistre les données
+# après chaque étape ; il s'arrête si le solde ScrapeCreators passe sous `plancher_credits`.
 on:
   workflow_dispatch:
     inputs:
@@ -10,18 +12,24 @@ on:
         required: true
         type: choice
         options:
+          - tout
           - discover
           - discover-complement
-          - owned-cible
-          - owned-partenaire
-          - owned-concurrent
           - ads-cible
-          - ads-partenaire
           - ads-concurrent
+          - ads-partenaire
+          - owned-cible
           - advocacy
+          - owned-concurrent
+          - owned-partenaire
           - listening-2
           - listening-3
+          - presse-complet
           - metrics
+      plancher_credits:
+        description: "Arrêter si le solde de crédits passe sous ce seuil"
+        required: false
+        default: "5000"
 
 permissions:
   contents: write
@@ -33,11 +41,13 @@ concurrency:
 jobs:
   collecte:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 350
     env:
       SCRAPECREATORS_API_KEY: ${{ secrets.SCRAPECREATORS_API_KEY }}
       PSEUDO_SALT: ${{ secrets.PSEUDO_SALT }}
       META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      MEDIACLOUD_API_KEY: ${{ secrets.MEDIACLOUD_API_KEY }}
+      PLANCHER: ${{ inputs.plancher_credits || '5000' }}
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v4
@@ -49,21 +59,67 @@ jobs:
 
       - name: Collecte
         run: |
+          git config user.name "collecte-bot"
+          git config user.email "collecte-bot@users.noreply.github.com"
+
+          enregistrer() {
+            python -m enquete metrics || true
+            git add data/processed data/analysis data/logs config/comptes_decouverts.yaml 2>/dev/null || true
+            if git diff --cached --quiet; then echo "Rien de nouveau après $1"; return 0; fi
+            git commit -q -m "Collecte $1 — $(date -u +%F)"
+            git pull -q --rebase && git push -q
+          }
+
+          solde() {
+            python - <<'EOF'
+          import json, pathlib
+          p = pathlib.Path("data/logs/runs.jsonl")
+          vals = [json.loads(l).get("credits_remaining_reported") for l in p.read_text().splitlines()] if p.exists() else []
+          vals = [v for v in vals if isinstance(v, (int, float))]
+          print(int(vals[-1]) if vals else 999999)
+          EOF
+          }
+
+          etape() {
+            local nom="$1"; shift
+            local reste; reste=$(solde)
+            if [ "$reste" -lt "$PLANCHER" ]; then
+              echo "::warning::Arrêt avant $nom : solde $reste < plancher $PLANCHER"
+              return 1
+            fi
+            echo "::group::$nom (solde avant : $reste crédits)"
+            "$@" || echo "::warning::$nom terminé avec un code d'erreur"
+            echo "::endgroup::"
+            enregistrer "$nom"
+          }
+
           case "${{ inputs.commande }}" in
-            discover)          python -m enquete discover --groupe tous ;;
-            discover-complement) python -m enquete discover --groupe tous --plateformes tiktok,linkedin ;;
-            owned-cible)       python -m enquete collect owned --groupe cible ;;
-            owned-partenaire)  python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 ;;
-            owned-concurrent)  python -m enquete collect owned --groupe concurrent ;;
-            ads-cible)         python -m enquete collect ads --groupe cible ;;
-            ads-partenaire)    python -m enquete collect ads --groupe partenaire --details-linkedin 10 ;;
-            ads-concurrent)    python -m enquete collect ads --groupe concurrent --details-linkedin 20 ;;
-            advocacy)          python -m enquete collect advocacy ;;
-            listening-2)       python -m enquete collect listening --cercle 2 ;;
-            listening-3)       python -m enquete collect listening --cercle 3 ;;
-            metrics)           true ;;
+            tout)
+              etape ads-cible        python -m enquete collect ads --groupe cible &&
+              etape ads-concurrent   python -m enquete collect ads --groupe concurrent --details-linkedin 20 &&
+              etape ads-partenaire   python -m enquete collect ads --groupe partenaire --details-linkedin 10 &&
+              etape owned-cible      python -m enquete collect owned --groupe cible &&
+              etape advocacy         python -m enquete collect advocacy &&
+              etape owned-concurrent python -m enquete collect owned --groupe concurrent &&
+              etape owned-partenaire python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 &&
+              etape listening-2      python -m enquete collect listening --cercle 2 &&
+              etape listening-3      python -m enquete collect listening --cercle 3 &&
+              etape presse           bash -c "python -m enquete collect press && python -m enquete collect pages && python -m enquete collect wayback && python -m enquete collect articles --max 500"
+              ;;
+            discover)            etape discover python -m enquete discover --groupe tous ;;
+            discover-complement) etape discover-complement python -m enquete discover --groupe tous --plateformes tiktok,linkedin ;;
+            ads-cible)           etape ads-cible python -m enquete collect ads --groupe cible ;;
+            ads-concurrent)      etape ads-concurrent python -m enquete collect ads --groupe concurrent --details-linkedin 20 ;;
+            ads-partenaire)      etape ads-partenaire python -m enquete collect ads --groupe partenaire --details-linkedin 10 ;;
+            owned-cible)         etape owned-cible python -m enquete collect owned --groupe cible ;;
+            advocacy)            etape advocacy python -m enquete collect advocacy ;;
+            owned-concurrent)    etape owned-concurrent python -m enquete collect owned --groupe concurrent ;;
+            owned-partenaire)    etape owned-partenaire python -m enquete collect owned --groupe partenaire --plateformes instagram,tiktok,linkedin --top-commentaires 10 ;;
+            listening-2)         etape listening-2 python -m enquete collect listening --cercle 2 ;;
+            listening-3)         etape listening-3 python -m enquete collect listening --cercle 3 ;;
+            presse-complet)      etape presse bash -c "python -m enquete collect press && python -m enquete collect pages && python -m enquete collect wayback && python -m enquete collect articles --max 500" ;;
+            metrics)             enregistrer metrics ;;
           esac
-          python -m enquete metrics
 
       - name: Conserver les réponses brutes 14 jours (artefact privé, non versionné)
         if: always()
@@ -73,14 +129,3 @@ jobs:
           path: data/raw/
           retention-days: 14
           if-no-files-found: ignore
-
-      - name: Enregistrer les données pseudonymisées
-        if: always()
-        run: |
-          git config user.name "collecte-bot"
-          git config user.email "collecte-bot@users.noreply.github.com"
-          git add data/processed data/analysis data/logs config/comptes_decouverts.yaml 2>/dev/null || true
-          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
-          git commit -m "Collecte ${{ inputs.commande }} — $(date -u +%F)"
-          git pull --rebase
-          git push

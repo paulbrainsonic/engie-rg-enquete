@@ -1,89 +1,156 @@
 # Comptes à collecter, par organisation.
 #
-# IMPORTANT : les identifiants ci-dessous sont des points de départ. Lancer d'abord
-#   python -m enquete discover --groupe tous
-# qui interroge les moteurs de recherche des plateformes et écrit ses propositions dans
-# config/comptes_decouverts.yaml. Recopier ensuite ici les comptes validés et passer
-# `verifie: true`. Seules les organisations `verifie: true` sont collectées par défaut.
+# Proposés à partir de `python -m enquete discover` (config/comptes_decouverts.yaml, 7 décembre 2026).
+# Liste validée par l'équipe le 8 décembre 2026. Un `?` signale un choix moins sûr, à revoir
+# si les données le contredisent. Seules les organisations `verifie: true`
+# sont collectées.
 #
-# Champs possibles par organisation :
-#   nom, groupe (cible | contexte | partenaire | concurrent), recherche (nom à chercher),
-#   domaine (site web, pour la bibliothèque Google Ads et les pages),
-#   instagram, tiktok, youtube, x, threads (identifiants sans @),
-#   linkedin (URL de la page entreprise), facebook (URL de la page),
-#   facebook_page_id (ID de page Meta, plus fiable pour la bibliothèque pub),
-#   tiktok_annonceur (nom d'annonceur TikTok), linkedin_annonceur (nom d'entreprise LinkedIn)
+# Champs : nom, groupe (cible | contexte | partenaire | concurrent), recherche, domaine,
+#   instagram, tiktok, youtube, x, threads (identifiants sans @), linkedin (URL page entreprise),
+#   facebook (URL de page), facebook_page_id (ID Meta, pour la bibliothèque pub),
+#   tiktok_annonceur, linkedin_annonceur (noms d'annonceur dans les bibliothèques pub)
 
 organisations:
+  # --- Cible ---------------------------------------------------------------------------
   engie:
     nom: ENGIE
     groupe: cible
     recherche: ENGIE
     domaine: engie.fr
+    instagram: engie                  # compte groupe
+    tiktok: engieofficiel             # certifié, 33 k abonnés
+    youtube: ENGIEGROUP               # 29 k abonnés
     linkedin: https://www.linkedin.com/company/engie/
-    instagram: null
-    tiktok: null
-    youtube: null
-    x: null
+    x: null                           # ? non trouvable automatiquement (pas de recherche de comptes X)
     threads: null
-    facebook: null
-    facebook_page_id: null
+    facebook_page_id: "539784956185869"   # page ENGIE certifiée, liée à l'Instagram @engie
     tiktok_annonceur: ENGIE
     linkedin_annonceur: ENGIE
-    verifie: false
+    verifie: true
 
+  engie_france:
+    nom: ENGIE France (particuliers)
+    groupe: cible
+    recherche: ENGIE
+    domaine: engie.fr
+    instagram: engie_particuliers     # ? lié à la page Facebook ENGIE France
+    facebook_page_id: "123875660969932"   # page ENGIE certifiée, liée à @engie_particuliers
+    verifie: true
+
+  # --- Contexte ------------------------------------------------------------------------
   roland_garros:
     nom: Roland-Garros
     groupe: contexte
     recherche: Roland-Garros
     domaine: rolandgarros.com
     instagram: rolandgarros
-    tiktok: null
-    youtube: null
+    tiktok: rolandgarros
+    youtube: rolandgarros
+    threads: rolandgarros
     x: rolandgarros
-    linkedin: null
-    facebook: null
-    verifie: false
+    facebook_page_id: "196363369919"
+    verifie: true
 
+  # --- Concurrents ---------------------------------------------------------------------
   edf:
     nom: EDF
     groupe: concurrent
     recherche: EDF
     domaine: edf.fr
+    instagram: edfofficiel            # lié à la page Facebook EDF certifiée
+    tiktok: edfofficiel               # certifié, 103 k abonnés
+    youtube: null                     # ? aucune chaîne officielle évidente
     linkedin: https://www.linkedin.com/company/edf/
+    facebook_page_id: "139331629464336"
     tiktok_annonceur: EDF
     linkedin_annonceur: EDF
-    verifie: false
+    verifie: true
 
   totalenergies:
     nom: TotalEnergies
     groupe: concurrent
     recherche: TotalEnergies
     domaine: totalenergies.fr
+    instagram: totalenergies_fr       # lié à la page Facebook TotalEnergies France
+    tiktok: totalenergiesfr           # certifié, 35 k abonnés
+    youtube: TotalEnergies
+    threads: totalenergies
     linkedin: https://www.linkedin.com/company/totalenergies/
+    facebook_page_id: "81753537108"
     tiktok_annonceur: TotalEnergies
     linkedin_annonceur: TotalEnergies
-    verifie: false
+    verifie: true
 
-  # Partenaires de Roland-Garros 2026 — liste issue d'une source secondaire
-  # (sports-khabri.com), à confirmer sur rolandgarros.com avant collecte.
-  bnp_paribas: {nom: BNP Paribas, groupe: partenaire, niveau: principal, recherche: BNP Paribas, domaine: bnpparibas.com, verifie: false}
-  emirates: {nom: Emirates, groupe: partenaire, niveau: premium, recherche: Emirates, domaine: emirates.com, verifie: false}
-  lacoste: {nom: Lacoste, groupe: partenaire, niveau: premium, recherche: Lacoste, domaine: lacoste.com, verifie: false}
-  renault: {nom: Renault, groupe: partenaire, niveau: premium, recherche: Renault, domaine: renault.fr, verifie: false}
-  rolex: {nom: Rolex, groupe: partenaire, niveau: premium, recherche: Rolex, domaine: rolex.com, verifie: false}
-  all_accor: {nom: ALL Accor, groupe: partenaire, niveau: officiel, recherche: ALL Accor, domaine: all.accor.com, verifie: false}
-  haier: {nom: Haier, groupe: partenaire, niveau: officiel, recherche: Haier, verifie: false}
-  infosys: {nom: Infosys, groupe: partenaire, niveau: officiel, recherche: Infosys, domaine: infosys.com, verifie: false}
-  mastercard: {nom: Mastercard, groupe: partenaire, niveau: officiel, recherche: Mastercard, verifie: false}
-  perrier: {nom: Perrier, groupe: partenaire, niveau: officiel, recherche: Perrier, verifie: false}
-  wilson: {nom: Wilson, groupe: partenaire, niveau: officiel, recherche: Wilson Tennis, verifie: false}
-  adecco: {nom: Adecco, groupe: partenaire, niveau: fournisseur, recherche: Adecco, verifie: false}
-  isdin: {nom: ISDIN, groupe: partenaire, niveau: fournisseur, recherche: ISDIN, verifie: false}
-  jcdecaux: {nom: JCDecaux, groupe: partenaire, niveau: fournisseur, recherche: JCDecaux, verifie: false}
-  lavazza: {nom: Lavazza, groupe: partenaire, niveau: fournisseur, recherche: Lavazza, verifie: false}
-  magnum: {nom: Magnum, groupe: partenaire, niveau: fournisseur, recherche: Magnum, verifie: false}
-  moet_hennessy: {nom: Moët & Chandon, groupe: partenaire, niveau: fournisseur, recherche: Moët & Chandon, verifie: false}
-  orange: {nom: Orange, groupe: partenaire, niveau: fournisseur, recherche: Orange, verifie: false}
-  schweppes: {nom: Schweppes, groupe: partenaire, niveau: fournisseur, recherche: Schweppes, verifie: false}
-  stella_artois: {nom: Stella Artois, groupe: partenaire, niveau: fournisseur, recherche: Stella Artois, verifie: false}
+  # --- Partenaires Roland-Garros 2026 (liste à confirmer sur rolandgarros.com) --------
+  bnp_paribas:
+    {nom: BNP Paribas, groupe: partenaire, niveau: principal, recherche: BNP Paribas, domaine: bnpparibas.com,
+     instagram: bnpparibas, linkedin: "https://www.linkedin.com/company/bnp-paribas/",
+     facebook_page_id: "299501810516", verifie: true}
+     # ? le contenu tennis de BNP Paribas passe aussi par sa marque « We Are Tennis »
+  emirates:
+    {nom: Emirates, groupe: partenaire, niveau: premium, recherche: Emirates, domaine: emirates.com,
+     instagram: emirates, tiktok: emirates, linkedin: "https://www.linkedin.com/company/emirates/",
+     facebook_page_id: "158307244279033", verifie: true}
+  lacoste:
+    {nom: Lacoste, groupe: partenaire, niveau: premium, recherche: Lacoste, domaine: lacoste.com,
+     instagram: lacoste, tiktok: lacoste, linkedin: "https://www.linkedin.com/company/lacoste/",
+     facebook_page_id: "25440047420", verifie: true}
+  renault:
+    {nom: Renault, groupe: partenaire, niveau: premium, recherche: Renault, domaine: renault.fr,
+     instagram: renault_france, tiktok: renault, linkedin: "https://www.linkedin.com/company/renault/",
+     facebook_page_id: "223968877680152", verifie: true}
+  rolex:
+    {nom: Rolex, groupe: partenaire, niveau: premium, recherche: Rolex, domaine: rolex.com,
+     instagram: rolex, tiktok: rolex, linkedin: "https://www.linkedin.com/company/rolex/",
+     facebook_page_id: "288607211258386", verifie: true}
+  all_accor:
+    {nom: ALL Accor, groupe: partenaire, niveau: officiel, recherche: ALL Accor, domaine: all.accor.com,
+     instagram: all.accor, tiktok: all_accor, linkedin: "https://www.linkedin.com/company/accor/",
+     facebook_page_id: "133548153355256", verifie: true}
+  haier:
+    {nom: Haier, groupe: partenaire, niveau: officiel, recherche: Haier, domaine: haier.com,
+     instagram: haierglobal, tiktok: haier_global, linkedin: "https://www.linkedin.com/company/haier/",
+     verifie: true}   # ? comptes monde ; Haier France n'a pas de compte social trouvé
+  infosys:
+    {nom: Infosys, groupe: partenaire, niveau: officiel, recherche: Infosys, domaine: infosys.com,
+     instagram: infosys, linkedin: "https://www.linkedin.com/company/infosys/",
+     facebook_page_id: "436826960480", verifie: true}
+  mastercard:
+    {nom: Mastercard, groupe: partenaire, niveau: officiel, recherche: Mastercard, domaine: mastercard.fr,
+     instagram: mastercard, tiktok: mastercard, linkedin: "https://www.linkedin.com/company/mastercard/",
+     facebook_page_id: "118506734852309", verifie: true}
+  perrier:
+    {nom: Perrier, groupe: partenaire, niveau: officiel, recherche: Perrier, instagram: perrier, verifie: true}
+  wilson:
+    {nom: Wilson, groupe: partenaire, niveau: officiel, recherche: Wilson Tennis,
+     instagram: wilsontennis, tiktok: wilsontennis, facebook_page_id: "26577873656", verifie: true}
+  adecco:
+    {nom: Adecco, groupe: partenaire, niveau: fournisseur, recherche: Adecco, domaine: adecco.fr,
+     instagram: adeccogroup, linkedin: "https://www.linkedin.com/company/adecco/", verifie: true}
+  isdin:
+    {nom: ISDIN, groupe: partenaire, niveau: fournisseur, recherche: ISDIN, domaine: isdin.com,
+     instagram: isdin, tiktok: isdin, linkedin: "https://www.linkedin.com/company/isdin/",
+     facebook_page_id: "191164670898139", verifie: true}
+  jcdecaux:
+    {nom: JCDecaux, groupe: partenaire, niveau: fournisseur, recherche: JCDecaux,
+     instagram: jcdecaux_france, linkedin: "https://www.linkedin.com/company/jcdecaux/", verifie: true}
+  lavazza:
+    {nom: Lavazza, groupe: partenaire, niveau: fournisseur, recherche: Lavazza, domaine: lavazza.fr,
+     instagram: lavazzaofficial, linkedin: "https://www.linkedin.com/company/lavazzaglobal/", verifie: true}
+  magnum:
+    {nom: Magnum, groupe: partenaire, niveau: fournisseur, recherche: Magnum,
+     instagram: magnum, tiktok: magnum_icecream, facebook_page_id: "160304414008258", verifie: true}
+  moet_hennessy:
+    {nom: Moët & Chandon, groupe: partenaire, niveau: fournisseur, recherche: Moët & Chandon,
+     instagram: moetchandon, tiktok: moetchandon, linkedin: "https://www.linkedin.com/company/moet-&-chandon/",
+     facebook_page_id: "38995979792", verifie: true}
+  orange:
+    {nom: Orange, groupe: partenaire, niveau: fournisseur, recherche: Orange, domaine: orange.fr,
+     instagram: orange_france, linkedin: "https://www.linkedin.com/company/orange/",
+     facebook_page_id: "170852259598827", verifie: true}
+  schweppes:
+    {nom: Schweppes, groupe: partenaire, niveau: fournisseur, recherche: Schweppes,
+     instagram: schweppes, tiktok: drinkschweppes, verifie: true}
+  stella_artois:
+    {nom: Stella Artois, groupe: partenaire, niveau: fournisseur, recherche: Stella Artois,
+     instagram: stellaartois, tiktok: stellaartois, facebook_page_id: "88276686377", verifie: true}
