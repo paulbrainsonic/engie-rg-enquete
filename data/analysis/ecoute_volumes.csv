@@ -1,39 +1,605 @@
 mois,platform,query,messages
+2025-12,instagram,ENGIE,1
+2025-12,instagram,ENGIE facture,1
+2025-12,linkedin,ENGIE gaz,1
+2025-12,linkedin,ENGIE nucléaire,2
+2025-12,linkedin,ENGIE renouvelables,1
+2025-12,linkedin,ENGIE service client,1
+2025-12,linkedin,ENGIE éolien,1
+2025-12,reddit,ENGIE,5
+2025-12,reddit,ENGIE facture,3
+2025-12,reddit,ENGIE gaz,1
+2025-12,reddit,ENGIE greenwashing,4
+2025-12,reddit,ENGIE nucléaire,1
+2025-12,reddit,ENGIE prix électricité,5
+2025-12,reddit,ENGIE résultats,4
+2025-12,reddit,ENGIE service client,1
+2025-12,reddit,ENGIE solaire,1
+2025-12,reddit,ENGIE sponsoring,5
+2025-12,tiktok,ENGIE,1
+2025-12,tiktok,ENGIE facture,1
+2025-12,tiktok,ENGIE greenwashing,1
+2025-12,tiktok,ENGIE prix électricité,1
+2025-12,tiktok,ENGIE éolien,1
+2025-12,x,ENGIE renouvelables,2
+2026-01,instagram,ENGIE greenwashing,1
+2026-01,instagram,ENGIE nucléaire,1
+2026-01,instagram,ENGIE résultats,1
+2026-01,instagram,ENGIE éolien,1
+2026-01,linkedin,ENGIE facture,1
+2026-01,linkedin,ENGIE gaz,2
+2026-01,linkedin,ENGIE nucléaire,1
+2026-01,linkedin,ENGIE service client,1
+2026-01,linkedin,ENGIE sponsoring,1
+2026-01,reddit,ENGIE,10
+2026-01,reddit,ENGIE facture,3
+2026-01,reddit,ENGIE gaz,5
+2026-01,reddit,ENGIE greenwashing,2
+2026-01,reddit,ENGIE nucléaire,4
+2026-01,reddit,ENGIE prix électricité,3
+2026-01,reddit,ENGIE renouvelables,3
+2026-01,reddit,ENGIE résultats,7
+2026-01,reddit,ENGIE service client,4
+2026-01,reddit,ENGIE solaire,1
+2026-01,reddit,ENGIE sponsoring,1
+2026-01,tiktok,ENGIE facture,1
+2026-01,tiktok,ENGIE nucléaire,2
+2026-01,tiktok,ENGIE prix électricité,1
+2026-01,tiktok,ENGIE renouvelables,2
+2026-01,x,ENGIE facture,1
+2026-01,x,ENGIE nucléaire,1
+2026-01,x,ENGIE renouvelables,1
+2026-01,youtube,ENGIE,1
+2026-01,youtube,ENGIE facture,2
+2026-01,youtube,ENGIE gaz,1
+2026-01,youtube,ENGIE nucléaire,1
+2026-01,youtube,ENGIE prix électricité,2
+2026-01,youtube,ENGIE renouvelables,6
+2026-01,youtube,ENGIE résultats,1
+2026-01,youtube,ENGIE service client,1
+2026-01,youtube,ENGIE éolien,3
+2026-02,instagram,ENGIE,2
+2026-02,instagram,ENGIE facture,1
+2026-02,instagram,ENGIE gaz,1
+2026-02,instagram,ENGIE greenwashing,2
+2026-02,instagram,ENGIE nucléaire,2
+2026-02,instagram,ENGIE sponsoring,5
+2026-02,instagram,ENGIE éolien,1
+2026-02,linkedin,ENGIE,5
+2026-02,linkedin,ENGIE gaz,1
+2026-02,linkedin,ENGIE greenwashing,2
+2026-02,linkedin,ENGIE nucléaire,1
+2026-02,linkedin,ENGIE résultats,1
+2026-02,linkedin,ENGIE service client,1
+2026-02,linkedin,ENGIE sponsoring,1
+2026-02,linkedin,ENGIE éolien,1
+2026-02,reddit,ENGIE,3
+2026-02,reddit,ENGIE facture,8
+2026-02,reddit,ENGIE gaz,3
+2026-02,reddit,ENGIE greenwashing,6
+2026-02,reddit,ENGIE nucléaire,3
+2026-02,reddit,ENGIE prix électricité,1
+2026-02,reddit,ENGIE renouvelables,1
+2026-02,reddit,ENGIE résultats,5
+2026-02,reddit,ENGIE service client,1
+2026-02,reddit,ENGIE solaire,6
+2026-02,reddit,ENGIE sponsoring,2
+2026-02,tiktok,ENGIE gaz,1
+2026-02,tiktok,ENGIE nucléaire,1
+2026-02,tiktok,ENGIE prix électricité,2
+2026-02,tiktok,ENGIE renouvelables,1
+2026-02,tiktok,ENGIE résultats,1
+2026-02,tiktok,ENGIE service client,2
+2026-02,tiktok,ENGIE sponsoring,1
+2026-02,youtube,ENGIE,1
+2026-02,youtube,ENGIE facture,2
+2026-02,youtube,ENGIE gaz,3
+2026-02,youtube,ENGIE greenwashing,1
+2026-02,youtube,ENGIE nucléaire,4
+2026-02,youtube,ENGIE prix électricité,2
+2026-02,youtube,ENGIE renouvelables,5
+2026-02,youtube,ENGIE résultats,3
+2026-02,youtube,ENGIE service client,4
+2026-02,youtube,ENGIE solaire,1
+2026-02,youtube,ENGIE sponsoring,1
+2026-02,youtube,ENGIE éolien,2
+2026-03,instagram,ENGIE,1
+2026-03,instagram,ENGIE facture,1
+2026-03,instagram,ENGIE greenwashing,1
+2026-03,instagram,ENGIE nucléaire,2
+2026-03,instagram,ENGIE prix électricité,1
+2026-03,instagram,ENGIE éolien,3
+2026-03,linkedin,ENGIE,2
+2026-03,linkedin,ENGIE gaz,3
+2026-03,linkedin,ENGIE renouvelables,1
+2026-03,linkedin,ENGIE résultats,1
+2026-03,linkedin,ENGIE service client,2
+2026-03,linkedin,ENGIE solaire,4
+2026-03,linkedin,ENGIE éolien,1
+2026-03,reddit,ENGIE,8
+2026-03,reddit,ENGIE facture,2
+2026-03,reddit,ENGIE gaz,2
+2026-03,reddit,ENGIE greenwashing,8
+2026-03,reddit,ENGIE nucléaire,10
+2026-03,reddit,ENGIE renouvelables,2
+2026-03,reddit,ENGIE résultats,2
+2026-03,reddit,ENGIE service client,1
+2026-03,reddit,ENGIE solaire,2
+2026-03,reddit,ENGIE sponsoring,6
+2026-03,tiktok,ENGIE,2
+2026-03,tiktok,ENGIE gaz,1
+2026-03,tiktok,ENGIE prix électricité,1
+2026-03,tiktok,ENGIE renouvelables,1
+2026-03,tiktok,ENGIE résultats,1
+2026-03,tiktok,ENGIE service client,2
+2026-03,tiktok,ENGIE solaire,1
+2026-03,tiktok,ENGIE sponsoring,1
+2026-03,tiktok,ENGIE éolien,3
+2026-03,youtube,ENGIE,3
+2026-03,youtube,ENGIE facture,1
+2026-03,youtube,ENGIE gaz,5
+2026-03,youtube,ENGIE nucléaire,19
+2026-03,youtube,ENGIE résultats,3
+2026-03,youtube,ENGIE solaire,16
+2026-03,youtube,ENGIE sponsoring,21
+2026-03,youtube,ENGIE éolien,5
+2026-04,instagram,ENGIE,1
+2026-04,instagram,ENGIE greenwashing,1
+2026-04,instagram,ENGIE nucléaire,2
+2026-04,instagram,ENGIE résultats,1
+2026-04,instagram,ENGIE sponsoring,1
+2026-04,linkedin,ENGIE,3
+2026-04,linkedin,ENGIE facture,1
+2026-04,linkedin,ENGIE gaz,2
+2026-04,linkedin,ENGIE greenwashing,3
+2026-04,linkedin,ENGIE nucléaire,5
+2026-04,linkedin,ENGIE prix électricité,5
+2026-04,linkedin,ENGIE renouvelables,1
+2026-04,linkedin,ENGIE service client,1
+2026-04,linkedin,ENGIE éolien,2
+2026-04,reddit,ENGIE,5
+2026-04,reddit,ENGIE facture,1
+2026-04,reddit,ENGIE gaz,2
+2026-04,reddit,ENGIE greenwashing,9
+2026-04,reddit,ENGIE nucléaire,6
+2026-04,reddit,ENGIE prix électricité,2
+2026-04,reddit,ENGIE renouvelables,4
+2026-04,reddit,ENGIE résultats,2
+2026-04,reddit,ENGIE service client,3
+2026-04,reddit,ENGIE solaire,7
+2026-04,reddit,ENGIE sponsoring,7
+2026-04,tiktok,ENGIE,1
+2026-04,tiktok,ENGIE facture,2
+2026-04,tiktok,ENGIE gaz,1
+2026-04,tiktok,ENGIE greenwashing,1
+2026-04,tiktok,ENGIE nucléaire,5
+2026-04,tiktok,ENGIE prix électricité,1
+2026-04,tiktok,ENGIE renouvelables,1
+2026-04,tiktok,ENGIE résultats,2
+2026-04,tiktok,ENGIE service client,1
+2026-04,tiktok,ENGIE solaire,1
+2026-04,tiktok,ENGIE sponsoring,1
+2026-04,x,ENGIE facture,1
+2026-04,x,ENGIE nucléaire,2
+2026-04,x,ENGIE renouvelables,2
+2026-04,youtube,ENGIE,3
+2026-04,youtube,ENGIE facture,2
+2026-04,youtube,ENGIE gaz,4
+2026-04,youtube,ENGIE greenwashing,1
+2026-04,youtube,ENGIE nucléaire,2
+2026-04,youtube,ENGIE prix électricité,28
+2026-04,youtube,ENGIE renouvelables,2
+2026-04,youtube,ENGIE résultats,20
+2026-04,youtube,ENGIE solaire,4
+2026-04,youtube,ENGIE sponsoring,8
+2026-04,youtube,ENGIE éolien,2
 2026-05,instagram,#rg2026,9
 2026-05,instagram,#rolandgarros,13
 2026-05,instagram,ENGIE Roland-Garros,4
+2026-05,instagram,ENGIE gaz,1
+2026-05,instagram,ENGIE greenwashing,1
+2026-05,instagram,ENGIE nucléaire,1
+2026-05,instagram,ENGIE sponsoring,3
 2026-05,instagram,ENGIE énergie verte Roland-Garros,1
+2026-05,linkedin,ENGIE,2
 2026-05,linkedin,ENGIE Roland-Garros,1
+2026-05,linkedin,ENGIE facture,4
+2026-05,linkedin,ENGIE gaz,2
+2026-05,linkedin,ENGIE greenwashing,3
+2026-05,linkedin,ENGIE nucléaire,2
+2026-05,linkedin,ENGIE prix électricité,1
+2026-05,linkedin,ENGIE renouvelables,1
+2026-05,linkedin,ENGIE résultats,1
+2026-05,linkedin,ENGIE service client,2
+2026-05,linkedin,ENGIE sponsoring,1
 2026-05,linkedin,ENGIE tennis,2
+2026-05,linkedin,ENGIE éolien,4
 2026-05,reddit,#ENGIE #RolandGarros,6
+2026-05,reddit,ENGIE,2
 2026-05,reddit,ENGIE Roland Garros,10
 2026-05,reddit,ENGIE Roland-Garros,34
-2026-05,reddit,ENGIE tennis,11
+2026-05,reddit,ENGIE facture,6
+2026-05,reddit,ENGIE greenwashing,7
+2026-05,reddit,ENGIE nucléaire,3
+2026-05,reddit,ENGIE prix électricité,3
+2026-05,reddit,ENGIE renouvelables,2
+2026-05,reddit,ENGIE résultats,5
+2026-05,reddit,ENGIE service client,3
+2026-05,reddit,ENGIE solaire,2
+2026-05,reddit,ENGIE sponsoring,6
+2026-05,reddit,ENGIE tennis,10
 2026-05,reddit,ENGIE énergie verte Roland-Garros,5
 2026-05,tiktok,#rg2026,23
+2026-05,tiktok,ENGIE,1
 2026-05,tiktok,ENGIE Roland Garros,2
-2026-05,tiktok,ENGIE Roland-Garros,10
+2026-05,tiktok,ENGIE Roland-Garros,9
+2026-05,tiktok,ENGIE facture,1
+2026-05,tiktok,ENGIE gaz,1
+2026-05,tiktok,ENGIE nucléaire,2
+2026-05,tiktok,ENGIE prix électricité,1
+2026-05,tiktok,ENGIE résultats,1
+2026-05,tiktok,ENGIE sponsoring,2
 2026-05,tiktok,ENGIE tennis,1
-2026-05,tiktok,ENGIE énergie verte Roland-Garros,1
+2026-05,youtube,ENGIE gaz,1
+2026-05,youtube,ENGIE nucléaire,21
+2026-05,youtube,ENGIE prix électricité,3
+2026-05,youtube,ENGIE renouvelables,3
+2026-05,youtube,ENGIE résultats,5
+2026-05,youtube,ENGIE service client,2
+2026-05,youtube,ENGIE solaire,7
+2026-05,youtube,ENGIE sponsoring,15
+2026-05,youtube,ENGIE éolien,2
 2026-06,instagram,#rg2026,13
 2026-06,instagram,#rolandgarros,12
+2026-06,instagram,ENGIE,1
 2026-06,instagram,ENGIE Roland Garros,1
 2026-06,instagram,ENGIE Roland-Garros,14
-2026-06,linkedin,ENGIE Roland-Garros,4
+2026-06,instagram,ENGIE greenwashing,2
+2026-06,instagram,ENGIE résultats,1
+2026-06,instagram,ENGIE sponsoring,1
+2026-06,instagram,ENGIE éolien,1
+2026-06,linkedin,ENGIE,2
+2026-06,linkedin,ENGIE Roland-Garros,3
+2026-06,linkedin,ENGIE facture,2
+2026-06,linkedin,ENGIE gaz,2
+2026-06,linkedin,ENGIE greenwashing,7
+2026-06,linkedin,ENGIE nucléaire,1
+2026-06,linkedin,ENGIE prix électricité,3
+2026-06,linkedin,ENGIE renouvelables,2
+2026-06,linkedin,ENGIE service client,1
+2026-06,linkedin,ENGIE solaire,2
+2026-06,linkedin,ENGIE sponsoring,2
 2026-06,linkedin,ENGIE tennis,1
+2026-06,linkedin,ENGIE éolien,5
 2026-06,reddit,#ENGIE #RolandGarros,7
+2026-06,reddit,ENGIE,1
 2026-06,reddit,ENGIE Roland Garros,5
 2026-06,reddit,ENGIE Roland-Garros,23
+2026-06,reddit,ENGIE facture,1
+2026-06,reddit,ENGIE gaz,2
+2026-06,reddit,ENGIE greenwashing,4
+2026-06,reddit,ENGIE nucléaire,2
+2026-06,reddit,ENGIE prix électricité,7
+2026-06,reddit,ENGIE renouvelables,3
+2026-06,reddit,ENGIE résultats,15
+2026-06,reddit,ENGIE service client,3
+2026-06,reddit,ENGIE solaire,6
+2026-06,reddit,ENGIE sponsoring,6
 2026-06,reddit,ENGIE tennis,4
 2026-06,reddit,ENGIE énergie verte Roland-Garros,3
-2026-06,tiktok,#ENGIE #RolandGarros,2
 2026-06,tiktok,#rg2026,14
+2026-06,tiktok,ENGIE,1
 2026-06,tiktok,ENGIE Roland Garros,1
-2026-06,tiktok,ENGIE Roland-Garros,10
+2026-06,tiktok,ENGIE Roland-Garros,9
+2026-06,tiktok,ENGIE facture,1
+2026-06,tiktok,ENGIE greenwashing,1
+2026-06,tiktok,ENGIE renouvelables,1
+2026-06,tiktok,ENGIE solaire,1
+2026-06,tiktok,ENGIE sponsoring,3
+2026-06,tiktok,ENGIE éolien,2
+2026-06,x,ENGIE,1
+2026-06,x,ENGIE nucléaire,1
+2026-06,x,ENGIE renouvelables,1
+2026-06,x,ENGIE solaire,1
+2026-06,youtube,ENGIE,2
 2026-06,youtube,ENGIE Roland Garros,63
 2026-06,youtube,ENGIE Roland-Garros,83
-2026-06,youtube,ENGIE énergie verte Roland-Garros,1
+2026-06,youtube,ENGIE facture,1
+2026-06,youtube,ENGIE nucléaire,13
+2026-06,youtube,ENGIE prix électricité,5
+2026-06,youtube,ENGIE renouvelables,2
+2026-06,youtube,ENGIE service client,2
+2026-06,youtube,ENGIE solaire,11
+2026-06,youtube,ENGIE sponsoring,2
+2026-06,youtube,ENGIE éolien,2
+2026-07,instagram,ENGIE,3
+2026-07,instagram,ENGIE facture,1
+2026-07,instagram,ENGIE renouvelables,5
+2026-07,instagram,ENGIE résultats,1
+2026-07,instagram,ENGIE service client,1
+2026-07,instagram,ENGIE solaire,1
+2026-07,instagram,ENGIE sponsoring,3
+2026-07,linkedin,ENGIE,2
+2026-07,linkedin,ENGIE facture,1
+2026-07,linkedin,ENGIE gaz,1
+2026-07,linkedin,ENGIE greenwashing,1
+2026-07,linkedin,ENGIE nucléaire,2
+2026-07,linkedin,ENGIE prix électricité,4
+2026-07,linkedin,ENGIE renouvelables,5
+2026-07,linkedin,ENGIE résultats,1
+2026-07,linkedin,ENGIE service client,2
+2026-07,linkedin,ENGIE éolien,3
+2026-07,reddit,ENGIE,8
+2026-07,reddit,ENGIE facture,4
+2026-07,reddit,ENGIE gaz,3
+2026-07,reddit,ENGIE greenwashing,5
+2026-07,reddit,ENGIE nucléaire,1
+2026-07,reddit,ENGIE prix électricité,6
+2026-07,reddit,ENGIE renouvelables,5
+2026-07,reddit,ENGIE résultats,5
+2026-07,reddit,ENGIE service client,12
+2026-07,reddit,ENGIE solaire,5
+2026-07,reddit,ENGIE sponsoring,8
+2026-07,threads,ENGIE,1
+2026-07,tiktok,ENGIE,1
+2026-07,tiktok,ENGIE facture,1
+2026-07,tiktok,ENGIE gaz,2
+2026-07,tiktok,ENGIE greenwashing,1
+2026-07,tiktok,ENGIE renouvelables,2
+2026-07,tiktok,ENGIE résultats,1
+2026-07,tiktok,ENGIE solaire,4
+2026-07,tiktok,ENGIE sponsoring,2
+2026-07,x,ENGIE,2
+2026-07,x,ENGIE renouvelables,1
+2026-07,youtube,ENGIE,8
 2026-07,youtube,ENGIE Roland Garros,5
 2026-07,youtube,ENGIE Roland-Garros,3
+2026-07,youtube,ENGIE gaz,1
+2026-07,youtube,ENGIE greenwashing,2
+2026-07,youtube,ENGIE nucléaire,2
+2026-07,youtube,ENGIE prix électricité,2
+2026-07,youtube,ENGIE renouvelables,3
+2026-07,youtube,ENGIE résultats,1
+2026-07,youtube,ENGIE service client,2
+2026-07,youtube,ENGIE solaire,1
+2026-07,youtube,ENGIE sponsoring,2
+2026-07,youtube,ENGIE éolien,1
+2026-08,instagram,ENGIE,1
+2026-08,instagram,ENGIE nucléaire,1
+2026-08,instagram,ENGIE prix électricité,1
+2026-08,instagram,ENGIE renouvelables,1
+2026-08,instagram,ENGIE résultats,1
+2026-08,instagram,ENGIE service client,2
+2026-08,instagram,ENGIE solaire,1
+2026-08,instagram,ENGIE sponsoring,2
+2026-08,instagram,ENGIE éolien,1
+2026-08,linkedin,ENGIE,5
+2026-08,linkedin,ENGIE facture,3
+2026-08,linkedin,ENGIE nucléaire,1
+2026-08,linkedin,ENGIE prix électricité,1
+2026-08,linkedin,ENGIE renouvelables,2
+2026-08,linkedin,ENGIE résultats,1
+2026-08,linkedin,ENGIE sponsoring,2
+2026-08,linkedin,ENGIE éolien,1
+2026-08,reddit,ENGIE,7
+2026-08,reddit,ENGIE facture,1
+2026-08,reddit,ENGIE gaz,2
+2026-08,reddit,ENGIE greenwashing,6
+2026-08,reddit,ENGIE nucléaire,7
+2026-08,reddit,ENGIE prix électricité,7
+2026-08,reddit,ENGIE renouvelables,1
+2026-08,reddit,ENGIE résultats,5
+2026-08,reddit,ENGIE service client,1
+2026-08,reddit,ENGIE solaire,8
+2026-08,reddit,ENGIE sponsoring,4
+2026-08,threads,ENGIE,3
+2026-08,tiktok,ENGIE,1
+2026-08,tiktok,ENGIE facture,2
+2026-08,tiktok,ENGIE gaz,2
+2026-08,tiktok,ENGIE nucléaire,1
+2026-08,tiktok,ENGIE renouvelables,1
+2026-08,tiktok,ENGIE résultats,2
+2026-08,tiktok,ENGIE solaire,4
+2026-08,tiktok,ENGIE sponsoring,2
+2026-08,tiktok,ENGIE éolien,4
+2026-08,x,ENGIE facture,1
+2026-08,x,ENGIE renouvelables,1
+2026-08,youtube,ENGIE,2
+2026-08,youtube,ENGIE facture,1
+2026-08,youtube,ENGIE gaz,1
+2026-08,youtube,ENGIE nucléaire,23
+2026-08,youtube,ENGIE prix électricité,1
+2026-08,youtube,ENGIE renouvelables,3
+2026-08,youtube,ENGIE résultats,23
+2026-08,youtube,ENGIE service client,3
+2026-08,youtube,ENGIE solaire,4
+2026-08,youtube,ENGIE sponsoring,28
+2026-08,youtube,ENGIE éolien,2
+2026-09,instagram,ENGIE,4
+2026-09,instagram,ENGIE facture,10
+2026-09,instagram,ENGIE gaz,1
+2026-09,instagram,ENGIE greenwashing,2
+2026-09,instagram,ENGIE nucléaire,1
+2026-09,instagram,ENGIE prix électricité,2
+2026-09,instagram,ENGIE renouvelables,2
+2026-09,instagram,ENGIE résultats,1
+2026-09,instagram,ENGIE service client,1
+2026-09,instagram,ENGIE solaire,2
+2026-09,instagram,ENGIE sponsoring,1
+2026-09,instagram,ENGIE éolien,1
+2026-09,linkedin,ENGIE,3
+2026-09,linkedin,ENGIE facture,6
+2026-09,linkedin,ENGIE gaz,5
+2026-09,linkedin,ENGIE greenwashing,5
+2026-09,linkedin,ENGIE prix électricité,3
+2026-09,linkedin,ENGIE renouvelables,1
+2026-09,linkedin,ENGIE résultats,2
+2026-09,linkedin,ENGIE service client,3
+2026-09,linkedin,ENGIE solaire,1
+2026-09,linkedin,ENGIE sponsoring,2
+2026-09,linkedin,ENGIE éolien,1
+2026-09,reddit,ENGIE,6
+2026-09,reddit,ENGIE facture,5
+2026-09,reddit,ENGIE gaz,5
+2026-09,reddit,ENGIE greenwashing,5
+2026-09,reddit,ENGIE nucléaire,7
+2026-09,reddit,ENGIE prix électricité,1
+2026-09,reddit,ENGIE renouvelables,3
+2026-09,reddit,ENGIE résultats,3
+2026-09,reddit,ENGIE service client,7
+2026-09,reddit,ENGIE solaire,5
+2026-09,reddit,ENGIE sponsoring,9
+2026-09,tiktok,ENGIE,4
+2026-09,tiktok,ENGIE gaz,6
+2026-09,tiktok,ENGIE greenwashing,2
+2026-09,tiktok,ENGIE nucléaire,1
+2026-09,tiktok,ENGIE prix électricité,1
+2026-09,tiktok,ENGIE résultats,2
+2026-09,tiktok,ENGIE service client,4
+2026-09,tiktok,ENGIE solaire,4
+2026-09,tiktok,ENGIE sponsoring,5
+2026-09,tiktok,ENGIE éolien,1
+2026-09,x,ENGIE facture,1
+2026-09,x,ENGIE renouvelables,1
+2026-09,youtube,ENGIE,6
+2026-09,youtube,ENGIE facture,4
+2026-09,youtube,ENGIE gaz,1
+2026-09,youtube,ENGIE nucléaire,3
+2026-09,youtube,ENGIE renouvelables,20
+2026-09,youtube,ENGIE résultats,4
+2026-09,youtube,ENGIE solaire,2
+2026-09,youtube,ENGIE sponsoring,11
+2026-09,youtube,ENGIE éolien,5
+2026-10,instagram,ENGIE,3
+2026-10,instagram,ENGIE facture,6
+2026-10,instagram,ENGIE gaz,1
+2026-10,instagram,ENGIE greenwashing,2
+2026-10,instagram,ENGIE nucléaire,5
+2026-10,instagram,ENGIE prix électricité,4
+2026-10,instagram,ENGIE renouvelables,4
+2026-10,instagram,ENGIE service client,3
+2026-10,instagram,ENGIE solaire,1
+2026-10,instagram,ENGIE sponsoring,4
+2026-10,instagram,ENGIE éolien,2
+2026-10,linkedin,ENGIE,1
+2026-10,linkedin,ENGIE facture,4
+2026-10,linkedin,ENGIE gaz,3
+2026-10,linkedin,ENGIE greenwashing,3
+2026-10,linkedin,ENGIE nucléaire,4
+2026-10,linkedin,ENGIE renouvelables,1
+2026-10,linkedin,ENGIE résultats,1
+2026-10,linkedin,ENGIE service client,1
+2026-10,linkedin,ENGIE solaire,1
+2026-10,linkedin,ENGIE sponsoring,6
+2026-10,linkedin,ENGIE éolien,1
+2026-10,reddit,ENGIE,10
+2026-10,reddit,ENGIE facture,3
+2026-10,reddit,ENGIE gaz,9
+2026-10,reddit,ENGIE greenwashing,7
+2026-10,reddit,ENGIE nucléaire,9
+2026-10,reddit,ENGIE prix électricité,7
+2026-10,reddit,ENGIE renouvelables,5
+2026-10,reddit,ENGIE résultats,1
+2026-10,reddit,ENGIE service client,9
+2026-10,reddit,ENGIE solaire,3
+2026-10,reddit,ENGIE sponsoring,12
+2026-10,threads,ENGIE,1
+2026-10,tiktok,ENGIE,5
+2026-10,tiktok,ENGIE facture,1
+2026-10,tiktok,ENGIE gaz,3
+2026-10,tiktok,ENGIE greenwashing,2
+2026-10,tiktok,ENGIE nucléaire,1
+2026-10,tiktok,ENGIE prix électricité,1
+2026-10,tiktok,ENGIE renouvelables,2
+2026-10,tiktok,ENGIE résultats,1
+2026-10,tiktok,ENGIE service client,3
+2026-10,tiktok,ENGIE solaire,2
+2026-10,tiktok,ENGIE sponsoring,3
+2026-10,tiktok,ENGIE éolien,3
+2026-10,x,ENGIE,1
+2026-10,x,ENGIE gaz,1
+2026-10,x,ENGIE nucléaire,1
+2026-10,x,ENGIE prix électricité,1
+2026-10,x,ENGIE renouvelables,1
+2026-10,x,ENGIE résultats,1
+2026-10,x,ENGIE service client,1
+2026-10,youtube,ENGIE,10
+2026-10,youtube,ENGIE facture,6
+2026-10,youtube,ENGIE gaz,4
+2026-10,youtube,ENGIE greenwashing,1
+2026-10,youtube,ENGIE nucléaire,5
+2026-10,youtube,ENGIE prix électricité,10
+2026-10,youtube,ENGIE renouvelables,6
+2026-10,youtube,ENGIE résultats,3
+2026-10,youtube,ENGIE service client,8
+2026-10,youtube,ENGIE solaire,6
+2026-10,youtube,ENGIE sponsoring,2
+2026-10,youtube,ENGIE éolien,4
+2026-11,instagram,ENGIE,3
+2026-11,instagram,ENGIE facture,3
+2026-11,instagram,ENGIE gaz,2
+2026-11,instagram,ENGIE greenwashing,6
+2026-11,instagram,ENGIE nucléaire,6
+2026-11,instagram,ENGIE prix électricité,2
+2026-11,instagram,ENGIE renouvelables,4
+2026-11,instagram,ENGIE résultats,2
+2026-11,instagram,ENGIE solaire,2
+2026-11,instagram,ENGIE sponsoring,3
+2026-11,instagram,ENGIE éolien,2
+2026-11,linkedin,ENGIE,2
+2026-11,linkedin,ENGIE facture,8
+2026-11,linkedin,ENGIE gaz,5
+2026-11,linkedin,ENGIE greenwashing,2
+2026-11,linkedin,ENGIE nucléaire,3
+2026-11,linkedin,ENGIE prix électricité,2
+2026-11,linkedin,ENGIE renouvelables,3
+2026-11,linkedin,ENGIE résultats,4
+2026-11,linkedin,ENGIE service client,4
+2026-11,linkedin,ENGIE solaire,1
+2026-11,linkedin,ENGIE sponsoring,8
+2026-11,linkedin,ENGIE éolien,4
+2026-11,reddit,ENGIE,9
+2026-11,reddit,ENGIE facture,19
+2026-11,reddit,ENGIE gaz,3
+2026-11,reddit,ENGIE greenwashing,5
+2026-11,reddit,ENGIE nucléaire,8
+2026-11,reddit,ENGIE prix électricité,5
+2026-11,reddit,ENGIE renouvelables,4
+2026-11,reddit,ENGIE résultats,8
+2026-11,reddit,ENGIE service client,5
+2026-11,reddit,ENGIE solaire,10
+2026-11,reddit,ENGIE sponsoring,2
+2026-11,threads,ENGIE,6
+2026-11,tiktok,ENGIE,7
+2026-11,tiktok,ENGIE facture,2
+2026-11,tiktok,ENGIE gaz,3
+2026-11,tiktok,ENGIE greenwashing,3
+2026-11,tiktok,ENGIE nucléaire,1
+2026-11,tiktok,ENGIE prix électricité,3
+2026-11,tiktok,ENGIE renouvelables,4
+2026-11,tiktok,ENGIE service client,2
+2026-11,tiktok,ENGIE solaire,5
+2026-11,tiktok,ENGIE sponsoring,1
+2026-11,tiktok,ENGIE éolien,4
+2026-11,x,ENGIE,2
+2026-11,x,ENGIE facture,4
+2026-11,x,ENGIE gaz,4
+2026-11,x,ENGIE prix électricité,1
+2026-11,x,ENGIE renouvelables,3
+2026-11,x,ENGIE résultats,1
+2026-11,x,ENGIE service client,2
+2026-11,youtube,ENGIE,15
+2026-11,youtube,ENGIE facture,4
+2026-11,youtube,ENGIE gaz,29
+2026-11,youtube,ENGIE greenwashing,1
+2026-11,youtube,ENGIE nucléaire,10
+2026-11,youtube,ENGIE prix électricité,5
+2026-11,youtube,ENGIE renouvelables,11
+2026-11,youtube,ENGIE résultats,29
+2026-11,youtube,ENGIE service client,7
+2026-11,youtube,ENGIE solaire,3
+2026-11,youtube,ENGIE sponsoring,7
+2026-11,youtube,ENGIE éolien,4
+2026-12,youtube,ENGIE solaire,3
 2026-12,youtube,ENGIE tennis,20
 2026-12,youtube,ENGIE énergie verte Roland-Garros,20
