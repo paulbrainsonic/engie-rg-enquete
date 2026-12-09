@@ -2,6 +2,8 @@
 
 _Données arrêtées au 2026-12-08 · recherche web au 2026-12-08 · sources : voir chaque tableau et la section « Sources »_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 **Conventions de lecture.** Tous les fichiers cités sont dans `data/analysis/`. « Auteur » vient de
 `items.csv` (jointure sur `item_id`) : **marque** = compte de la marque ; **co-post RG** = auteur @rolandgarros
 (post publié à deux) ; **créateur** = auteur pseudonymisé `u_xxx`. **Surperformance** = engagement du post ÷

@@ -8,7 +8,8 @@
 # Champs : nom, groupe (cible | contexte | partenaire | concurrent), recherche, domaine,
 #   instagram, tiktok, youtube, x, threads (identifiants sans @), linkedin (URL page entreprise),
 #   facebook (URL de page), facebook_page_id (ID Meta, pour la bibliothèque pub),
-#   tiktok_annonceur, linkedin_annonceur (noms d'annonceur dans les bibliothèques pub)
+#   tiktok_annonceur, linkedin_annonceur (noms d'annonceur dans les bibliothèques pub),
+#   autres_comptes (autres pseudos ou pages de la marque à laisser en clair, sans les collecter)
 
 organisations:
   # --- Cible ---------------------------------------------------------------------------
@@ -26,6 +27,9 @@ organisations:
     facebook_page_id: "539784956185869"   # page ENGIE certifiée, liée à l'Instagram @engie
     tiktok_annonceur: ENGIE
     linkedin_annonceur: ENGIE
+    # autres comptes de marque du groupe, laissés en clair (non collectés en tant que tels)
+    autres_comptes:
+      - engie-entreprises-et-collectivites   # page LinkedIn ENGIE Entreprises et Collectivités
     verifie: true
 
   engie_france:

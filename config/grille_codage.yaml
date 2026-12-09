@@ -83,12 +83,16 @@ dimensions:
       politique: Élu, parti, militant identifié par son propos.
       indetermine: Impossible à dire.
 
-# Mots-clés utilisés pour le pré-étiquetage automatique (avant codage par l'agent)
+# Mots-clés utilisés pour le pré-étiquetage automatique (avant codage par l'agent).
+# Comparaison sans accents ni majuscules, par mot entier : « vert » ne trouve plus « découvert ».
+# Un « * » final désigne une racine : « renouvelable* » trouve « renouvelables ».
+# v2 (9 décembre 2026) : mots entiers, « offre » retiré (« je t'offre » des jeux), jeux en anglais,
+# « remporte » remplacé par des formes de jeu (« remporte le titre » est du tennis).
 pre_etiquetage:
-  jeu_concours: ["concours", "à gagner", "a gagner", "tente ta chance", "tentez votre chance", "pour participer", "tirage au sort", "#concours", "#jeuconcours", "gagnez", "remporte", "je participe", "je tente"]
-  lien_energie: ["énergie", "energie", "électricité", "electricite", "renouvelable", "verte", "vert", "solaire", "photovolta", "panneau", "borne", "recharge", "ruche", "abeille", "biodiversité", "équipes vertes", "equipes vertes", "décarbon", "decarbon", "100 %", "100%", "hydraul", "transition"]
-  btob: ["entreprise", "entreprises", "collectivité", "collectivités", "industriel", "b2b", "btob", "solution", "offre", "contactez", "en savoir plus", "étude de cas", "client", "décideur", "décarbonation de"]
-  appel_action: ["en savoir plus", "contactez", "découvrez", "inscrivez", "téléchargez", "demandez", "prenez rendez-vous", "lien en bio", "learn more", "contact us"]
+  jeu_concours: ["concours*", "à gagner", "à remporter", "tente ta chance", "tentez votre chance", "pour participer", "tirage au sort", "#concours", "#jeuconcours", "gagnez", "remportez", "je participe", "je tente", "giveaway*", "#giveaway", "#contest", "contest closes", "contest runs", "contest ends", "enter the contest", "contest rules", "sweepstake*", "chance to win", "enter to win"]
+  lien_energie: ["énergie*", "électricité*", "renouvelable*", "vert", "verte", "verts", "vertes", "solaire*", "photovolta*", "panneau*", "borne*", "recharge*", "ruche*", "abeille*", "biodiversité*", "équipes vertes", "décarbon*", "100 %", "100%", "hydraul*", "transition*"]
+  btob: ["entreprise*", "collectivité*", "industriel*", "b2b", "btob", "solution*", "contactez*", "en savoir plus", "étude de cas", "client*", "décideur*", "décarbonation de*"]
+  appel_action: ["en savoir plus", "contactez*", "découvrez", "inscrivez*", "téléchargez", "demandez", "prenez rendez-vous", "lien en bio", "learn more", "contact us"]
 
 # Échantillon recodé à l'aveugle pour mesurer la cohérence du codage
 controle:

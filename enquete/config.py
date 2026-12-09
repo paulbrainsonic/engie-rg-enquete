@@ -109,6 +109,8 @@ class Settings:
             for field_name in ("linkedin", "facebook"):
                 if org.get(field_name):
                     handles.add(normalize_handle(str(org[field_name]).rstrip("/").split("/")[-1]))
+            for other in org.get("autres_comptes") or []:
+                handles.add(normalize_handle(str(other).rstrip("/").split("/")[-1]))
         return {h for h in handles if h}
 
     # --- mots-clés ------------------------------------------------------

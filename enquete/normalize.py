@@ -233,11 +233,9 @@ def li_post_detail(d: dict, ctx: Ctx, org_slug: str | None = None) -> tuple[Item
         text=_text(ctx, "linkedin", d.get("description")),
         likes=to_int(d.get("likeCount")), comments=to_int(d.get("commentCount")),
         followers=to_int(dig(d, "author", "followers")) if public else None,
-        extra={
-            "author_followers_bucket": followers_bucket(to_int(dig(d, "author", "followers"))),
-            # le titre de profil n'est pas conservé : seulement s'il mentionne l'organisation
-            "headline_mentions_org": bool(ctx.org and d.get("headline") and ctx.org.split("_")[0].lower() in d["headline"].lower()),
-        },
+        # Le champ « headline » de l'API est le début du post, pas le titre de profil de l'auteur :
+        # on ne peut donc pas savoir si l'auteur se présente comme salarié de l'organisation.
+        extra={"author_followers_bucket": followers_bucket(to_int(dig(d, "author", "followers")))},
     )
     comments = []
     for c in d.get("comments") or []:

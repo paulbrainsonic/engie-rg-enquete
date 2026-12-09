@@ -84,6 +84,9 @@ def build_parser() -> argparse.ArgumentParser:
     cdsub.add_parser("import")
     cdsub.add_parser("accord")
 
+    ps = sub.add_parser("pseudonymiser",
+                        help="Réappliquer aux données déjà collectées les règles de pseudonymisation (URL, titres)")
+    ps.add_argument("--essai", action="store_true", help="Compter les éléments à corriger sans rien écrire")
     sub.add_parser("budget", help="Crédits consommés par collecte (data/logs/runs.jsonl)")
     sub.add_parser("watch-import", help="Envoyer config/watchlist.yaml à changedetection.io")
     return p
@@ -132,6 +135,11 @@ def _dispatch(args) -> int:
             coding.import_codes(store, settings)
         else:
             coding.agreement(store, settings)
+    elif args.cmd == "pseudonymiser":
+        changed = store.reharden(dry_run=args.essai)
+        verb = "à corriger" if args.essai else "corrigés"
+        for name, n in changed.items():
+            print(f"{name} : {n} élément(s) {verb}")
     elif args.cmd == "budget":
         _budget(store)
     elif args.cmd == "watch-import":

@@ -2,6 +2,8 @@
 
 _Contrôle du 2026-12-08, passage 3 (final) · rapports vérifiés : synthese.md, volet1_dispositif.md, volet2_ecoute.md, volet3_concurrence.md, volet4_presse.md, annexes/volet2_emetteurs.csv · aucun rapport ni fichier de `data/` modifié par le vérificateur_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 ## Historique
 
 | Passage | Statut | ÉCHEC | À REVOIR | Principaux points |

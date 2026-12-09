@@ -34,8 +34,9 @@ Travaille avec pandas (`python -c` ou un script dans `/tmp`). Ne modifie aucun f
    par vue entre mécaniques.
 4. **Qualité de l'engagement** : répartition des commentaires par `role_engagement` (codes), en
    particulier `participation_jeu` vs `comprehension_lien` ; écart avec le pré-étiquetage.
-5. **Advocacy** : nombre de posts de personnes, part dont le titre mentionne ENGIE
-   (`headline_mentions_org`), engagement médian, thèmes.
+5. **Advocacy** : nombre de posts de personnes et de pages, engagement médian, thèmes. Le titre de
+   profil des auteurs n'est pas disponible (l'API ne le renvoie pas) : ne pas chercher à savoir
+   s'ils se présentent comme salariés.
 6. **Indicateurs pour la synthèse**, chacun avec n et source :
    - taux d'explication du lien (posts RG avec rôle énergétique expliqué) ;
    - taux de compréhension (commentaires `comprehension_lien`) ;

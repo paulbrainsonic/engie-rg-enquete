@@ -2,6 +2,8 @@
 
 _Données presse arrêtées au 2026-12-01 (corpus Google News) · recherche web au 2026-12-08 · sources : voir chaque tableau et la section « Sources »_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 Corpus : 13 259 articles Google News, 1er décembre 2025 – 1er décembre 2026, 6 thèmes et 23 requêtes
 (`config/requetes.yaml`, section `presse`). Après dédoublonnage par titre normalisé + média : 13 244 articles,
 1 426 médias (données : data/processed/items_press.jsonl, dédoublonné titre+média, n=13 244). Normalisation

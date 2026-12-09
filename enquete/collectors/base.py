@@ -7,7 +7,7 @@ from typing import Iterable
 
 from enquete.config import Period, Settings, env, fold
 from enquete.normalize import Ctx, parse_iso
-from enquete.privacy import Pseudonymizer
+from enquete.privacy import Pseudonymizer, harden
 from enquete.scrapecreators import BudgetExceeded, CreditBudget, ScrapeCreatorsClient, ScrapeCreatorsError
 from enquete.storage import Item, Store
 
@@ -53,6 +53,8 @@ class Run:
     def save(self, items: Iterable[Item]) -> list[Item]:
         fresh = [i for i in items if i.item_id not in self._seen]
         self._seen.update(i.item_id for i in fresh)
+        for item in fresh:
+            harden(item)
         self.saved += self.store.write_items(self.name, fresh)
         return fresh
 

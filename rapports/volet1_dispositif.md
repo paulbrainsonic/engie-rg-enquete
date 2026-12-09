@@ -2,6 +2,8 @@
 
 _Données arrêtées au 2026-12-08 · période du dispositif : 1er avril – 30 juin 2026 · tournoi : 18 mai – 7 juin 2026 · sources : voir chaque chiffre_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 **Périmètre.** ENGIE recouvre deux organisations dans les données : `engie` (Instagram @engie, TikTok
 @engieofficiel, YouTube, LinkedIn, page Meta) et `engie_france` (Instagram @engie_particuliers, Facebook
 ENGIE France). Le fichier compte 215 posts. 196 sont de la période : 190 posts datés et 6 posts LinkedIn sans

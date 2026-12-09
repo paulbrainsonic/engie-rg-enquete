@@ -47,7 +47,9 @@ def export_batches(store: Store, settings: Settings, cible: str, size: int = 200
         selected = [r for r in selected if r["collector"] in collectors]
     already = {json.loads(l)["id"] for p in (store.root / "coding").glob("lot_*.jsonl")
                if not p.name.endswith(".codes.jsonl") for l in p.open(encoding="utf-8") if l.strip()}
-    selected = [r for r in selected if r["item_id"] not in already and (r.get("text") or "").strip()]
+    # un message à titre seul (vidéo YouTube, fil Reddit sans corps) se code sur son titre
+    selected = [r for r in selected if r["item_id"] not in already
+                and ((r.get("text") or "").strip() or (r.get("title") or "").strip())]
     share = float(settings.grille.get("controle", {}).get("part_double_codage", 0.1))
     existing = sorted((store.root / "coding").glob("lot_[0-9][0-9][0-9].jsonl"))
     start = len(existing) + 1
@@ -141,8 +143,30 @@ def agreement(store: Store, settings: Settings) -> list[dict]:
 
 
 def compile_rows(store: Store) -> list[dict]:
-    """Toutes les sources dédoublonnées : la dernière version d'un item l'emporte."""
+    """Toutes les sources dédoublonnées : la dernière version d'un item l'emporte.
+
+    Deux exceptions :
+    - si une collecte a reconnu l'auteur comme compte de marque, il reste public (une page
+      reconnue par l'advocacy ne redevient pas « non publique » parce que l'écoute l'a aussi trouvée) ;
+    - `collecteurs` et `requetes` gardent toutes les collectes et requêtes qui ont trouvé
+      l'élément, pour attribuer un cercle d'écoute sans dépendre de l'ordre des collectes.
+    """
     latest: dict[str, dict] = {}
+    seen_collectors: dict[str, list[str]] = {}
+    seen_queries: dict[str, list[str]] = {}
     for row in store.read_items():
-        latest[row["item_id"]] = row
-    return list(latest.values())
+        item_id = row["item_id"]
+        prev = latest.get(item_id)
+        if prev and prev.get("author_is_public") and not row.get("author_is_public"):
+            row = {**row, "author": prev.get("author"), "author_is_public": True,
+                   "url": prev.get("url") or row.get("url"), "title": prev.get("title") or row.get("title")}
+        latest[item_id] = row
+        for store_of, value in ((seen_collectors, row.get("collector")), (seen_queries, row.get("query"))):
+            values = store_of.setdefault(item_id, [])
+            if value and value not in values:
+                values.append(value)
+    rows = []
+    for item_id, row in latest.items():
+        rows.append({**row, "collecteurs": " | ".join(seen_collectors.get(item_id, [])),
+                     "requetes": " | ".join(seen_queries.get(item_id, []))})
+    return rows

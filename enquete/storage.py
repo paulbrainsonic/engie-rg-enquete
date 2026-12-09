@@ -97,6 +97,35 @@ class Store:
                 rows.extend(json.loads(line) for line in fh if line.strip())
         return rows
 
+    def reharden(self, dry_run: bool = False) -> dict[str, int]:
+        """Réapplique `privacy.harden` aux fichiers normalisés déjà écrits.
+
+        Seules les lignes modifiées sont réécrites ; les autres restent identiques à l'octet près,
+        pour que la fusion git des collectes concurrentes reste simple.
+        """
+        from enquete.privacy import harden
+
+        changed: dict[str, int] = {}
+        for path in sorted((self.root / "processed").glob("items_*.jsonl")):
+            out, count = [], 0
+            with path.open(encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip():
+                        out.append(line)
+                        continue
+                    record = json.loads(line)
+                    if harden(record):
+                        count += 1
+                        out.append(json.dumps(record, ensure_ascii=False) + "\n")
+                    else:
+                        out.append(line)
+            changed[path.name] = count
+            if count and not dry_run:
+                tmp = path.with_name(path.name + ".tmp")
+                tmp.write_text("".join(out), encoding="utf-8")
+                tmp.replace(path)
+        return changed
+
     # --- journal --------------------------------------------------------
     def log_run(self, record: dict) -> None:
         with (self.root / "logs" / "runs.jsonl").open("a", encoding="utf-8") as fh:

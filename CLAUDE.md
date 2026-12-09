@@ -81,6 +81,14 @@ Tables d'analyse clés : `posts_comptes.csv` (posts des comptes suivis avec `rg`
 enregistrée est donc précise au mois près seulement. Ne pas en tirer de chronologie fine ; les posts
 retrouvés un par un (détail du post) ont, eux, une date exacte.
 
+**Pseudonymisation.** Pour un auteur non public, l'URL est réduite à l'identifiant du contenu (sans
+pseudo ni nom, sans paramètres) et le titre des posts LinkedIn est retiré. Après toute modification de
+ces règles, lancer `python -m enquete pseudonymiser` puis `python -m enquete metrics`.
+
+**Version des rapports.** Les rapports livrés le 8 décembre 2026 portent sur les données du commit
+`d5ac852`. Le pré-étiquetage a été corrigé ensuite (v2, mots entiers) : les tables actuelles peuvent
+différer des valeurs de pré-étiquetage citées dans ces rapports.
+
 Les étiquettes `rg`, `jeu_concours`, `lien_energie`… sont un **pré-étiquetage par mots-clés** :
 elles servent à trier. Le rapport s'appuie sur les codes de l'agent codeur (`codes.csv`) quand ils
 existent, et signale l'écart avec le pré-étiquetage s'il dépasse 10 points.
@@ -102,6 +110,7 @@ python -m enquete coding export --cible commentaires_dispositif   # puis --cible
 python -m enquete coding import && python -m enquete coding accord
 python -m enquete topics --collecteurs listening   # optionnel (requirements-analyse.txt)
 python -m enquete budget
+python -m enquete pseudonymiser --essai            # réapplique les règles de pseudonymisation (sans --essai : écrit)
 ```
 
 Pour une vérification ponctuelle sur une plateforme, le serveur MCP `scrapecreators` (`.mcp.json`)

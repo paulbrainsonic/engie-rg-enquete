@@ -17,14 +17,36 @@ def _s(value) -> str:
     return value if isinstance(value, str) else ""
 
 
+def keyword_pattern(words: list[str]) -> re.Pattern | None:
+    """Expression qui cherche chaque mot-clé en mot entier ; « mot* » = racine (fin libre).
+
+    La limite de mot ne s'applique que du côté d'une lettre ou d'un chiffre : « 100 % » reste
+    cherché tel quel. Un hashtag est une racine : « #concours » trouve « #concoursrg ».
+    """
+    parts = []
+    for word in words:
+        word = fold(word).strip()
+        stem = word.endswith("*") or word.startswith("#")
+        word = word.rstrip("*").strip()
+        if not word:
+            continue
+        left = r"(?<!\w)" if word[0].isalnum() else ""
+        right = "" if stem or not word[-1].isalnum() else r"(?!\w)"
+        parts.append(left + re.escape(word) + right)
+    return re.compile("|".join(parts)) if parts else None
+
+
 class PreTagger:
     def __init__(self, settings: Settings):
         conf = settings.grille.get("pre_etiquetage", {})
-        self.lists = {name: [fold(w) for w in words] for name, words in conf.items()}
+        self.patterns = {name: keyword_pattern(words) for name, words in conf.items()}
+        # Les mots du tournoi restent cherchés comme sous-chaînes : « rolandgarros » doit
+        # être trouvé dans « #rolandgarros2026 ».
         self.rg = settings.rg_keywords()
 
     def _has(self, name: str, blob: str) -> bool:
-        return any(w in blob for w in self.lists.get(name, []))
+        pattern = self.patterns.get(name)
+        return bool(pattern and pattern.search(blob))
 
     def tag_post(self, row: dict) -> dict:
         blob = fold(" ".join(filter(None, [_s(row.get("title")), _s(row.get("text"))])))

@@ -2,6 +2,8 @@
 
 _Synthèse des volets I à IV · rapports corrigés après le premier passage du vérificateur, arrêtés au 2026-12-08 · rédigée le 2026-12-08_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 **Renvois.** [I] `rapports/volet1_dispositif.md` · [II] `rapports/volet2_ecoute.md` ·
 [III] `rapports/volet3_concurrence.md` · [IV] `rapports/volet4_presse.md`. « § » désigne la section du
 rapport. Le fichier de données et le filtre de chaque chiffre figurent dans le rapport source, à l'endroit

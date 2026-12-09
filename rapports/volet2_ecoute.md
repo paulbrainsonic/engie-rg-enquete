@@ -2,6 +2,8 @@
 
 _Données arrêtées au 2026-12-08 · cercle 1 : commentaires sous les posts Roland-Garros d'ENGIE et de ses salariés (mai–juin 2026) · cercle 2 : requêtes « pendant RG » (11 mai – 14 juin 2026) · cercle 3 : requêtes « année » (1er décembre 2025 – 30 novembre 2026) · grille de codage v2.1_
 
+_Version des données : commit `d5ac852` du dépôt (8 décembre 2026). Les chiffres de ce rapport sont ceux de cette version ; les tables recalculées depuis (pré-étiquetage par mots entiers et pseudonymisation renforcée, 9 décembre 2026) peuvent différer sur le pré-étiquetage._
+
 **Sources et filtres utilisés dans tout le rapport**
 
 - `codes×items` : `data/analysis/codes.csv` joint à `data/analysis/items.csv` (`id = item_id`).

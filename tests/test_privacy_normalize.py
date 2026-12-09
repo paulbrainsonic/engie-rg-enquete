@@ -62,7 +62,7 @@ def test_linkedin_detail_pseudonymise_et_garde_commentaires(pseudo):
     post, comments = li_post_detail(detail, ctx, org_slug="engie")
     assert post.item_id == "linkedin:post:7333305862695919617"
     assert post.author.startswith("u_") and post.followers is None
-    assert post.extra["author_followers_bucket"] == "1k-10k" and post.extra["headline_mentions_org"]
+    assert post.extra["author_followers_bucket"] == "1k-10k" and "headline_mentions_org" not in post.extra
     assert len(comments) == 1 and comments[0].parent_id == post.item_id
 
 
